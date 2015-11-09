@@ -20,4 +20,5 @@
 
 # NPC
 * [[Goblins Near Sandpoint|Goblins-Near-Sandpoint]]
-* [[Nualia]]
+* [[Tsuto Kaijistu|Tsuto-Kaijistu]]
+* [[Nualia Tobyn|Nualia-Tobyn]]
