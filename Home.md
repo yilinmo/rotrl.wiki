@@ -3,9 +3,9 @@
 [[Doodle|http://doodle.com/poll/z9pnvrvspm5zq445]]
 
 # 冒险日志
-* [[Goblin来袭|log1]]
-* [[第2次团记录|log2]]
-* [[第3次团记录|log3]]
+* [[Swallowtail节，Goblin来袭|log1]]
+* [[善后工作，Ameiko失踪|log2]]
+* [[Tsuto的阴谋|log3]]
 * [[第4次团记录|log4]]
 * [[第5次团记录|log5]]
 * [[第6次团记录|log6]]
