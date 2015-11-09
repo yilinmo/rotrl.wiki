@@ -4,7 +4,7 @@ Nualia was presumed to have perished with her father in the mysterious fire that
 
 # 现况
 
-在Thristletop地下城被玩家击败后被送往Magnimar接受审判。其后被流放，目前状况不明。
+在Thristletop地下城被玩家击败后被送往Magnimar接受审判。其后被流放，目前下落不明。
 
 # Nualia's Journals
 
