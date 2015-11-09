@@ -11,10 +11,12 @@ The journals reveal her progression from a shy heaven-touched foundling to a dev
 
 ...when he looked at me. The Varisian boy wanted me as I did him, I knew. In his gaze I felt not the solitude of my existence as a heaven-sent freak to be pawed by the townsfolk, but rather myself, wholly, at last. Delek Viskanta. Delek Viskanta. I whispered his name over and over each night before I slept...
 We met where we could, across the river in the woods or at night near the Old Light, but when Delek showed me the old smuggler's tunnels he'd found as a boy that ran under the town, we finally had a place to be together undisturbed. We would creep down one long branch until we reached an old brick wall that closed it up. It was there my son was conceived, of that I am certain...
-A Father's Fury
+
+## A Father's Fury
 
 My knees bleed from days of prayer. The cell, one of many in the Chapel, is almost bare, a stone bed and a rude wooden symbol of Desna on one wall its only adornments. My mouth is dry. Father visits me once a day. He leaves me hard bread and a bowl of water. "Do you repent?" I cannot abase myself any more than I did for love of Delek. Slut, harlot, Delek called me when I told him I was with child. The next day he was gone, leaving me to face Father alone. After a week in my cell Father releases me, but I am still confined to the Chapel. He lectures me nightly on my sin and forces me to beg Desna for her forgiveness. Though he raised me there is only bitterness in my heart for him now...
-The Wrathful Night
+
+## The Wrathful Night
 
 ...did not know, then. All I knew was rage, pervading me utterly, a force from without that poured through me. I was in a frenzy. In a room choked with incense and filled with the droning of my father's prayers, I brought forth my son in a bed of blood, two months before his time. I came to my senses enough for a glimpse, but that was enough. The tail, those scales, a mouth too big for any infant filled with a multitude of sharp fangs. The midwives stole him away to burn him. I knew no more.
 But then the dreams came, sent by the Mother of Monsters. As those around me had made me wretched, so I would magnify my suffering and turn it upon them. My angelic blood was a taint, I knew then, to be expunged, burnt from my veins. The Mother's chaos and cruelty would pour through me into the world. I would be its conduit. I saw a vision - Sandpoint in smoking ruins, adorned with splintered bone and gobbets of charred flesh. I would make that vision a reality and fulfill its promise.
