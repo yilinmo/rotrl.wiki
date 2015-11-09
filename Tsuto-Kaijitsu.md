@@ -1,3 +1,5 @@
+![Tsuto](http://vignette4.wikia.nocookie.net/docs-golarion/images/f/f8/Tsuto-Kaijitsu.jpg/revision/latest?cb=20141015122227)
+
 # 背景
 
 半精灵。[[Longjiku Kaijitsu]]的儿子（私生子，并非亲生），[[Ameiko Kaijitsu]]的哥哥。5年前，母亲被[[Longjiku|Longjiku Kaijitsu]]推下悬崖摔死， Tsuto得知消息后离家出走。
