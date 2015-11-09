@@ -8,12 +8,12 @@
 * [[Tsuto的阴谋|log3]]
 * [[玻璃工厂下的神秘地城|log4]]
 * [[夸赛魔与符文之井|log5]]
-* [[第6次团记录|log6]]
-* [[第7次团记录|log7]]
-* [[第8次团记录|log8]]
-* [[第9次团记录|log9]], [[Nualia日记摘要|nualia-journal-summary]]
-* [[第10次团记录|log10]], [[连环杀人线索整理|clue]]
-* [[第11次团记录|log11]]
+* [[Goblin的巢穴|log6]]
+* [[Goblin的巢穴，第二回|log7]]
+* [[Goblin的巢穴，第三回|log8]]
+* [[Goblin的巢穴，最终回|log9]], [[Nualia日记摘要|nualia-journal-summary]]
+* [[镇上的谋杀|log10]], [[连环杀人线索整理|clue]]
+* [[寻找真凶|log11]]
 * [[Foxglove Manor Haunt|haunt]]
 
 # PC
