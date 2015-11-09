@@ -1,5 +1,6 @@
-Welcome to the 符文之主 wiki!
+# 新团召集
 
+---
 # 冒险日志
 * [[第1次团记录|log1]]
 * [[第2次团记录|log2]]
@@ -14,6 +15,8 @@ Welcome to the 符文之主 wiki!
 * [[第11次团记录|log11]]
 * [[Foxglove Manor Haunt|haunt]]
 
+---
 # PC
 
+---
 # NPC
