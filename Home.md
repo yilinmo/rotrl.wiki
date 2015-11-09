@@ -13,6 +13,7 @@ Welcome to the 符文之主 wiki!
 * [[第10次团记录|log10]], [[连环杀人线索整理|clue]]
 * [[第11次团记录|log11]]
 * [[Foxglove Manor Haunt|haunt]]
+
 # PC
 
 # NPC
