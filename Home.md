@@ -1,5 +1,7 @@
 # 新团召集
 
+[[Doodle|http://doodle.com/poll/z9pnvrvspm5zq445]]
+
 # 冒险日志
 * [[第1次团记录|log1]]
 * [[第2次团记录|log2]]
