@@ -17,12 +17,12 @@
 * [[Foxglove Manor Haunt|haunt]]
 
 # PC
-* [Tod]
-* [Jozan]
-* [Rho Aias]
-* [Halys]
-* [Maria]
-* [Sarah]
+* [[Tod]]
+* [[Jozan]]
+* [[Rho Aias]]
+* [[Halys]]
+* [[Maria]]
+* [[Sarah]]
 
 # NPC
 * [[Goblins Near Sandpoint|Goblins-Near-Sandpoint]]
@@ -30,13 +30,13 @@
 * [[Nualia Tobyn|Nualia-Tobyn]]
 * [[Foxglove家族|Foxglove]]
 * [[Ameiko Kaijitsu]]
-* [Brodert Quink]
-* [Father Abstalar Zantus]
-* [Mayor Kendra Deverin]
-* [Shalelu Andosana]
+* [[Brodert Quink]]
+* [[Father Abstalar Zantus]]
+* [[Mayor Kendra Deverin]]
+* [[Shalelu Andosana]]
 * [Vinder家族](Vinder)
-* [Sheriff Belor Hemlock]
+* [[Sheriff Belor Hemlock]]
 
 # 其他情报
-* [Sandpoint]
-* [Sihedron Star]
+* [[Sandpoint]]
+* [[Sihedron Star]]
