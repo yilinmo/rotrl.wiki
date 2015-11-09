@@ -20,6 +20,6 @@
 
 # NPC
 * [[Goblins Near Sandpoint|Goblins-Near-Sandpoint]]
-* [[Tsuto Kaijistu|Tsuto-Kaijistu]]
+* [[Tsuto Kaijitsu|Tsuto-Kaijitsu]]
 * [[Nualia Tobyn|Nualia-Tobyn]]
 * [[Foxglove家族|Foxglove]]
