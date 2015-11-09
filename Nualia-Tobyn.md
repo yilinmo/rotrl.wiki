@@ -2,6 +2,10 @@
 Townsfolk in Sandpoint recall Nualia as a woman of angelic beauty, with platinum locks. Her unearthly beauty gave her a reputation for being touched by the goddess Desna. Her touch or just being near her could cure minor ailments, they said, and a lock of her hair brewed with tea could give the gift of fertility, while the sound of her voice could drive out evil spirits. The constant attention made Nualia quiet, reserved, and shy. Other children reacted strongly to her, being jealous of her beauty and the attention from the townsfolk. Many taunted her cruelly.
 Nualia was presumed to have perished with her father in the mysterious fire that consumed the former Sandpoint Chapel in 4702 AR.
 
+# 现况
+
+在Thristletop地下城被玩家击败后被送往Magnimar接受审判。其后被流放，目前状况不明。
+
 # Nualia's Journals
 
 The Regulars retreived a collection of journals, plans, and other writings from Nualia's chamber at Thistletop. The plans detail Nualia's intentions to send an army of goblins to Sandpoint with a demon at its head to burn the town to the ground as an offering to Lamashtu. Nualia's reward would be her transformation into a fiendish creature, while the bloodshed would fill the runewell in the Catacombs below Sandpoint to bursting.
