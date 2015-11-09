@@ -19,4 +19,4 @@
 # PC
 
 # NPC
-[[Nualia]]
+* [[Nualia]]
