@@ -1,6 +1,6 @@
 * [[Nualia|Nualia-Tobyn]]是半天界生物，在[[Sandpoint]]一直被乡亲们视为异类并歧视。之后[[Nualia|Nualia-Tobyn]]认识了一个叫Delek Viskanta的人，感觉找到了自我存在感，最终相爱。也许是为了远离世俗或她爸的反对，他们经常秘密见面，在镇子下面的走私者通道中找到了栖身之地，他们顺着通道的一个分支一直走到尽头一面封闭的老旧砖墙，在那，[[Nualia|Nualia-Tobyn]]有了身孕。
 * Delek Viskanta在知道[[Nualia|Nualia-Tobyn]]怀孕之后反应比较奇怪，大骂[[Nualia|Nualia-Tobyn]]荡妇，隔天就走了。然后[[Nualia|Nualia-Tobyn]]被他爸关起来了，逼她祈祷忏悔，吃不好住不好,。一周之后被放出来但还是禁足，[[Nualia|Nualia-Tobyn]]一方面被情人被抛弃另一方面被老爸虐待各种不爽。
 * [[Nualia|Nualia-Tobyn]]提前两个月早产，生了一个怪胎有尾巴大嘴巴长鳞片，应该是个小恶魔。助产士把孩子偷偷拿走烧掉了。从那开始，the Mother of Monsters开始接触并诱惑[[Nualia|Nualia-Tobyn]]，托梦给她看[[sandpoint]]被夷为平地的景象，[[Nualia|Nualia-Tobyn]]慢慢堕落，终于在一个晚上，[[Nualia|Nualia-Tobyn]]在Mother的授意下纵火烧死了她爸。
-* [[Nualia|Nualia-Tobyn]]在一个酒馆里找到了旧情人Delek，[[Nualia|Nualia-Tobyn]]弄死了Delek，看着他们（帮找到并杀死Delek的人？）把Sihedron Star刻在了Delek的尸体上，[[Sihedron Star]]应该就是邪徽上七把诅咒的刀。然后[[Nualia|Nualia-Tobyn]]回到了小镇下方通道尽头的老旧砖墙，把墙暴力拆除了，在那之上的地下墓穴和夸塞魔Etylium（被PC弄死那个）相遇，并开始学习，升了好几级牧师等级。
-* [[Nualia|Nualia-Tobyn]]学会了如何通过献祭从Runewell里面召唤恶魔，并且得知过度使用Runewell会耗尽其中的能量。（已经被PC耗尽了）
-* 后来，[[Nualia|Nualia-Tobyn]]从Mother那里知道了哥布林Malfeshnekor（刚刚灭了PC）很NB可以帮助她，于是通过献祭召唤了他，在献祭中烧了她爸的尸体。在成功召j唤Malfeshnekor的同时，[[Nualia|Nualia-Tobyn]]应该同时获得了一个爪子，她计划把sandpoint夷为平地，得到的奖励将是完全变身成为Mother的外形。
+* [[Nualia|Nualia-Tobyn]]在一个酒馆里找到了旧情人Delek，[[Nualia|Nualia-Tobyn]]弄死了Delek，看着他们（帮找到并杀死Delek的人？）把[[Sihedron Star]]刻在了Delek的尸体上，[[Sihedron Star]]应该就是邪徽上七把诅咒的刀。然后[[Nualia|Nualia-Tobyn]]回到了小镇下方通道尽头的老旧砖墙，把墙暴力拆除了，在那之上的地下墓穴和夸塞魔[[Etylium]]（被PC弄死那个）相遇，并开始学习，升了好几级牧师等级。
+* [[Nualia|Nualia-Tobyn]]学会了如何通过献祭从[[Runewell]]里面召唤恶魔，并且得知过度使用[[Runewell]]会耗尽其中的能量。（已经被PC耗尽了）
+* 后来，[[Nualia|Nualia-Tobyn]]从Mother那里知道了哥布林Malfeshnekor（刚刚灭了PC）很NB可以帮助她，于是通过献祭召唤了他，在献祭中烧了她爸的尸体。在成功召j唤Malfeshnekor的同时，[[Nualia|Nualia-Tobyn]]应该同时获得了一个爪子，她计划把[[sandpoint]]夷为平地，得到的奖励将是完全变身成为Mother的外形。
