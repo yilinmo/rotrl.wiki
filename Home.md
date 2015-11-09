@@ -23,3 +23,4 @@
 * [[Tsuto Kaijitsu|Tsuto-Kaijitsu]]
 * [[Nualia Tobyn|Nualia-Tobyn]]
 * [[Foxglove家族|Foxglove]]
+* [[Ameiko Kaijitsu]]
