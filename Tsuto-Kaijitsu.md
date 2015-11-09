@@ -1,10 +1,10 @@
 # 背景
 
-半精灵。[[Longjiku-Kaijitsu]]的儿子（私生子，并非亲生），[[Ameiko-Kaijistu]]的哥哥。5年前，母亲被[[Longjiku|Longjiku-Kaijitsu]]推下悬崖摔死， Tsuto得知消息后离家出走。
+半精灵。[[Longjiku Kaijitsu]]的儿子（私生子，并非亲生），[[Ameiko Kaijistu]]的哥哥。5年前，母亲被[[Longjiku|Longjiku Kaijitsu]]推下悬崖摔死， Tsuto得知消息后离家出走。
 
 # 现状
 
-Tsuto与[[Nualia|Nualia-Tobyn]]勾结，联合Goblin进攻Sandpoint。之后在玻璃工厂将[[Longjiku|Longjiku-Kaijitsu]]杀死，并且囚禁了[[Ameiko|Ameiko-Kaijistu]]。玩家最终将[[Ameiko|Ameiko-Kaijistu]]救出，Tsuto被抓。在送往Maginimar接受审判后被流放，目前下落不明。
+Tsuto与[[Nualia|Nualia Tobyn]]勾结，联合Goblin进攻Sandpoint。之后在玻璃工厂将[[Longjiku|Longjiku-Kaijitsu]]杀死，并且囚禁了[[Ameiko|Ameiko-Kaijistu]]。玩家最终将[[Ameiko|Ameiko-Kaijistu]]救出，Tsuto被抓。在送往Maginimar接受审判后被流放，目前下落不明。
 
 # 给[[Ameiko|Ameiko-Kaijistu]]的信
 
