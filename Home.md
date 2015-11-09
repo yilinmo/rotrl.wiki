@@ -3,7 +3,7 @@
 [[Doodle|http://doodle.com/poll/z9pnvrvspm5zq445]]
 
 # 冒险日志
-* [[第1次团记录|log1]]
+* [[Goblin来袭|log1]]
 * [[第2次团记录|log2]]
 * [[第3次团记录|log3]]
 * [[第4次团记录|log4]]
