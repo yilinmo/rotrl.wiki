@@ -11,7 +11,7 @@
 * [[第6次团记录|log6]]
 * [[第7次团记录|log7]]
 * [[第8次团记录|log8]]
-* [[第9次团记录|log9]]
+* [[第9次团记录|log9]]， [[Nualia日记摘要|nualia-journal-summary]]
 * [[第10次团记录|log10]], [[连环杀人线索整理|clue]]
 * [[第11次团记录|log11]]
 * [[Foxglove Manor Haunt|haunt]]
