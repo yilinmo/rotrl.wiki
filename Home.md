@@ -19,4 +19,5 @@
 # PC
 
 # NPC
+* [[Goblins Near Sandpoint|Goblins-Near-Sandpoint]]
 * [[Nualia]]
