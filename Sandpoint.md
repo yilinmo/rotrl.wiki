@@ -1,1 +1,1 @@
-小镇
+![Sandpoint](http://cdn.obsidianportal.com/assets/204951/Sandpoint_cityscape.jpg)
