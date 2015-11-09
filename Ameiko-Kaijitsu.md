@@ -1,0 +1,1 @@
+Rusty Dragon酒店的女老板，做的菜很好吃。在Longjitsu死后接管了Kaijitsu家族的财产。
