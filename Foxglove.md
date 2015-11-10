@@ -12,6 +12,7 @@
 | [[Zeeva|Zeeva Foxglove]] | Traver+Cyralie的二女儿            |
 | [[Iesha|Iesha Foxglove]] | Aldern的妻子                      |
 
+Test
 # 传言
 * 狐狸手套庄园在狐狸手套家族的掌管下已经有80余年的历史了，然而几个世纪前的那一系列灾难彻底击垮了这个曾经显赫的家族，自此之后再没有人居住在庄园，民间传闻这一庄园已经被诅咒了。
 * Foxglove Manor is known as the "Misgivings" by some locals, particularly by Varisians. It certainly has a bad reputation: sighting of strange lights in the attic windows, muffled sounds of screaming from above and below, and even rumors of a huge bat-winged devil living in the caves below the manor are but a few of the tales told about the place. The Foxglove family lived there as recently as 2 decades ago, but then a fire burned down the servants' building. [[Cyralie Foxglove]] (wife) was found dead, burnt and dashed on the rocks below the cliffs behind the house. And [[Traver Foxglove]] (husband) was found in his bedroom, dead by his own hand. The children, including young [[Aldern Foxgolve]], were sent away to be raised in Korvosa by distant relations.
