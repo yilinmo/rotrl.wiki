@@ -3,7 +3,7 @@
 [[Doodle|http://doodle.com/poll/z9pnvrvspm5zq445]]
 
 # 冒险日志
-* (Rova 23, 4707 AR) [[Swallowtail节，Goblin来袭|log1]]
+* *Rova 23, 4707 AR*: [[Swallowtail节，Goblin来袭|log1]]
 * [[善后工作，Ameiko失踪|log2]]
 * [[Tsuto的阴谋|log3]]
 * [[玻璃工厂下的神秘地城|log4]]
