@@ -1,5 +1,7 @@
 ![](https://s3.amazonaws.com/files.d20.io/images/7024217/QhygKc9zeSBCNgfKO80nRw/med.jpg?1420598205)
 
+人类盗贼。
+
 # 背景
 
 * Trait: I’m confident in my own abilities and do what I can to instill confidence in others.
