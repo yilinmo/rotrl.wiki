@@ -40,3 +40,4 @@
 # 其他情报
 * [[Sandpoint]]
 * [[Sihedron Star]]
+* [[Iomedae, the Inheritor]]
