@@ -1,5 +1,7 @@
 ![](https://s3.amazonaws.com/files.d20.io/images/6898788/t6TyqyZOfMcS-g6Gk5rRTw/med.jpg?1419867738)
 
+人类Nethys的牧师，后转信Shelyn。
+
 # 背景
 
 * Trait: I’ve spent so long in the temple that I have little practical experience dealing with people in the outside world
