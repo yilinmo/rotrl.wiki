@@ -41,3 +41,4 @@
 * [[Sandpoint]]
 * [[Sihedron Star]]
 * [[Iomedae, the Inheritor]]
+* [[Lamashtu, Mother of Monsters]]
