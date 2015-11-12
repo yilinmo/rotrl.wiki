@@ -4,9 +4,9 @@
 
 # 冒险日志
 ### 第一章,祭典与献祭
-* [[Swallowtail节，Goblin来袭|log1]]
-* [[善后工作，Ameiko失踪|log2]]
-* [[Tsuto的阴谋|log3]]
+* [[Swallowtail节，Goblin来袭|log1]]: 新教堂节日庆典，哥布林奇袭沙镇
+* [[善后工作，Ameiko失踪|log2]]: 矮人战全防御敌，天界鹰猛啃野猪
+* [[Tsuto的阴谋|log3]] 
 * [[玻璃工厂下的神秘地城|log4]]
 * [[夸赛魔与符文之井|log5]]
 * [[Goblin的巢穴，第一回|log6]]：巧贼隐身探丛林，逐一击破稳前行
