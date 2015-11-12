@@ -3,7 +3,7 @@
 [[Doodle|http://doodle.com/poll/z9pnvrvspm5zq445]]
 
 # 冒险日志
-### 祭典与献祭
+### 第一章,祭典与献祭
 * [[Swallowtail节，Goblin来袭|log1]]
 * [[善后工作，Ameiko失踪|log2]]
 * [[Tsuto的阴谋|log3]]
@@ -14,7 +14,7 @@
 * [[Goblin的巢穴，第三回|log8]]：圣光指引斗异怪，俘获佣兵探敌情
 * [[Goblin的巢穴，最终回|log9]]：幕后主使终落网，地城深处藏玄机，[[Nualia日记摘要|nualia-journal-summary]]
 
-### 邪徽与谋杀
+### 第二章,邪徽与谋杀
 * [[镇上的谋杀|log10]], [[连环杀人线索整理|clue]]
 * [[寻找真凶|log11]]
 * [[狐疑庄疑云|log12]]，[[Foxglove家族的历史|haunt]]
