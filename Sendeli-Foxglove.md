@@ -1,3 +1,3 @@
 ![Sendeli Foxglove](http://vignette3.wikia.nocookie.net/rotrl/images/8/8b/Sendeli_Foxglove.jpg/revision/latest?cb=20150521201433)
 
-Traver+Cyralie的大女儿
+[[Traver Foxglove|Traver]和[[Cyralie Foxglove|Cyralie]]的大女儿。据传在双亲死亡后，被送往在Korvosa的远房亲戚处生活。
