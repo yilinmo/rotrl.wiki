@@ -37,7 +37,7 @@
 * [Vinder家族](Vinder)
 * [[Sheriff Belor Hemlock]]
 
-# 其他情报
+# Lore
 * [[Sandpoint]]
 * [[Sihedron Star]]
 * [[Iomedae, the Inheritor]]
