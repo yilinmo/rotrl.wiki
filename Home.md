@@ -14,7 +14,7 @@
 * [[Goblin的巢穴，最终回|log9]], [[Nualia日记摘要|nualia-journal-summary]]
 * [[镇上的谋杀|log10]], [[连环杀人线索整理|clue]]
 * [[寻找真凶|log11]]
-* [[Foxglove家族的历史|haunt]]
+* [[狐疑庄疑云|log12]]，[[Foxglove家族的历史|haunt]]
 
 # PC
 * [[Tod]]
