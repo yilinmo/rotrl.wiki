@@ -45,5 +45,3 @@
 * [[Sihedron Star]]
 * [[Iomedae, the Inheritor]]
 * [[Lamashtu, Mother of Monsters]]
-
-* [[My test page|test]]
