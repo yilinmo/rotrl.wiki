@@ -1,6 +1,6 @@
 ![](https://s3.amazonaws.com/files.d20.io/images/6898788/t6TyqyZOfMcS-g6Gk5rRTw/med.jpg?1419867738)
 
-人类Nethys的牧师，后转信Shelyn。
+人类Nethys的牧师，后转信[[Shelyn|Shelyn, the Eternal Rose]]。
 
 # 背景
 
