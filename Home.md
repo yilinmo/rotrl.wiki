@@ -1,3 +1,5 @@
+[[待编辑信息认领]]
+
 # 新团召集
 
 [[Doodle|http://doodle.com/poll/88zp29vnq2gp7rax]]
@@ -46,4 +48,3 @@
 * [[Iomedae, the Inheritor]]
 * [[Lamashtu, Mother of Monsters]]
 
-[[待编辑信息认领]]
