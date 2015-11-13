@@ -18,7 +18,7 @@ Lost Coast上的一座小镇，大约有1000人口。
 * [[Ethram Valdemar]], noble
 * [[Ameiko Kaijitsu]], owner of Rusty Dragon 
 * [[Shalelu Andosana]], local ranger 
-* [[Brodert Quink]], [[Thassilonian]] expert 
+* [[Brodert Quink]], [[Thassilonian|Thassilon]] expert 
 
 # 5年前(4702AR)的三个不幸事件
 
