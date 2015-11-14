@@ -19,7 +19,7 @@
 ### 第二章,邪徽与谋杀
 * [[镇上的谋杀|log10]], [[连环杀人线索整理|clue]]
 * [[寻找真凶|log11]]
-* [[狐疑庄疑云|log12]]，[[Foxglove家族的历史|haunt]]
+* [[狐疑庄疑云|log12]] 狐疑庄幻象环生，红围巾两斩诗人，[[Foxglove家族的历史|haunt]]
 
 # Heroes of Sandpoint
 * [[Tod]]
