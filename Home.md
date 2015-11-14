@@ -24,7 +24,7 @@
 # Heroes of Sandpoint
 * [[Tod]]
 * [[Jozan]]
-* [[Rho Aias]]
+* [[Rho Aias|Aias]]
 * [[Halys]]
 * [[Maria]]
 * [[Sarah]]
