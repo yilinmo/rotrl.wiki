@@ -21,7 +21,7 @@
 * [[寻找真凶|log11]]
 * [[狐疑庄疑云|log12]]，[[Foxglove家族的历史|haunt]]
 
-# PC
+# Heroes of Sandpoint
 * [[Tod]]
 * [[Jozan]]
 * [[Rho Aias]]
