@@ -1,5 +1,7 @@
 [[待编辑信息]]
+
 [[Play-by-Post Thread|http://paizo.com/campaigns/v5748p75holba/gameplay]]
+
 # 新团召集
 
 [[Doodle|http://doodle.com/poll/88zp29vnq2gp7rax]]
