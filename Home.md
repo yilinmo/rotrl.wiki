@@ -1,6 +1,6 @@
 [[待编辑信息]]
 
-[[Play-by-Post Thread|http://paizo.com/campaigns/v5748p75holba/gameplay]]
+[[Play-by-Post Thread|http://paizo.com/campaigns/v5748p75holba/gameplay]] [[PbP发文须知]]
 
 # 新团召集
 
