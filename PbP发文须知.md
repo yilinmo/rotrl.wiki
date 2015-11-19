@@ -9,15 +9,15 @@
 5. 最终目的是帖子的内容应该很容易被整理成一个冒险日志。理想情况是所有非ooc或者spoiler的内容放到一起就是一段日志。发帖前考虑好新增加的东西能不能和之前的内容联系起来。
 
 # Spoiler的应用
-1. Spoiler的语法是[spoiler=xx]spoiler内容[/spoiler]
-2. xx可以是看到spoiler内容的条件。例如xx可以是PC名（意味着只有这个PC可以看到），可以是Perception DC=25（意味着在后面帖子里面PC可以做一个Perception检定，大于25就可以看），或者是某种特殊能力。例如下面的内容：
+* Spoiler的语法是[spoiler=xx]spoiler内容[/spoiler]
+* xx可以是看到spoiler内容的条件。例如xx可以是PC名（意味着只有这个PC可以看到），可以是Perception DC=25（意味着在后面帖子里面PC可以做一个Perception检定，大于25就可以看），或者是某种特殊能力。例如下面的内容：
 
 > The angel spoke and all who heard it wept. ” आप अच्छी तरह से मनुष्यों किया है. स्वर्ग आप एक ऋण बकाया है.”
 >
 > [spoiler=天界语]You have done well mortals. Heaven owes you a debt.[/spoiler]
 不懂天界语的PC理论上不知道spoiler里面隐藏的话。(玩家可以看，但是游戏里面的角色并不知道。当然推荐还是不要看。)
 
-3. 生成某种语言的文本可以用google translate。(例如上面的天界语实际上是Hindu语)
+* 生成某种语言的文本可以用google translate。(例如上面的天界语实际上是Hindu语)
 
 # 战斗结算问题
 目前的处理思路是先发一个帖子，把所有的动作和roll点结果都用[spoiler=action][/spoiler]隐藏起来。
