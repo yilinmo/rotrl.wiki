@@ -11,6 +11,7 @@
 # Spoiler的应用
 1. Spoiler的语法是[spoiler=xx]spoiler内容[/spoiler]
 2. xx可以是看到spoiler内容的条件。例如xx可以是PC名（意味着只有这个PC可以看到），可以是Perception DC=25（意味着在后面帖子里面PC可以做一个Perception检定，大于25就可以看），或者是某种特殊能力。例如下面的内容：
+
 > The angel spoke and all who heard it wept. ” आप अच्छी तरह से मनुष्यों किया है. स्वर्ग आप एक ऋण बकाया है.”
 >
 > [spoiler=天界语]You have done well mortals. Heaven owes you a debt.[/spoiler]
