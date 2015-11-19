@@ -16,6 +16,7 @@
 >
 > [spoiler=天界语]You have done well mortals. Heaven owes you a debt.[/spoiler]
 不懂天界语的PC理论上不知道spoiler里面隐藏的话。(玩家可以看，但是游戏里面的角色并不知道。当然推荐还是不要看。)
+
 3. 生成某种语言的文本可以用google translate。(例如上面的天界语实际上是Hindu语)
 
 # 战斗结算问题
