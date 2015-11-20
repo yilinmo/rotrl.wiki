@@ -10,20 +10,20 @@
 
 # 冒险日志
 ### 第一章,祭典与献祭
-* [[Swallowtail节，Goblin来袭|log1]]: 新教堂节日庆典，哥布林奇袭沙镇
-* [[善后工作，Ameiko失踪|log2]]: 矮人战全防御敌，天界鹰猛啃野猪
+* 新教堂节日庆典，哥布林奇袭沙镇:剧情[[Swallowtail节，Goblin来袭|log1]]
+* 矮人战全防御敌，天界鹰猛啃野猪:剧情[[善后工作，Ameiko失踪|log2]]
 * [[Tsuto的阴谋|log3]] 
 * [[玻璃工厂下的神秘地城|log4]]
 * [[夸赛魔与符文之井|log5]]
-* [[Goblin的巢穴，第一回|log6]]：巧贼隐身探丛林，逐一击破稳前行
-* [[Goblin的巢穴，第二回|log7]]：奇遇巧舌美千金，突破吊桥闯敌营
-* [[Goblin的巢穴，第三回|log8]]：圣光指引斗异怪，俘获佣兵探敌情
-* [[Goblin的巢穴，最终回|log9]]：幕后主使终落网，地城深处藏玄机，[[Nualia日记摘要|nualia-journal-summary]]
+* 巧贼隐身探丛林，逐一击破稳前行:剧情[[Goblin的巢穴，第一回|log6]]：
+* 奇遇巧舌美千金，突破吊桥闯敌营:剧情[[Goblin的巢穴，第二回|log7]]：
+* 圣光指引斗异怪，俘获佣兵探敌情:剧情[[Goblin的巢穴，第三回|log8]]：
+* 幕后主使终落网，地城深处藏玄机:剧情[[Goblin的巢穴，最终回|log9]]：，信息整理[[Nualia日记摘要|nualia-journal-summary]]
 
 ### 第二章,邪徽与谋杀
-* [[镇上的谋杀|log10]], [[连环杀人线索整理|clue]]
-* [[寻找真凶|log11]]
-* [[狐疑庄疑云|log12]] 狐疑庄幻象环生，红围巾两斩诗人，[[Foxglove家族的历史|haunt]]
+*:剧情[[镇上的谋杀|log10]], 信息整理[[连环杀人线索整理|clue]]
+*:剧情[[寻找真凶|log11]]
+* 狐疑庄幻象环生，红围巾两斩诗人:剧情[[狐疑庄疑云|log12]] ，信息整理[[Foxglove家族的历史|haunt]]
 
 # Heroes of Sandpoint
 * [[Tod]]
@@ -51,4 +51,3 @@
 * [[Sihedron Star]]
 * [[Iomedae, the Inheritor]]
 * [[Lamashtu, Mother of Monsters]]
-
