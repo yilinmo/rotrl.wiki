@@ -48,7 +48,7 @@
 ***
 >GM：[spoiler=Tod]你成功的把xx砍死了[/spoiler]
 >
->[spoiler=Jozan]Soundburst造成5点伤害，但是yy过了伤害鉴定[/spoiler]
+>[spoiler=Jozan]Soundburst造成5点伤害，但是yy过了豁免检定[/spoiler]
 >
 >[ooc]yy向Tod冲过来，两爪爪一啮咬，对Tod造成了5点伤害[/ooc]
 >
