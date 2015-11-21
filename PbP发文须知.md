@@ -43,12 +43,16 @@
 >[/spoiler]
 ***
 >Jozan:[ooc]Soundburst，移动到B3[/ooc] 
->(如果战士的起始或者结束位置有一个不在SB的范围里面，则视为SB没有打到战士)
+>（如果战士的起始或者结束位置有一个不在SB的范围里面，则视为SB没有打到战士)
 ***
 >GM：[spoiler=Tod]你成功的把xx砍死了[/spoiler]
+>
 >[spoiler=Jozan]Soundburst造成5点伤害，但是yy过了伤害鉴定[/spoiler]
+>
 >[ooc]yy向Tod冲过来，两爪爪一啮咬，对Tod造成了5点伤害[/ooc]
+>
 >Turn 1: Tod, Jozan, 敌人，**Aias**
+>
 >Turn 2:**Tod, Jozan**, 敌人， Aias
 >***
 >Tod:Tod一刀将xx的脑袋劈成了两半。(描述第一轮结算的结果，注意使用第三人称)
