@@ -19,13 +19,20 @@
 
 * 生成某种语言的文本可以用google translate。(例如上面的天界语实际上是Hindu语)
 
-# 战斗结算问题
-目前的处理思路是先发一个帖子，把所有的动作和roll点结果都用[spoiler=action][/spoiler]隐藏起来。
+# 战斗结算 V2.0
 
-之后我会告诉PC结算的结果，然后PC可以再发一个帖子把动作描述出来。与此同时下一个PC可以开始行动。
+目前的处理思路的方式是
+1. GM会首先公布先攻以及马上可以行动的Group
+2. 可以行动的pc可以按任意顺序行动，不一定要等前面结束。pc请尽可能详细描述所采用的行动，out of character部分可以用spoiler隐藏或者ooc标注。
+3. GM结算所有Group（注：如果PC一天没有行动，则视为放弃当前轮）。基于位置的结算（例如夹击，掩蔽，AOE的计算）采用either行动前的位置or行动后的位置，whichever is more beneficial to the player。例如战士本轮行动从敌人右边5尺快步到了上边，则盗贼在敌人左边(因为战士起始在右边)和下边(因为战士结束在上边)的攻击都可以计算夹击。Group结算结束GM会结算敌人的动作。
+4. 玩家可以开始Role Play上轮的行动，同时开始描述下轮的行动。
 
-例如：
->Tod：[spoiler=action]
+范例
+> GM:先攻结果为Tod 4， Jozan 3， 敌人2， Aias 1
+> Turn 1: **Tod, Jozan**(加粗部分为可以行动的group), 敌人， Aias
+>***
+>Tod：Tod绕到xx背后，劈出一刀(注意不要描述动作结果，因为没有结算)
+>[spoiler=action]
 >
 >移动到A1位置（如果要考虑借机攻击问题请更详细描述自己的移动方式）
 >
@@ -35,19 +42,17 @@
 >
 >[/spoiler]
 ***
->GM：[spoiler=Tod]
->
->你成功的把xx砍死了
->
->[/spoiler]
+>Jozan:[ooc]Soundburst，移动到B3[/ooc](如果战士的起始或者结束位置有一个不在SB的范围里面，则视为SB没有打到战士)
 ***
->Jozan:[spoiler=action]
->
->(下一个PC可以开始描述动作，不需要等第一个PC，因为结算已经完成。)
->
->[/spoiler]
-***
->Tod:Tod小心地绕到了xx的背后，一刀将它的脑袋劈成了两半。(注意使用第三人称)
-
+>GM：[spoiler=Tod]你成功的把xx砍死了[/spoiler]
+>[spoiler=Jozan]Soundburst造成5点伤害，但是yy过了伤害鉴定[/spoiler]
+>[ooc]yy向Tod冲过来，两爪爪一啮咬，对Tod造成了5点伤害[/ooc]
+>Turn 1: Tod, Jozan, 敌人，**Aias**
+>Turn 2:**Tod, Jozan**, 敌人， Aias
+>***
+>Tod:Tod一刀将xx的脑袋劈成了两半。(描述第一轮结算的结果，注意使用第三人称)
+>[spoiler]全回合攻击yy[/spoiler]（描述第二轮的动作）
+>***
+>Aias:[ooc]对yy利用rapid shot射出两箭[/ooc]
 
 
