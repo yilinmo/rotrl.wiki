@@ -7,6 +7,11 @@
   * Psioney asks Minmaximus if he can borrow his sword.
   * Psioney walks over to where Minmaximus eating and asks "**Can I borrow your sword?**"
 5. 最终目的是帖子的内容应该很容易被整理成一个冒险日志。理想情况是所有非ooc或者spoiler的内容放到一起就是一段日志。发帖前考虑好新增加的东西能不能和之前的内容联系起来。
+6. 增加每个post的信息量。比如如下的post：
+> Hayls: Hayls趴在门A上听 [ooc]我可以听到什么吗？[/ooc]
+这个post的信息量非常小。尽可能这样写
+> Hayls: Hayls趴在门A上听 [ooc]如果我听到什么异常，则通知我的同伴做好准备，然后开门。如果没有听到异常就直接开门[/ooc]
+> [spoiler]如果门A后没有任何有意义的东西，则继续开门B[/spoiler]
 
 # Spoiler的应用
 * Spoiler的语法是[spoiler=xx]spoiler内容[/spoiler]
