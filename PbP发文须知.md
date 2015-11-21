@@ -48,6 +48,7 @@
 
 范例
 > GM:先攻结果为Tod 4， Jozan 3， 敌人2， Aias 1
+>
 > Turn 1: **Tod, Jozan**(加粗部分为可以行动的group), 敌人， Aias
 >***
 >Tod：Tod绕到xx背后，劈出一刀(注意不要描述动作结果，因为没有结算)
