@@ -44,7 +44,7 @@
 >[/spoiler]
 ***
 >Jozan:[ooc]Soundburst，移动到B3[/ooc] 
->（如果战士的起始或者结束位置有一个不在SB的范围里面，则视为SB没有打到战士)
+>（如果战士的起始或者结束位置有一个不在SB的范围里面，则视为SB没有打到战士，另外这个post的顺序和先攻顺序无关。Jozan不需要等Tod的post。)
 ***
 >GM：[spoiler=Tod]你成功的把xx砍死了[/spoiler]
 >
