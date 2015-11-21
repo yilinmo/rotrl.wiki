@@ -1,14 +1,17 @@
-# Distinguish In Character and Out of Character (ooc) Text
+# Formatting is Important
 
 1. 不要以自己的身份发文。在自己的Account里面可以注册Character，然后在发文的时候可以Post as 角色名。
 2. 角色说的话请使用[b]**加粗**[/b]
-3. 所有超游的部分请用[ooc]超游部分[/ooc]变成蓝色，或者用[spoiler]隐藏部分[/spoiler]隐藏。
-4. 发文请使用第三人称，因为一个thread里面人物一直在变换，很容易就搞不清楚”我“到底指的是谁。例如如下的四种叙事方式，第四种更容易阅读：
+3. 发文请使用第三人称，因为一个thread里面人物一直在变换，很容易就搞不清楚”我“到底指的是谁。例如如下的四种叙事方式，第四种更容易阅读：
   * @ Minmaximus: “Can I see your sword?”
   * To Minmaximus “Can I see your sword?”
   * Psioney asks Minmaximus if he can borrow his sword.
   * Psioney walks over to where Minmaximus eating and asks "**Can I borrow your sword?**"
-5. 最终目的是帖子的内容应该很容易被整理成一个冒险日志。理想情况是所有非ooc或者spoiler的内容放到一起就是一段日志。发帖前考虑好新增加的东西能不能和之前的内容联系起来。
+
+# Distinguish In Character and Out of Character (ooc) Text
+
+* 所有超游的部分请用[ooc]超游部分[/ooc]变成蓝色，或者用[spoiler]隐藏部分[/spoiler]隐藏。
+* 最终目的是帖子的内容应该很容易被整理成一个冒险日志。理想情况是所有非ooc或者spoiler的内容放到一起就是一段日志。发帖前考虑好新增加的东西能不能和之前的内容联系起来。
 
 # Try to push things forward
 
@@ -76,5 +79,4 @@
 >（描述第二轮的动作）
 >***
 >Aias:[ooc]对yy利用rapid shot射出两箭[/ooc]
-
 
