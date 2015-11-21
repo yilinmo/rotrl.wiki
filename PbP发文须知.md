@@ -1,3 +1,5 @@
+# Distinguish In Character and Out of Character (ooc) Text
+
 1. 不要以自己的身份发文。在自己的Account里面可以注册Character，然后在发文的时候可以Post as 角色名。
 2. 角色说的话请使用[b]**加粗**[/b]
 3. 所有超游的部分请用[ooc]超游部分[/ooc]变成蓝色，或者用[spoiler]隐藏部分[/spoiler]隐藏。
@@ -7,7 +9,10 @@
   * Psioney asks Minmaximus if he can borrow his sword.
   * Psioney walks over to where Minmaximus eating and asks "**Can I borrow your sword?**"
 5. 最终目的是帖子的内容应该很容易被整理成一个冒险日志。理想情况是所有非ooc或者spoiler的内容放到一起就是一段日志。发帖前考虑好新增加的东西能不能和之前的内容联系起来。
-6. 增加每个post的信息量。比如如下的post：
+
+# Try to push things forward
+
+增加每个post的信息量。比如如下的post：
 
 > Hayls: Hayls趴在门A上听 [ooc]我可以听到什么吗？[/ooc]
 
@@ -17,7 +22,8 @@
 >
 > [spoiler]如果门A后没有任何有意义的东西，则继续开门B[/spoiler]
 
-# Spoiler的应用
+# Spoiler is your friend
+
 * Spoiler的语法是[spoiler=xx]spoiler内容[/spoiler]
 * xx可以是看到spoiler内容的条件。例如xx可以是PC名（意味着只有这个PC可以看到），可以是Perception DC=25（意味着在后面帖子里面PC可以做一个Perception检定，大于25就可以看），或者是某种特殊能力。例如下面的内容：
 
@@ -28,7 +34,7 @@
 
 * 生成某种语言的文本可以用google translate。(例如上面的天界语实际上是Hindu语)
 
-# 战斗结算 V2.0
+# All about combat
 
 目前的处理思路的方式是:
 
