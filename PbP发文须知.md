@@ -2,7 +2,8 @@
 
 1. 不要以自己的身份发文。在自己的Account里面可以注册Character，然后在发文的时候可以Post as 角色名。
 2. 角色说的话请使用[b]**加粗**[/b]
-3. 发文请使用第三人称，因为一个thread里面人物一直在变换，很容易就搞不清楚”我“到底指的是谁。例如如下的四种叙事方式，第四种更容易阅读：
+3. 角色独白请用[i]_斜体_[/i]
+4. 发文请使用第三人称，因为一个thread里面人物一直在变换，很容易就搞不清楚”我“到底指的是谁。例如如下的四种叙事方式，第四种更容易阅读：
   * @ Minmaximus: “Can I see your sword?”
   * To Minmaximus “Can I see your sword?”
   * Psioney asks Minmaximus if he can borrow his sword.
@@ -80,4 +81,3 @@
 >（描述第二轮的动作）
 >***
 >Aias:[ooc]对yy利用rapid shot射出两箭[/ooc]
-
