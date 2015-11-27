@@ -6,7 +6,7 @@
 
 # 新团召集
 
-[[Doodle|http://doodle.com/poll/88zp29vnq2gp7rax]]
+[[Doodle|http://doodle.com/poll/d6gzhputtw3y94d3]]
 
 # 冒险日志
 ### 第一章,祭典与献祭
