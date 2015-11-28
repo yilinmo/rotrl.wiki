@@ -4,6 +4,9 @@
 
 [[PbP发文须知]]
 
+
+[[CP, HP信息]]
+
 # 新团召集
 
 [[Doodle|http://doodle.com/poll/f3eeb4xtr8s5nf4k]]
