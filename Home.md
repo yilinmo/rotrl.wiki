@@ -4,6 +4,7 @@
 
 [[PbP发文须知]]
 
+[[PbP当前状态|PbPStatus]]
 
 [[CP, HP信息]]
 
