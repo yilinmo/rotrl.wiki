@@ -1,9 +1,9 @@
 ### Tod
 HP -18
 ### Sarah
-HP -18，隐形
+HP -18
 ### Maria
-HP -15, 隐形
+HP -15
 ### Aias
 HP -20
 ### Halys
