@@ -1,12 +1,12 @@
 ### Tod
-HP -18
+HP -5
 ### Sarah
-HP -18
+HP -5
 ### Maria
-HP -15
+HP -2
 ### Aias
-HP -20
+HP -7
 ### Halys
-HP -15
+HP -2
 ### Jozan
-HP -25 (-10 from con)
+HP -12 (-10 from con)
