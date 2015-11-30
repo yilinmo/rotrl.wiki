@@ -2,11 +2,11 @@
 
 [[Play-by-Post Thread|http://paizo.com/campaigns/v5748p75holba/gameplay&page=last]]
 
-[[PbP发文须知]]
-
-[[PbP当前状态|PbPStatus]]
+[[PbP发文须知]], [[PbP当前状态|PbPStatus]]
 
 [[CP, HP信息]]
+
+[[Level Up信息]]
 
 # 新团召集
 
