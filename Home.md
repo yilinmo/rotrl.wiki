@@ -1,8 +1,6 @@
 [[待编辑信息]]
 
-[[Play-by-Post Thread|http://paizo.com/campaigns/v5748p75holba/gameplay&page=last]]
-
-[[PbP发文须知]], [[PbP当前状态|PbPStatus]]
+[[Play-by-Post Thread|http://paizo.com/campaigns/v5748p75holba/gameplay&page=last]], [[PbP发文须知]], [[PbP当前状态|PbPStatus]]
 
 [[CP, HP信息]]
 
