@@ -10,28 +10,35 @@
 
 ## Capital District
 
-![Capital District](http://www.pathfinder-fr.org/wiki/public/upload//Parties/Partie%20143/quartier_Capital.jpg)
-
-## Keystone
-
-![Keystone](http://www.pathfinder-fr.org/wiki/public/upload//Parties/Partie%20143/Quartier_Keystone.jpg)
-
-## Dockway
-
-![Dockway](http://www.pathfinder-fr.org/wiki/public/upload//Parties/Partie%20143/quartier_docks.jpg)
+![Capital District](http://epicwords.com/attachments/13872)
 
 ## Naos
 
-![Naos](http://www.pathfinder-fr.org/wiki/public/upload//Parties/Partie%20143/Quartier_Naos_Grande%20arche.jpg)
+![Naos](http://epicwords.com/attachments/13880)
 
 * N3: Kaijitsu老宅
 * N7: Arvensoar纪念碑
 * N8: Iomedae神殿
 
+## Lowcleft
+![Lowcleft](http://epicwords.com/attachments/13878)
+
+## Keystone
+
+![Keystone](http://epicwords.com/attachments/13876)
+
+## Dockway
+
+![Dockway](http://epicwords.com/attachments/13874)
+
+## Beacon's Point
+
+![Beacon's Point](http://epicwords.com/attachments/13870)
+
 ## Orderllia
 
-![Orderllia](http://www.pathfinder-fr.org/wiki/public/upload//Parties/Partie%20143/Quartier_ordellia_1.jpg)
+![Orderllia](http://epicwords.com/attachments/13882)
 
 ## Underbridge
 
-![Underbridge](http://www.pathfinder-fr.org/wiki/public/upload//Parties/Partie%20143/Quartier_sous_le_pont.jpg)
+![Underbridge](http://epicwords.com/attachments/13884)
