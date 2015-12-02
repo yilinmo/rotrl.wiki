@@ -4,6 +4,21 @@
 
 ![地图](http://pathtogolarion.wdfiles.com/local--files/magnimar/Magnimar_Map)
 
+Magnimar在4608AR，由一群无法忍受Korvosa高压政治而出逃的人所建立。整个城市有两个重要的自然景观，其一是一个高约300尺的高台，Seacleft。将整个城市分为The summit和The shore两个大的区域。其二是从高台延伸到海里的断桥Irespan，据学者考究可能是Thassilon的遗迹。
+
+* 上城区 (The summit)
+  - Alabaster District
+  - Capital District
+  - Naos
+* 下城区 (The shore)
+  - Dockway
+  - Lowcleft
+  - Keystone
+  - Beacon's Point
+  - Ordellia
+* 贫民窟 (The shadow)
+  - Underbridge：在Irespan下面，终年不见阳光。
+
 ## Alabaster District
 
 ![Alabaster](http://cdn.obsidianportal.com/assets/207880/Alabaster_District.jpg)
