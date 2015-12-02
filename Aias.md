@@ -10,11 +10,24 @@
 * Flaw: I’m convinced of the significance of my destiny, and blind to my shortcomings and the risk of failure.
 
 # 人物卡重要信息
-## Basic
-* HP 44
-* Level 6 Paladin
-* BAB +6/+1
-* Saving
-* Fort +10 = +5(Base)+1(Con)+4(Char)
-* Ref +9 = +2(Base)+3(Dex)+4(Char)
-* Will +8 = +5(Base)-1(Wis)+4(Char)
+## 基本信息
+###Level 6 Paladin
+HP 44  
+BAB +6/+1  
+**AC**  
+AC 17 = 10 + 4(Chain Shirt) + 3(Dex)  
+Touch 13 = 10 + 3(Dex)  
+Flat-Footed 14 = 10 + 4(Chain Shirt)  
+**Saving**   
+Fort +10 = +5(Base)+1(Con)+4(Char)  
+Ref +9 = +2(Base)+3(Dex)+4(Char)  
+Will +8 = +5(Base)-1(Wis)+4(Char)  
+
+**Skills**  
+Total skills 18 = (6 Level)*3
+Diplomacy 13 = 6(Rank)+3(Class)+4(Char)
+Handel Animal 8 = 1(Rank)+3(Class)+4(Char)
+Heal 3 = 1(Rank)+3(Class)-1(Wis)
+Knowledge(Nobility) 4=1(Rank)+3(Class)+0(Int)
+Knowledge(Religion) 9=6(Rank)+3(Class)+0(Int)
+Ride 7=3(Rank)+3(Class)+3(Dex)-2(Armor)
