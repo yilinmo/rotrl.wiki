@@ -6,7 +6,7 @@
 
 ## Alabaster District
 
-![Alabaster](http://www.pathfinder-fr.org/wiki/public/upload//Parties/Partie%20143/quartier_albatre.jpg)
+![Alabaster](http://cdn.obsidianportal.com/assets/207880/Alabaster_District.jpg)
 
 ## Capital District
 
