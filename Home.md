@@ -51,6 +51,7 @@
 
 # Lore
 * [[Sandpoint]]
+* [[Magnimar, City of Monuments]]
 * [[Sihedron Star]]
 * [[Iomedae, the Inheritor]]
 * [[Lamashtu, Mother of Monsters]]
