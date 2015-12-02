@@ -24,10 +24,14 @@ Ref +9 = +2(Base)+3(Dex)+4(Char)
 Will +8 = +5(Base)-1(Wis)+4(Char)  
 
 **Skills**   
-Total skills 18 = (6 Level Pal)*(2Pal +1Human)  
-Diplomacy 13 = 6(Rank)+3(Class)+4(Char)    
-Handel Animal 8 = 1(Rank)+3(Class)+4(Char)  
-Heal 3 = 1(Rank)+3(Class)-1(Wis)  
-Knowledge(Nobility) 4=1(Rank)+3(Class)+0(Int)  
-Knowledge(Religion) 9=6(Rank)+3(Class)+0(Int)  
-Ride 7=3(Rank)+3(Class)+3(Dex)-2(Armor)  
+Total skills 18 = (6 Level Pal)*(2Pal +1Human) 
+
+
+| Skill | Value | 
+| ----- | ------ |
+| Diplomacy            | 13 = 6(Rank)+3(Class)+4(Char)    |
+| Handel Animal        | 8 = 1(Rank)+3(Class)+4(Char)  |
+| Heal                 | 3 = 1(Rank)+3(Class)-1(Wis)  |
+| Knowledge(Nobility)  | 4 = 1(Rank)+3(Class)+0(Int)  |
+| Knowledge(Religion)  | 9 = 6(Rank)+3(Class)+0(Int)  |
+| Ride                 | 7 = 3(Rank)+3(Class)+3(Dex)-2(Armor)  |
