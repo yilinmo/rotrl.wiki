@@ -1,4 +1,4 @@
-[[待编辑信息]]
+[[待编辑信息]], [[Loot]]
 
 [[Play-by-Post Thread|http://paizo.com/campaigns/v5748p75holba/gameplay&page=last]], [[PbP发文须知]], [[PbP当前状态|PbPStatus]]
 
