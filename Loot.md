@@ -15,6 +15,15 @@
 | Potion of CMW                   |       300 |             |         |
 | Potion of Gaseous form          |       750 |             |         |
 
+_add new loot table_
+
+## Sarah
+|item|cost|
+| --- | ---|
+|+2 headband of int| 4000gp|
+|lesser metamagic rod, extend|3000gp|
+
+
 ## Tod
 |item|cost|
 | --- | ---|
@@ -40,10 +49,5 @@
 | --- | ---|
 |something|money|
 
-## Sarah
-|item|cost|
-| --- | ---|
-|+2 headband of int| 4000gp|
-|lesser metamagic rod, extend|3000gp|
 
 
