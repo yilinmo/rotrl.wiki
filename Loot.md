@@ -85,6 +85,6 @@
 | +1 Full Plate卖掉+1胸甲 | 1300|
 | clw wand | 750|
 | lesser restoration wand 剩5发 | 450|
-
+| +2 wis | 4000|
 
 
