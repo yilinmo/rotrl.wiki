@@ -1,5 +1,7 @@
 [Current Equipment](https://github.com/yilinmo/rotrl/blob/master/inventory.org)
 
+# Loot list
+
 ## Old Loot
 
 | item                            | value(gp) | weight(lbs) | Comment |
@@ -48,13 +50,13 @@
 | 20pp, 56gp                      |           |             |         |
 | 500gp reward                    |           |             | from Han Mo |
 
+# Shopping plan
 
 ## Sarah
 |item|cost|
 | --- | ---|
 |+2 headband of int| 4000gp|
 |lesser metamagic rod, extend|3000gp|
-
 
 ## Tod
 |item|cost|
@@ -63,8 +65,8 @@
 
 ## Halys
 |item|cost|
-| --- | ---|
-|something|money|
+| +1 short sword | ---|
+| belt, dex +2 | ---|
 
 ## Maria
 |item|cost|
@@ -78,8 +80,9 @@
 
 ## Jozan
 |item|cost|
-| --- | ---|
-|something|money|
+| +1 Full Plate | ---|
+| clw wand | ---|
+| lesser restoration wand | ---|
 
 
 
