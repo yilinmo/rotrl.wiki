@@ -20,12 +20,25 @@
 ## Jozan
 
 ## Tod
+|item|cost|
+| --- | ---|
 
 ## Halys
+|item|cost|
+| --- | ---|
 
 ## Maria
+|item|cost|
+| --- | ---|
 
 ## Aias
+|item|cost|
+| --- | ---|
+
+## Jozan
+|item|cost|
+| --- | ---|
+|something|money|
 
 ## Sarah
 |item|cost|
