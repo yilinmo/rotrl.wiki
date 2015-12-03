@@ -1,3 +1,5 @@
+[Current Equipment](https://github.com/yilinmo/rotrl/blob/master/inventory.org)
+
 ## Old Loot
 
 | item                            | value(gp) | weight(lbs) | Comment |
