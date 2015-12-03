@@ -82,9 +82,9 @@
 ## Jozan
 |item|cost|
 | --- | ---|
-| +1 Full Plate | 2500|
+| +1 Full Plate卖掉+1胸甲 | 1300|
 | clw wand | 750|
-| lesser restoration wand | 4500|
+| lesser restoration wand 剩5发 | 450|
 
 
 
