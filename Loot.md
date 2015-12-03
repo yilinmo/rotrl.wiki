@@ -9,8 +9,8 @@
 | 3700gp                          |      3700 |          74 |         |
 | Everburning torch *2            |           |           2 |         |
 | Sihedron Medallion              |           |             |         |
-| +1 padded armor                 |      1000 |          10 |         |
-| +1 heavy pick                   |      2000 |           6 |         |
+| +1 padded armor                 |      1150 |          10 |         |
+| +1 heavy pick                   |      2300 |           6 |         |
 | Masterwork Dagger *2            |       600 |           2 |         |
 | Wand of false life (29 left)    |      2610 |             |         |
 | Wand of identify (15 left)      |       225 |             |         |
@@ -65,8 +65,9 @@
 
 ## Halys
 |item|cost|
-| +1 short sword | ---|
-| belt, dex +2 | ---|
+| --- | ---|
+| +1 short sword | 2300|
+| belt, dex +2 | 4000|
 
 ## Maria
 |item|cost|
@@ -80,9 +81,10 @@
 
 ## Jozan
 |item|cost|
-| +1 Full Plate | ---|
-| clw wand | ---|
-| lesser restoration wand | ---|
+| --- | ---|
+| +1 Full Plate | 2500|
+| clw wand | 750|
+| lesser restoration wand | 4500|
 
 
 
