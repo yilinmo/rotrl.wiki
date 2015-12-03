@@ -43,7 +43,7 @@
 | Scroll of Lightning Bolt        |       375 |             |         |
 | Scroll of Keen Edge             |       375 |             |         |
 | Pearl ring                      |       300 |             |         |
-| Adamantine longsword(masterwork) |       3000 |             |         |
+| Adamantine longsword(masterwork)|      3000 |             |         |
 | hat of disguise                 |      1800 |             |         |
 | 20pp, 56gp                      |           |             |         |
 | 500gp reward                    |           |             | from Han Mo |
