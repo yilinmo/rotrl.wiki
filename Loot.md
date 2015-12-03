@@ -86,5 +86,8 @@
 | clw wand | 750|
 | lesser restoration wand 剩5发 | 450|
 | +2 wis | 4000|
+| 抄写移除诅咒卷轴 | 187.5|
+| Elixir of swimming | 250|
+| bag of holding type I，这个没钱就不买了 | 2500|
 
 
