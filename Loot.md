@@ -49,6 +49,9 @@
 | hat of disguise                 |      1800 |             |         |
 | 20pp, 56gp                      |   256        |             |         |
 | 500gp reward                    |      500     |             | from Han Mo |
+|200pp|2000||From Foxglove Townhouse|
+
+Total：36131GP
 
 # Shopping plan
 
@@ -57,18 +60,21 @@
 | --- | ---|
 |+2 headband of int| 4000gp|
 |lesser metamagic rod, extend|3000gp|
+|Total|7000|
 
 ## Tod
 |item|cost|
 | --- | ---|
 |+1 banded mail 升级为 +1 full plate|1250GP|
 |+1 Scimitar|2315GP|
+|Total|3565|
 
 ## Halys
 |item|cost|
 | --- | ---|
-| +1 short sword | 2300|
+| mwk->+1 short sword | 2000|
 | belt, dex +2 | 4000|
+|total|6000|
 
 ## Maria
 |item|cost|
@@ -79,6 +85,7 @@
 |item|cost|
 | --- | ---|
 | belt, dex +2 | 4000|
+|total|4000|
 
 ## Jozan
 |item|cost|
@@ -90,5 +97,6 @@
 | 抄写移除诅咒卷轴 | 187.5|
 | Elixir of swimming | 250|
 | bag of holding type I，这个没钱就不买了 | 2500|
+|total|9437.5|
 
 
