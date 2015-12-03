@@ -1,3 +1,4 @@
+![The goddess Shelyn, the Eternal Rose](http://pathfinderwiki.com/wiki/File:Shelyn.jpg)
 这个坑我占了，我慢慢翻译成中文
 Shelyn (pronounced SHEHL-ihn) is the goddess of **art, beauty, love, and music**, and the half-sister of Zon-Kuthon. She started life as a relatively minor deity of beauty, art, and music, but with the destruction of her mother Thron, the former goddess of love, Shelyn gained her mother's portfolio. Shelyn continues to focus on beauty and the related areas of art and music, and has expanded upon her mother's relatively narrow view of love to include all forms of the emotion.
 
