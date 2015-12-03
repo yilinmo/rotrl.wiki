@@ -16,7 +16,38 @@
 | Potion of CLW                   |        50 |             |         |
 | Potion of CMW                   |       300 |             |         |
 
-_add new loot table_
+## Fight against Aldern
+
+| item                            | value(gp) | weight(lbs) | Comment |
+|--------------------------------:|----------:|------------:|---------|
+| +1 leather armor                |           |             |         |
+| +1 war razor (short sword)      |           |             |         |
+| Boots of Striding and Springing |           |             |         |
+| ring of protection +1           |           |             |         |
+| ring of jumping                 |           |             |         |
+| Mask, Stalker’s                 |           |             |         |
+| Noble outfit                    |       200 |             | Need repair |
+| Watch                           |       100 |             | With Aias' portrait |
+| Silver key ring                 |        10 |             |         |
+| Iron key with gem               |       100 |             | Gem's value |
+| Bronze key                      |           |             | With a roaring lion's head |
+| Chime of Opening                |      3000 |           1 | Kasanda used this to open the laboratory, 5 charges left |
+
+## Misc. from Foxglove Manor
+
+| item                            | value(gp) | weight(lbs) | Comment |
+|--------------------------------:|----------:|------------:|---------|
+| Silver dinnerware               |      1000 |             |         |
+| Cheliax wine * 8                |   100 * 8 |             |         |
+| Painting from Renowned Magnimar Artist Andosalu |       600 |             |         |
+| Scroll of Lightning Bolt        |       375 |             |         |
+| Scroll of Keen Edge             |       375 |             |         |
+| Pearl ring                      |       300 |             |         |
+| Adamantine longsword(masterwork) |       3000 |             |         |
+| hat of disguise                 |      1800 |             |         |
+| 20pp, 56gp                      |           |             |         |
+| 500gp reward                    |           |             | from Han Mo |
+
 
 ## Sarah
 |item|cost|
