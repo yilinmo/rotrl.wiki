@@ -1,3 +1,3 @@
-  | item                            | value(gp) | weight(lbs) | Comment |
+  | item | value(gp) | weight(lbs) | Comment |
   | ------------------------------- | --------- | ----------- | ------- |
-  | 3700gp                          |      3700 |          74 |         |
+  | 3700gp |      3700 |          74 |         |
