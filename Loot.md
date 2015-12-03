@@ -22,12 +22,12 @@
 
 | item                            | value(gp) | weight(lbs) | Comment |
 |--------------------------------:|----------:|------------:|---------|
-| +1 leather armor                |           |             |         |
-| +1 war razor (short sword)      |           |             |         |
-| Boots of Striding and Springing |           |             |         |
-| ring of protection +1           |           |             |         |
-| ring of jumping                 |           |             |         |
-| Mask, Stalker’s                 |           |             |         |
+| +1 leather armor                |    1150       |             |         |
+| +1 war razor (short sword)      |    2300       |             |         |
+| Boots of Striding and Springing |    5500       |             |         |
+| ring of protection +1           |    2000       |             |         |
+| ring of jumping                 |    2500       |             |         |
+| Mask, Stalker’s                 |  3500         |             |         |
 | Noble outfit                    |       200 |             | Need repair |
 | Watch                           |       100 |             | With Aias' portrait |
 | Silver key ring                 |        10 |             |         |
@@ -47,8 +47,8 @@
 | Pearl ring                      |       300 |             |         |
 | Adamantine longsword(masterwork)|      3000 |             |         |
 | hat of disguise                 |      1800 |             |         |
-| 20pp, 56gp                      |           |             |         |
-| 500gp reward                    |           |             | from Han Mo |
+| 20pp, 56gp                      |   256        |             |         |
+| 500gp reward                    |      500     |             | from Han Mo |
 
 # Shopping plan
 
