@@ -72,9 +72,9 @@ Total：36131GP
 ## Halys
 |item|cost|
 | --- | ---|
-| mwk->+1 short sword | 2000|
+| +1 short sword | 2300|
 | belt, dex +2 | 4000|
-|total|6000|
+|total|6300|
 
 ## Maria
 |item|cost|
