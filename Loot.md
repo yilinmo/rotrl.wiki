@@ -1,3 +1,5 @@
+## Old Loot
+
 | item                            | value(gp) | weight(lbs) | Comment |
 |--------------------------------:|----------:|------------:|---------|
 | 3700gp                          |      3700 |          74 |         |
@@ -12,4 +14,23 @@
 | Potion of CLW                   |        50 |             |         |
 | Potion of CMW                   |       300 |             |         |
 | Potion of Gaseous form          |       750 |             |         |
+
+
+
+## Jozan
+
+## Tod
+
+## Halys
+
+## Maria
+
+## Aias
+
+## Sarah
+|item|cost|
+| --- | ---|
+|+2 headband of int| 4000gp|
+|lesser metamagic rod, extend|3000gp|
+
 
