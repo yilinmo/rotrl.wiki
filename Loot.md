@@ -15,25 +15,25 @@
 | Potion of CMW                   |       300 |             |         |
 | Potion of Gaseous form          |       750 |             |         |
 
-
-
-## Jozan
-
 ## Tod
 |item|cost|
 | --- | ---|
+|something|money|
 
 ## Halys
 |item|cost|
 | --- | ---|
+|something|money|
 
 ## Maria
 |item|cost|
 | --- | ---|
+|something|money|
 
 ## Aias
 |item|cost|
 | --- | ---|
+|something|money|
 
 ## Jozan
 |item|cost|
