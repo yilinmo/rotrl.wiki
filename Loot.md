@@ -1,3 +1,6 @@
-  | item | value(gp) | weight(lbs) | Comment |
-  | ------------------------------- | --------- | ----------- | ------- |
-  | 3700gp |      3700 |          74 |         |
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
+
