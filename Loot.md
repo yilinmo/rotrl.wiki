@@ -13,7 +13,6 @@
 | Wand of gentle repose (17 left) |      1530 |             |         |
 | Potion of CLW                   |        50 |             |         |
 | Potion of CMW                   |       300 |             |         |
-| Potion of Gaseous form          |       750 |             |         |
 
 _add new loot table_
 
