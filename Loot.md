@@ -61,7 +61,8 @@
 ## Tod
 |item|cost|
 | --- | ---|
-|something|money|
+|+1 banded mail 升级为 +1 full plate|1250GP|
+|+1 Scimitar|2315GP|
 
 ## Halys
 |item|cost|
