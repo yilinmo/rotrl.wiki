@@ -77,7 +77,7 @@
 ## Aias
 |item|cost|
 | --- | ---|
-|something|money|
+| belt, dex +2 | 4000|
 
 ## Jozan
 |item|cost|
