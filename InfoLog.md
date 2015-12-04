@@ -16,6 +16,9 @@
 
 ###[[Xanesha的信|Xanesha]]
 
+###[[Foxglove Townhouse的线索|Foxglove Townhouse的线索]]
+**Jozan 整理的线索** 
+
 ###Norborger与Skinsaw Cult
 
 **Jozan想到的情报**  
