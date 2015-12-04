@@ -43,6 +43,8 @@ Magnimar在4608AR，由一群无法忍受Korvosa高压政治而出逃的人所�
 
 ![Keystone](http://epicwords.com/attachments/13876)
 
+* K1: Our Lady of Blessed Waters纪念碑。
+
 ## Dockway
 
 ![Dockway](http://epicwords.com/attachments/13874)
