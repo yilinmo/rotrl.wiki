@@ -11,7 +11,9 @@
 - Stories of merchants, politicians, crooked guards, and moneylenders showing up dead——their bodies mutilated, faces missing, and chests carved with seven-pointed stars——seem to be on everyone's lips, and it seems that every week brings a new victim to light.
 
 ###关于Skinsaw Man
+**Sarah推理得出结论**
 你觉得Xanesha的信还有从Quink那里得到的skinsaw cult的信息有很多矛盾。作为隐秘之神Norborger应该是不会告诉信徒为什么要杀人的。而Xanesha却说要收集贪婪的灵魂给她的Master。另外 Xanesha还说要进行Sihedron仪式，可是Norborger应该和Thassilon没有什么交集。 
 
 ###关于Foxglove老宅
+**Aias交涉收集到情报**
 问询周围的一些人，他们告诉大约几周前的一个晚上，一群木匠来将窗户封死的。 
