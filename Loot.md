@@ -174,3 +174,9 @@
 | --- | ---|
 |+1 Breast Plate|x|
 |**Total**|**x**|
+
+## shared
+|loot|cost|Need/Greed|
+| Silver key ring | 10 |----------|
+|something|money|     |
+|**Total (Need/Greed)**|**10/0**|
