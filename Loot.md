@@ -62,7 +62,8 @@
 | 20pp, 56gp                      |   256        |             |         |               |            |
 | 500gp reward                    |      500     |             | from Han Mo |               |            |
 |200pp|2000||From Foxglove Townhouse|               |            |
-|**Total**|**11006**|
+| 500gp reward                    |      500     |             | Proof of Shaz "Redshiv" Bilger's demise presented to the law at Magnimar |               |            |
+|**Total**|**11506**|
 
 # Shopping plan
 
