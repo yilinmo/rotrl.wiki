@@ -9,7 +9,7 @@
 
 *注：目前loot还没有全部认领，请PC在北京时间Dec-5-2015 11pm之前认领自己需要的loot，没有时间的话请尽量让人代为修改（微信私信）。之后维护人会在一天之内校对，并请PC确认后完成本次loot。*
 
-*注2：目前结余gp为13072.5。*
+*注2：目前结余gp为2718.5。*
 
 [Current Equipment](https://github.com/yilinmo/rotrl/blob/master/inventory.org)
 
@@ -47,8 +47,8 @@
 | Silver key ring                 |        10 |             |         | shared  |            |
 | Iron key with gem               |       100 |             | Gem's value |               |            |
 | Bronze key                      |           |             | With a roaring lion's head | shared  |            |
-| Chime of Opening                |      3000 |           1 | Kasanda used this to open the laboratory, 5 charges left |               |            |
-|**Total**|**20360**|
+| Chime of Opening                |      1500 |           1 | Kasanda used this to open the laboratory, 5 charges left |               |            |
+|**Total**|**18860**|
 
 ## Misc. from Foxglove Manor
 
