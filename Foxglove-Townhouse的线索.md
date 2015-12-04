@@ -1,5 +1,6 @@
-## 房契的大意和解读
-
+## 房契
+![房契](http://deadmoon.org/rotrl/wp-content/uploads/2013/10/FoxgloveManorDeed.png)
+###　解读
 这个房契是4624年，也就是83年前签订的，陈述方是兄弟会，兄弟会承认在Vorel Foxglove或者其后代在世的前提下，在100年之内Foxglove Manor的所有权归Foxglove家族所有，建造这个Manor实际上Vorel出了三分之二的财产，而兄弟会只贡献了三分之一。而100年以后，Foxglove Manor及其周围和地下1英里的所有土地，设施，所有权都归兄弟会所有。
 
 这里有两个疑点。
