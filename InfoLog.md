@@ -1,4 +1,5 @@
-###Maria和Jozan出去收集的情报
+###关于Magnimar的基本情况和8g
+**Maria和Jozan出去收集的情报**
 - Foxglove townhouse就在Kaijistu家的旁边。 
 - Pug's Contraptions在城最南边的Ordellia区(O7) 
 - 市政大厅在Capital District(C6)。Magnimar一共有13个法官。市政厅里面的Justice court是宣判的法庭。每个法官有自己的办公场所，统一被称为Halls of Virtues，你们可以在那里找到Bayl法官。市政大厅同时还是Lord Mayor Haldmeer Grobaras办公的地方。 
