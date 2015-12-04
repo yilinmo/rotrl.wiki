@@ -4,52 +4,52 @@
 
 ## Old Loot
 
-| item                            | value(gp) | weight(lbs) | Comment |
-|--------------------------------:|----------:|------------:|---------|
-| 3700gp                          |      3700 |          74 |         |
-| Everburning torch *2            |           |           2 |         |
-| Sihedron Medallion              |           |             |         |
-| +1 padded armor                 |      1150 |          10 |         |
-| +1 heavy pick                   |      2300 |           6 |         |
-| Masterwork Dagger *2            |       600 |           2 |         |
-| Wand of false life (29 left)    |      2610 |             |         |
-| Wand of identify (15 left)      |       225 |             |         |
-| Wand of gentle repose (17 left) |      1530 |             |         |
-| Potion of CLW                   |        50 |             |         |
-| Potion of CMW                   |       300 |             |         |
+| item                            | value(gp) | weight(lbs) | Comment | Claimed by PC |
+|--------------------------------:|----------:|------------:|---------|---------------|
+| 3700gp                          |      3700 |          74 |         |               |
+| Everburning torch *2            |           |           2 |         |               |
+| Sihedron Medallion              |           |             |         |               |
+| +1 padded armor                 |      1150 |          10 |         |               |
+| +1 heavy pick                   |      2300 |           6 |         |               |
+| Masterwork Dagger *2            |       600 |           2 |         |               |
+| Wand of false life (29 left)    |      2610 |             |         |               |
+| Wand of identify (15 left)      |       225 |             |         |               |
+| Wand of gentle repose (17 left) |      1530 |             |         |               |
+| Potion of CLW                   |        50 |             |         |               |
+| Potion of CMW                   |       300 |             |         |               |
 
 ## Fight against Aldern
 
-| item                            | value(gp) | weight(lbs) | Comment |
-|--------------------------------:|----------:|------------:|---------|
-| +1 leather armor                |    1150       |             |         |
-| +1 war razor (short sword)      |    2300       |             |         |
-| Boots of Striding and Springing |    5500       |             |         |
-| ring of protection +1           |    2000       |             |         |
-| ring of jumping                 |    2500       |             |         |
-| Mask, Stalker’s                 |  3500         |             |         |
-| Noble outfit                    |       200 |             | Need repair |
-| Watch                           |       100 |             | With Aias' portrait |
-| Silver key ring                 |        10 |             |         |
-| Iron key with gem               |       100 |             | Gem's value |
-| Bronze key                      |           |             | With a roaring lion's head |
-| Chime of Opening                |      3000 |           1 | Kasanda used this to open the laboratory, 5 charges left |
+| item                            | value(gp) | weight(lbs) | Comment | Claimed by PC |
+|--------------------------------:|----------:|------------:|---------|---------------|
+| +1 leather armor                |    1150       |             |         |               |
+| +1 war razor (short sword)      |    2300       |             |         | Halys         |
+| Boots of Striding and Springing |    5500       |             |         | Halys         |
+| ring of protection +1           |    2000       |             |         | Halys         |
+| ring of jumping                 |    2500       |             |         |               |
+| Mask, Stalker’s                 |  3500         |             |         | Halys         |
+| Noble outfit                    |       200 |             | Need repair |               |
+| Watch                           |       100 |             | With Aias' portrait |               |
+| Silver key ring                 |        10 |             |         |               |
+| Iron key with gem               |       100 |             | Gem's value |               |
+| Bronze key                      |           |             | With a roaring lion's head |               |
+| Chime of Opening                |      3000 |           1 | Kasanda used this to open the laboratory, 5 charges left |               |
 
 ## Misc. from Foxglove Manor
 
-| item                            | value(gp) | weight(lbs) | Comment |
-|--------------------------------:|----------:|------------:|---------|
-| Silver dinnerware               |      1000 |             |         |
-| Cheliax wine * 8                |   100 * 8 |             |         |
-| Painting from Renowned Magnimar Artist Andosalu |       600 |             |         |
-| Scroll of Lightning Bolt        |       375 |             |         |
-| Scroll of Keen Edge             |       375 |             |         |
-| Pearl ring                      |       300 |             |         |
-| Adamantine longsword(masterwork)|      3000 |             |         |
-| hat of disguise                 |      1800 |             |         |
-| 20pp, 56gp                      |   256        |             |         |
-| 500gp reward                    |      500     |             | from Han Mo |
-|200pp|2000||From Foxglove Townhouse|
+| item                            | value(gp) | weight(lbs) | Comment | Claimed by PC |
+|--------------------------------:|----------:|------------:|---------|---------------|
+| Silver dinnerware               |      1000 |             |         |               |
+| Cheliax wine * 8                |   100 * 8 |             |         |               |
+| Painting from Renowned Magnimar Artist Andosalu |       600 |             |         |               |
+| Scroll of Lightning Bolt        |       375 |             |         |               |
+| Scroll of Keen Edge             |       375 |             |         |               |
+| Pearl ring                      |       300 |             |         |               |
+| Adamantine longsword(masterwork)|      3000 |             |         |               |
+| hat of disguise                 |      1800 |             |         |               |
+| 20pp, 56gp                      |   256        |             |         |               |
+| 500gp reward                    |      500     |             | from Han Mo |               |
+|200pp|2000||From Foxglove Townhouse|               |
 
 Total：36131GP
 
