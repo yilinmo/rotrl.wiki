@@ -51,8 +51,17 @@
 * [[Sheriff Belor Hemlock]]
 
 # Lore
+
+## Cities and Towns
 * [[Sandpoint]]
 * [[Magnimar, City of Monuments]]
-* [[Sihedron Star]]
+
+
+## Divine Beings
+
 * [[Iomedae, the Inheritor]]
 * [[Lamashtu, Mother of Monsters]]
+* [[Norborger, the Reaper of Reputation]]
+
+## Thassilon
+* [[Sihedron Star]]
