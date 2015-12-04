@@ -18,7 +18,11 @@
 
 ###Norborger与Skinsaw Cult
 
+**Jozan想到的情报**  
+
 [[Norborger, the Reaper of Reputation]]
+
+**Jozan在Quink的藏书中搜集到的情报**  
 
 Norborger的最危险的 一个信徒组织被称为S kinsaw Cult，里面的成员都自称Skinsaw Man。据称他们每天接受Norborger的神谕，确定要谋杀的目标。隐秘之神Norborger从来不会揭示这些目标为什么要被杀掉，但是这些杀人狂却相信 他们在通过谋杀来实现Norborger的宏大计划。据称Norborger会在最终审判的时候像所有信徒展示他的计划
 
