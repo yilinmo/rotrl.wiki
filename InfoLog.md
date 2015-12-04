@@ -14,7 +14,7 @@
 **Sarah推理得出结论**  
 - 你觉得Xanesha的信还有从Quink那里得到的skinsaw cult的信息有很多矛盾。作为隐秘之神Norborger应该是不会告诉信徒为什么要杀人的。而Xanesha却说要收集贪婪的灵魂给她的Master。另外 Xanesha还说要进行Sihedron仪式，可是Norborger应该和Thassilon没有什么交集。 
 
-###[[Xanesha的信|Xansha]]
+###[[Xanesha的信|Xanesha]]
 
 ###Norborger与Skinsaw Cult
 
