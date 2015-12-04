@@ -6,6 +6,8 @@
 
 [[Level Up信息]]
 
+[[收集情报信息汇总|InfoLog]]
+
 # 新团召集
 
 [[Doodle|http://doodle.com/poll/f3eeb4xtr8s5nf4k]]
