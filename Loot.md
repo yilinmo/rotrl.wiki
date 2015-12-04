@@ -51,7 +51,7 @@
 ## Misc. from Foxglove Manor
 
 | item                            | value(gp) | weight(lbs) | Comment | Claimed by PC | Need/Greed |
-|--------------------------------:|----------:|------------:|---------|---------------|------------|
+|------------------------------:|----------:|------------:|---------|---------------|------------|
 | Silver dinnerware               |      1000 |             |         |               |            |
 | Cheliax wine * 8                |   100 * 8 |             |         |               |            |
 | Painting from Renowned Magnimar Artist Andosalu |       600 |             |         |               |            |
