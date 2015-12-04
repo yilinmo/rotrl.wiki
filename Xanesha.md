@@ -1,4 +1,16 @@
-原文翻译及解读
+## 原文
+
+Aldern,
+
+You have served us quite well. The delivery you harvested from the caverns far exceeds what I had hoped for. You may consider your debt to the Brotherhood paid in full. Yet still, I have need of you and when you awaken from your death, you should find your mind clear and able to understand this task more than in the state you lie in as I write this.
+
+You shall remember the workings of the Sihedron ritual, I trust. You seemed quite lucid at the time, but if you find after your rebirth that you have forgotten, return to your townhouse in Magnimar. My agents shall contact you there soon - no need for you to trouble the Brothers further. I shall provide you with a list of the proper victims for the Sihedron ritual in two day's time. Commit that list to memory and then destroy it before you begin your work. The ones I have selected must be marked before they die, otherwise they do my master no good and the greed in their souls will go to waste.
+
+If anyone gets in your way, you may do with them as you please. Eat them, savage them or turn them into your pawns - it matters not to me.
+
+- Xanesha, Mistress of the Seven
+ 
+## 原文翻译及解读
 
 Aldern，
 
