@@ -14,10 +14,20 @@
 **Sarah推理得出结论**  
 - 你觉得Xanesha的信还有从Quink那里得到的skinsaw cult的信息有很多矛盾。作为隐秘之神Norborger应该是不会告诉信徒为什么要杀人的。而Xanesha却说要收集贪婪的灵魂给她的Master。另外 Xanesha还说要进行Sihedron仪式，可是Norborger应该和Thassilon没有什么交集。 
 
+###[[Xanesha的信|Xansha]]
+
+###Norborger与Skinsaw Cult
+
+[[Norborger, the Reaper of Reputation]]
+
+Norborger的最危险的 一个信徒组织被称为S kinsaw Cult，里面的成员都自称Skinsaw Man。据称他们每天接受Norborger的神谕，确定要谋杀的目标。隐秘之神Norborger从来不会揭示这些目标为什么要被杀掉，但是这些杀人狂却相信 他们在通过谋杀来实现Norborger的宏大计划。据称Norborger会在最终审判的时候像所有信徒展示他的计划
+
 ###关于Foxglove老宅
 **Aias交涉收集到情报**  
 - 问询周围的一些人，他们告诉大约几周前的一个晚上，一群木匠来将窗户封死的。 
+
 **Loot**
+
 [[房契与账本|Foxglove Townhouse的线索]]
 
 ###装老鼠的铁笼子 
