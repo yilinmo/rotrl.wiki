@@ -125,7 +125,7 @@
 
 ## Maria
 |purchase|cost|Need/Greed|
-| --- | ---|----------|
+| Circlet of Persuasion | 4500|----------|
 |something|money|     |
 |**Total (Need/Greed)**|**0/0**|
 
@@ -143,7 +143,8 @@
 |purchase|cost|Need/Greed|
 | --- | ---|----------|
 | belt, dex +2 | 4000|Need |
-|**Total (Need/Greed)**|**4000/0**|
+| +1 cloak of resistance| 1000|Need |
+|**Total (Need/Greed)**|**5000/0**|
 
 |loot|cost|Need/Greed|
 | --- | ---|----------|
