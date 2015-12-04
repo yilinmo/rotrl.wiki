@@ -8,3 +8,10 @@
 - Stone of the Seers是一所魔法学校，在Keystone区(K5)。你们可以去那里的图书馆调查资料。 
 - 在你们旁边(N4)是Deverin家。目前在Magnimar主持家务的应该是Sandpoint的镇长Kendra Deverin的叔叔，Hobart Deverin。 
 - Deverin家在旁边(N5)被称为House of Welcome，实际上一家专门给Magnimar上流社会开的风月场所。这个地方本来也是一个贵族的别墅，可是前代的家主是一个有点疯的女子(而且是Calistria的信徒)，她在得知自己不能生育之后，把这个地方改造成了一个风月场所。讽刺的是，她过了两年就有了孩子。现在的家主一心想停掉这门生意，可 是却被其他贵族阻挠。 
+- Stories of merchants, politicians, crooked guards, and moneylenders showing up dead——their bodies mutilated, faces missing, and chests carved with seven-pointed stars——seem to be on everyone's lips, and it seems that every week brings a new victim to light.
+
+###关于Skinsaw Man
+你觉得Xanesha的信还有从Quink那里得到的skinsaw cult的信息有很多矛盾。作为隐秘之神Norborger应该是不会告诉信徒为什么要杀人的。而Xanesha却说要收集贪婪的灵魂给她的Master。另外 Xanesha还说要进行Sihedron仪式，可是Norborger应该和Thassilon没有什么交集。 
+
+###关于Foxglove老宅
+问询周围的一些人，他们告诉大约几周前的一个晚上，一群木匠来将窗户封死的。 
