@@ -17,7 +17,7 @@
 | Wand of gentle repose (17 left) |      1530 |             |         |               |            |
 | Potion of CLW                   |        50 |             |         |               |            |
 | Potion of CMW                   |       300 |             |         |               |            |
-**Total: 12465**
+|**Total | 12465**|
 
 ## Fight against Aldern
 
