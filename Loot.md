@@ -6,6 +6,8 @@
 * 每次主要loot后，维护人更新Loot list，并提醒PC填写自己的purchase, loot（Loot list和Shopping plan均填写），sell。在一定时间（如3天）后，维护人统计总数并提醒PC可能存在的冲突（gp不足等），并给出一定时间（如1天）调整。之后维护人将更新当前inventory信息，loot完毕。
 * 本说明为暂行规则，欢迎讨论。
 
+*注：目前有8736.5的资金缺口（算上Greed），并且loot还没有全部认领。*
+
 [Current Equipment](https://github.com/yilinmo/rotrl/blob/master/inventory.org)
 
 # Loot list
@@ -79,7 +81,7 @@
 |sell|cost|
 | --- | ---|
 |something|money|
-|**Total**|**x**|
+|**Total**|**0**|
 
 ## Tod
 |purchase|cost|Need/Greed|
@@ -96,7 +98,7 @@
 |sell|cost|
 | --- | ---|
 |something|money|
-|**Total**|**x**|
+|**Total**|**0**|
 
 ## Halys
 |purchase|cost|Need/Greed|
@@ -115,7 +117,7 @@
 |sell|cost|
 | --- | ---|
 |something|money|
-|**Total**|**x**|
+|**Total**|**0**|
 
 ## Maria
 |purchase|cost|Need/Greed|
@@ -131,7 +133,7 @@
 |sell|cost|
 | --- | ---|
 |something|money|
-|**Total**|**x**|
+|**Total**|**0**|
 
 ## Aias
 |purchase|cost|Need/Greed|
@@ -147,7 +149,7 @@
 |sell|cost|
 | --- | ---|
 |something|money|
-|**Total**|**x**|
+|**Total**|**0**|
 
 ## Jozan
 |purchase|cost|Need/Greed|
