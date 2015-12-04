@@ -12,6 +12,8 @@
 
 大部分都很正常。但是最近的三个月有一个条目频繁地出现：“Iesha's trip to Absalom”, 上面显示Aldern每周在支付一个叫做"B-7"的人200gp for Iesha's trip. Aldern每周的Oathday(周四)的午夜会去一个叫做Seven's sawmill的地方付款。但是最近一个月这个条目没有出现了。 
 
+###解读
+
 账本的信息很多，
 
 1. Aldern杀了Iesha之后，用定期给兄弟会付钱的方式掩盖Iesha死亡的事实，这个Iesha's trip to Absalom到底是伪证还是散播谣言还不知道，如果是伪证的话可以推知兄弟会和政府或者执法机关有勾结。
