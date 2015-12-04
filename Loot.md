@@ -68,6 +68,11 @@
 |something|money|     |
 |**Total (Need/Greed)**|**0/0**|
 
+|sell|cost|
+| --- | ---|
+|something|money|
+|**Total**|**x**|
+
 ## Tod
 |purchase|cost|Need/Greed|
 | --- | ---|----------|
@@ -79,6 +84,11 @@
 | --- | ---|----------|
 |something|money|     |
 |**Total (Need/Greed)**|**0/0**|
+
+|sell|cost|
+| --- | ---|
+|something|money|
+|**Total**|**x**|
 
 ## Halys
 |purchase|cost|Need/Greed|
@@ -94,6 +104,11 @@
 | ring of protection +1           |    2000       |  Greed      |
 |**Total (Need/Greed)**|**7800/2000**|
 
+|sell|cost|
+| --- | ---|
+|something|money|
+|**Total**|**x**|
+
 ## Maria
 |purchase|cost|Need/Greed|
 | --- | ---|----------|
@@ -104,6 +119,11 @@
 | --- | ---|----------|
 |something|money|     |
 |**Total (Need/Greed)**|**0/0**|
+
+|sell|cost|
+| --- | ---|
+|something|money|
+|**Total**|**x**|
 
 ## Aias
 |purchase|cost|Need/Greed|
@@ -116,19 +136,29 @@
 |something|money|     |
 |**Total (Need/Greed)**|**0/0**|
 
+|sell|cost|
+| --- | ---|
+|something|money|
+|**Total**|**x**|
+
 ## Jozan
 |purchase|cost|Need/Greed|
 | --- | ---|----------|
-| +1 Full Plate minus +1 Breast Plate| 1300|Need |
+| +1 Full Plate| 1300+x|Need |
 | clw wand | 750|Need |
 | lesser restoration wand 剩5发 | 450|Need |
 | +2 wis | 4000|Need |
 | 抄写移除诅咒卷轴 | 187.5|Need |
 | Elixir of swimming | 250|Need |
 | bag of holding type I | 2500|Greed|
-|**Total (Need/Greed)**|**6937.5/2500**|
+|**Total (Need/Greed)**|**6937.5+x/2500**|
 
 |loot|cost|Need/Greed|
 | --- | ---|----------|
 |something|money|     |
 |**Total (Need/Greed)**|**0/0**|
+
+|sell|cost|
+| --- | ---|
+|+1 Breast Plate|x|
+|**Total**|**x**|
