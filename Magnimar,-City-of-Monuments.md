@@ -34,6 +34,7 @@ Magnimar在4608AR，由一群无法忍受Korvosa高压政治而出逃的人所�
 * N3: Kaijitsu老宅
 * N7: Arvensoar纪念碑
 * N8: Iomedae神殿
+* Foxglove Townhouse:　在N11附近。
 
 ## Lowcleft
 ![Lowcleft](http://epicwords.com/attachments/13878)
