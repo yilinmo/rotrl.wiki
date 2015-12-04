@@ -1,10 +1,10 @@
 # 编辑须知
 **By Rui Xu, Dec-3-2015**
-1. Loot list中Old loot为Foxglove Manor之前的累计，Fight against Aldern与Misc. from Foxglove Manor为最新loot。请PC在新loot中找到自己需要的物品，在Claimed by PC中列出人物姓名，在Need/Greed中按情况填写。Need为很想要，Greed为有余钱时考虑；Greed优先级低于其他PC的Need。
-2. Shopping plan中每位PC有三项表格，分别为新购买物品（purchase）,拾取当前loot（loot），和贩卖已有装备（sell）。其中purchase和loot都请同样注明Need/Greed，注意请PC把Loot list中的claim拷贝到loot列表里。
-3. 原则上请每位PC负责计算自己的Shopping plan的分项total（已加粗）；维护人负责维护Loot list的total（已加粗），并核对Loot list total+sell~=purchase+loot。
-4. 每次主要loot后，维护人更新Loot list，并提醒PC填写自己的purchase, loot（Loot list和Shopping plan均填写），sell。在一定时间（如3天）后，维护人统计总数并提醒PC可能存在的冲突（gp不足等），并给出一定时间（如1天）调整。之后维护人将更新当前inventory信息，loot完毕。
-5. 本说明为暂行规则，欢迎讨论。
+* Loot list中Old loot为Foxglove Manor之前的累计，Fight against Aldern与Misc. from Foxglove Manor为最新loot。请PC在新loot中找到自己需要的物品，在Claimed by PC中列出人物姓名，在Need/Greed中按情况填写。Need为很想要，Greed为有余钱时考虑；Greed优先级低于其他PC的Need。
+* Shopping plan中每位PC有三项表格，分别为新购买物品（purchase）,拾取当前loot（loot），和贩卖已有装备（sell）。其中purchase和loot都请同样注明Need/Greed，注意请PC把Loot list中的claim拷贝到loot列表里。
+* 原则上请每位PC负责计算自己的Shopping plan的分项total（已加粗）；维护人负责维护Loot list的total（已加粗），并核对Loot list total+sell~=purchase+loot。
+* 每次主要loot后，维护人更新Loot list，并提醒PC填写自己的purchase, loot（Loot list和Shopping plan均填写），sell。在一定时间（如3天）后，维护人统计总数并提醒PC可能存在的冲突（gp不足等），并给出一定时间（如1天）调整。之后维护人将更新当前inventory信息，loot完毕。
+* 本说明为暂行规则，欢迎讨论。
 
 [Current Equipment](https://github.com/yilinmo/rotrl/blob/master/inventory.org)
 
