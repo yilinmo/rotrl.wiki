@@ -177,6 +177,6 @@
 
 ## shared
 |loot|cost|Need/Greed|
-| Silver key ring | 10 |----------|
-|something|money|     |
+| --- | ---|----------|
+| Silver key ring | 10 |
 |**Total (Need/Greed)**|**10/0**|
