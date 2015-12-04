@@ -52,8 +52,7 @@
 | 20pp, 56gp                      |   256        |             |         |               |            |
 | 500gp reward                    |      500     |             | from Han Mo |               |            |
 |200pp|2000||From Foxglove Townhouse|               |            |
-
-Total：36131GP
+*Total: 11006*
 
 # Shopping plan
 
