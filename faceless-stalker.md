@@ -5,3 +5,5 @@
 [dice=slam]1d20+2;1d6+2[/dice]
 
 [dice=sneak attack]2d6[/dice]
+
+[dice=Grab]1d20+11[/dice]
