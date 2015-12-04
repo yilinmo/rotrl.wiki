@@ -1,10 +1,4 @@
-Aias先占个坑，稍后翻译。
+Sihedron Rune 是一个七个尖刀状的形状组成的一个星形的标识。代表了[[Thassilon]]早起所崇敬的七种道德品质。
+然而，随着[[Thassilon]]帝国的衰败，这个符号更多的开始用于指代七种罪恶，七个符文之主，或者[[Thassilon]]魔法中的七个门派。有些时候还会表示七种skymetals或者简单的表示古代的魔法之力。
 
-The Sihedron Rune is a seven-pointed star that symbolized the seven virtues of rule of early Thassilon. With the decline of the empire, the rune became more closely associated with the seven vices,[1] the seven runelords, the seven schools and Thassilonian magic, the seven skymetals, and the power of magic.[2]
-
-The rune is found on many Thassilonian ruins, objects, and artifacts, including:
-
-The Sihedron, or Shattered Star, an artifact of immense power.[2]
-Sihedron medallions, tomes, rings, and other objects denoting Thassilonian loyalty.[3]
-Relics and temples of the deceased goddess Lissala, who is depicted with a Sihedron for a head.[4]
-The Sihedron Circle at Rimeskull[5]
+在众多的[[Thassilon]]遗迹中，都能找到这种符文。
