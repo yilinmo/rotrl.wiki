@@ -17,7 +17,7 @@
 | Wand of gentle repose (17 left) |      1530 |             |         |               |            |
 | Potion of CLW                   |        50 |             |         |               |            |
 | Potion of CMW                   |       300 |             |         |               |            |
-**Total: 12465gp**
+**Total gp: 12465**
 
 ## Fight against Aldern
 
@@ -35,7 +35,7 @@
 | Iron key with gem               |       100 |             | Gem's value |               |            |
 | Bronze key                      |           |             | With a roaring lion's head |               |            |
 | Chime of Opening                |      3000 |           1 | Kasanda used this to open the laboratory, 5 charges left |               |            |
-**Total: 20360gp**
+**Total gp: 20360**
 
 ## Misc. from Foxglove Manor
 
@@ -52,7 +52,7 @@
 | 20pp, 56gp                      |   256        |             |         |               |            |
 | 500gp reward                    |      500     |             | from Han Mo |               |            |
 |200pp|2000||From Foxglove Townhouse|               |            |
-**Total: 11006gp**
+**Total gp: 11006**
 
 # Shopping plan
 
