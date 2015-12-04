@@ -35,7 +35,7 @@
 | Iron key with gem               |       100 |             | Gem's value |               |            |
 | Bronze key                      |           |             | With a roaring lion's head |               |            |
 | Chime of Opening                |      3000 |           1 | Kasanda used this to open the laboratory, 5 charges left |               |            |
-**Total: 20360**
+|**Total**|**20360**|
 
 ## Misc. from Foxglove Manor
 
@@ -52,7 +52,7 @@
 | 20pp, 56gp                      |   256        |             |         |               |            |
 | 500gp reward                    |      500     |             | from Han Mo |               |            |
 |200pp|2000||From Foxglove Townhouse|               |            |
-**Total: 11006**
+|**Total**|**11006**|
 
 # Shopping plan
 
@@ -61,60 +61,60 @@
 | --- | ---|----------|
 |+2 headband of int| 4000gp|Need |
 |lesser metamagic rod, extend|3000gp|Need |
-**Total purchase (Need/Greed): 7000/0**
+|**Total (Need/Greed)**|**7000/0**|
 
 |loot|cost|Need/Greed|
 | --- | ---|----------|
 |something|money|     |
-*Total loot (Need/Greed): 0/0*
+|**Total (Need/Greed)**|**0/0**|
 
 ## Tod
 |purchase|cost|Need/Greed|
 | --- | ---|----------|
 |+1 banded mail 升级为 +1 full plate|1250GP|Need |
 |+1 Scimitar|2315GP|Need |
-**Total purchase (Need/Greed): 3565/0**
+|**Total (Need/Greed)**|**3565/0**|
 
 |loot|cost|Need/Greed|
 | --- | ---|----------|
 |something|money|     |
-*Total loot (Need/Greed): 0/0*
+|**Total (Need/Greed)**|**0/0**|
 
 ## Halys
 |purchase|cost|Need/Greed|
 | --- | ---|----------|
 | +1 short sword | 2300|Need |
 | belt, dex +2 | 4000|Need |
-**Total purchase (Need/Greed): 6300/0**
+|**Total (Need/Greed)**|**6300/0**|
 
 |loot|cost|Need/Greed|
 | --- | ---|----------|
 | +1 war razor (short sword)      |    2300       |  Need       |
 | Boots of Striding and Springing |    5500       |  Need       |
 | ring of protection +1           |    2000       |  Greed      |
-*Total loot (Need/Greed): 7800/2000*
+|**Total (Need/Greed)**|**7800/2000**|
 
 ## Maria
 |purchase|cost|Need/Greed|
 | --- | ---|----------|
 |something|money|     |
-**Total purchase (Need/Greed): 0/0**
+|**Total (Need/Greed)**|**0/0**|
 
 |loot|cost|Need/Greed|
 | --- | ---|----------|
 |something|money|     |
-*Total loot (Need/Greed): 0/0*
+|**Total (Need/Greed)**|**0/0**|
 
 ## Aias
 |purchase|cost|Need/Greed|
 | --- | ---|----------|
 | belt, dex +2 | 4000|Need |
-**Total purchase (Need/Greed): 4000/0**
+|**Total (Need/Greed)**|**4000/0**|
 
 |loot|cost|Need/Greed|
 | --- | ---|----------|
 |something|money|     |
-*Total loot (Need/Greed): 0/0*
+|**Total (Need/Greed)**|**0/0**|
 
 ## Jozan
 |purchase|cost|Need/Greed|
@@ -126,9 +126,9 @@
 | 抄写移除诅咒卷轴 | 187.5|Need |
 | Elixir of swimming | 250|Need |
 | bag of holding type I | 2500|Greed|
-**Total purchase (Need/Greed): 6937.5/2500**
+|**Total (Need/Greed)**|**6937.5/2500**|
 
 |loot|cost|Need/Greed|
 | --- | ---|----------|
 |something|money|     |
-*Total loot (Need/Greed): 0/0*
+|**Total (Need/Greed)**|**0/0**|
