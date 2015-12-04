@@ -17,3 +17,13 @@
 ###关于Foxglove老宅
 **Aias交涉收集到情报**
 问询周围的一些人，他们告诉大约几周前的一个晚上，一群木匠来将窗户封死的。 
+
+###装老鼠的铁笼子 
+- 趁着太阳还没有落山，你们赶到了位于城南的Pug's Contraptions。店主名叫Morgamer Pug，是一个半身人。你们向他打听了关于笼子的事情。“哦，这个笼子啊。我们店做很多这种笼子。”。你们看到他身后的货架上的确摆了很多笼子。"这个笼子是装 鸟的，贵族们都很喜欢。"你们继续问了一下关于Aldern的事情。"哦，你们说的是一个穿蓝衣服的挺俊俏的年轻人是不是，他好像一个多月前来这里订了好几个笼 子。后来我让伙计送到Naos他们家里去了。"
+
+###目前的线索 
+- 韩墨的推荐信 
+- Seven's sawmill (但是你们并不知道这个在哪，周围的邻居们也不知道) 
+- 图书馆查关于Tian-Xia的信息 
+- 另外这个是Foxglove庄园你们探索的额外loot, rookie没有更新: You also find the corpse of notorious one-armed bandit Shaz "Redshiv" Bilger, partially eaten by the bat. Proof of his demise presented to the law at Magnimar is worth 500gp reward. 
+Seven's Sawmill的情报，图书馆+6知识 
