@@ -1,6 +1,6 @@
 #Thassilon
 
-Aias先认领了 满满翻译。
+Aias先认领了 慢慢翻译。
 
 | Thassilon |   |  
 | ----- | ------ |
