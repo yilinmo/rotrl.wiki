@@ -57,40 +57,67 @@
 # Shopping plan
 
 ## Sarah
-|item|cost|Need/Greed|
+|purchase|cost|Need/Greed|
 | --- | ---|----------|
 |+2 headband of int| 4000gp|Need |
 |lesser metamagic rod, extend|3000gp|Need |
 **Total gp (Need/Greed): 7000/0**
 
+|loot|cost|Need/Greed|
+| --- | ---|----------|
+|something|money|     |
+*Total gp (Need/Greed): 0/0*
+
 ## Tod
-|item|cost|Need/Greed|
+|purchase|cost|Need/Greed|
 | --- | ---|----------|
 |+1 banded mail 升级为 +1 full plate|1250GP|Need |
 |+1 Scimitar|2315GP|Need |
 **Total gp (Need/Greed): 3565/0**
 
+|loot|cost|Need/Greed|
+| --- | ---|----------|
+|something|money|     |
+*Total gp (Need/Greed): 0/0*
+
 ## Halys
-|item|cost|Need/Greed|
+|purchase|cost|Need/Greed|
 | --- | ---|----------|
 | +1 short sword | 2300|Need |
 | belt, dex +2 | 4000|Need |
 **Total gp (Need/Greed): 6300/0**
 
+|loot|cost|Need/Greed|
+| --- | ---|----------|
+| +1 war razor (short sword)      |    2300       |  Need       |
+| Boots of Striding and Springing |    5500       |  Need       |
+| ring of protection +1           |    2000       |  Greed      |
+*Total gp (Need/Greed): 7800/2000*
+
 ## Maria
-|item|cost|Need/Greed|
+|purchase|cost|Need/Greed|
 | --- | ---|----------|
 |something|money|     |
 **Total gp (Need/Greed): 0/0**
 
+|loot|cost|Need/Greed|
+| --- | ---|----------|
+|something|money|     |
+*Total gp (Need/Greed): 0/0*
+
 ## Aias
-|item|cost|Need/Greed|
+|purchase|cost|Need/Greed|
 | --- | ---|----------|
 | belt, dex +2 | 4000|Need |
 **Total gp (Need/Greed): 4000/0**
 
+|loot|cost|Need/Greed|
+| --- | ---|----------|
+|something|money|     |
+*Total gp (Need/Greed): 0/0*
+
 ## Jozan
-|item|cost|Need/Greed|
+|purchase|cost|Need/Greed|
 | --- | ---|----------|
 | +1 Full Plate minus +1 Breast Plate| 1300|Need |
 | clw wand | 750|Need |
@@ -100,3 +127,8 @@
 | Elixir of swimming | 250|Need |
 | bag of holding type I | 2500|Greed|
 **Total gp (Need/Greed): 6937.5/2500**
+
+|loot|cost|Need/Greed|
+| --- | ---|----------|
+|something|money|     |
+*Total gp (Need/Greed): 0/0*
