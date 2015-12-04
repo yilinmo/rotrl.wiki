@@ -1,12 +1,13 @@
 # 编辑须知
 **By Rui Xu, Dec-3-2015**
-* Loot list中Old loot为Foxglove Manor之前的累计，Fight against Aldern与Misc. from Foxglove Manor为最新loot。请PC在新loot中找到自己需要的物品，在Claimed by PC中列出人物姓名，在Need/Greed中按情况填写。Need为很想要，Greed为有余钱时考虑；Greed优先级低于其他PC的Need。
+* Loot list中Old loot为Foxglove Manor之前的累计财产，Fight against Aldern与Misc. from Foxglove Manor为最新loot。请PC在新loot中找到自己需要的物品，在Claimed by PC中列出人物姓名，在Need/Greed中按情况填写。Need为很想要，Greed为有余钱时考虑；Greed优先级低于其他PC的Need。
 * Shopping plan中每位PC有三项表格，分别为新购买物品（purchase）,拾取当前loot（loot），和贩卖已有装备（sell）。其中purchase和loot都请同样注明Need/Greed，注意请PC把Loot list中的claim拷贝到loot列表里。
+* 不卖掉的共同财产请在Claimed by PC栏目中写为shared，并维护到Shopping plan中。原则上维护人负责处理这部分。Loot完毕后所有未被PC认领或标记为shared的就卖钱了。
 * 原则上请每位PC负责计算自己的Shopping plan的分项total（已加粗）；维护人负责维护Loot list的total（已加粗），并核对Loot list total+sell~=purchase+loot。
 * 每次主要loot后，维护人更新Loot list，并提醒PC填写自己的purchase, loot（Loot list和Shopping plan均填写），sell。在一定时间（如3天）后，维护人统计总数并提醒PC可能存在的冲突（gp不足等），并给出一定时间（如1天）调整。之后维护人将更新当前inventory信息，loot完毕。
 * 本说明为暂行规则，欢迎讨论。
 
-*注：目前有8736.5的资金缺口（算上Greed），并且loot还没有全部认领。*
+*注：目前loot还没有全部认领，请PC在北京时间Dec-5-2015 11pm之前认领自己需要的loot，没有时间的话请尽量让人代为修改（微信私信）。之后维护人会在一天之内校对，并请PC确认后完成本次loot。*
 
 [Current Equipment](https://github.com/yilinmo/rotrl/blob/master/inventory.org)
 
@@ -17,8 +18,8 @@
 | item                            | value(gp) | weight(lbs) | Comment | Claimed by PC | Need/Greed |
 |--------------------------------:|----------:|------------:|---------|---------------|------------|
 | 3700gp                          |      3700 |          74 |         |               |            |
-| Everburning torch *2            |           |           2 |         |               |            |
-| Sihedron Medallion              |           |             |         |               |            |
+| Everburning torch *2            |           |           2 |         | shared    |            |
+| Sihedron Medallion              |           |             |         | shared    |            |
 | +1 padded armor                 |      1150 |          10 |         |               |            |
 | +1 heavy pick                   |      2300 |           6 |         |               |            |
 | Masterwork Dagger *2            |       600 |           2 |         |               |            |
@@ -41,9 +42,9 @@
 | Mask, Stalker’s                 |  3500         |             |         |               |            |
 | Noble outfit                    |       200 |             | Need repair |               |            |
 | Watch                           |       100 |             | With Aias' portrait |               |            |
-| Silver key ring                 |        10 |             |         |               |            |
+| Silver key ring                 |        10 |             |         | shared  |            |
 | Iron key with gem               |       100 |             | Gem's value |               |            |
-| Bronze key                      |           |             | With a roaring lion's head |               |            |
+| Bronze key                      |           |             | With a roaring lion's head | shared  |            |
 | Chime of Opening                |      3000 |           1 | Kasanda used this to open the laboratory, 5 charges left |               |            |
 |**Total**|**20360**|
 
