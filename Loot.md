@@ -57,47 +57,46 @@
 # Shopping plan
 
 ## Sarah
-|item|cost|
-| --- | ---|
-|+2 headband of int| 4000gp|
-|lesser metamagic rod, extend|3000gp|
-|Total|7000|
+|item|cost|Need/Greed|
+| --- | ---|----------|
+|+2 headband of int| 4000gp|Need |
+|lesser metamagic rod, extend|3000gp|Need |
+**Total gp (Need/Greed): 7000/0**
 
 ## Tod
-|item|cost|
-| --- | ---|
-|+1 banded mail 升级为 +1 full plate|1250GP|
-|+1 Scimitar|2315GP|
-|Total|3565|
+|item|cost|Need/Greed|
+| --- | ---|----------|
+|+1 banded mail 升级为 +1 full plate|1250GP|Need |
+|+1 Scimitar|2315GP|Need |
+**Total gp (Need/Greed): 3565/0**
 
 ## Halys
-|item|cost|
-| --- | ---|
-| +1 short sword | 2300|
-| belt, dex +2 | 4000|
-|total|6300|
+|item|cost|Need/Greed|
+| --- | ---|----------|
+| +1 short sword | 2300|Need |
+| belt, dex +2 | 4000|Need |
+**Total gp (Need/Greed): 6300/0**
 
 ## Maria
-|item|cost|
-| --- | ---|
-|something|money|
+|item|cost|Need/Greed|
+| --- | ---|----------|
+|something|money|     |
+**Total gp (Need/Greed): 0/0**
 
 ## Aias
-|item|cost|
-| --- | ---|
-| belt, dex +2 | 4000|
-|total|4000|
+|item|cost|Need/Greed|
+| --- | ---|----------|
+| belt, dex +2 | 4000|Need |
+**Total gp (Need/Greed): 4000/0**
 
 ## Jozan
-|item|cost|
-| --- | ---|
-| +1 Full Plate minus +1 Breast Plate| 1300|
-| clw wand | 750|
-| lesser restoration wand 剩5发 | 450|
-| +2 wis | 4000|
-| 抄写移除诅咒卷轴 | 187.5|
-| Elixir of swimming | 250|
-| bag of holding type I，这个没钱就不买了 | 2500|
-|total|9437.5|
-
-
+|item|cost|Need/Greed|
+| --- | ---|----------|
+| +1 Full Plate minus +1 Breast Plate| 1300|Need |
+| clw wand | 750|Need |
+| lesser restoration wand 剩5发 | 450|Need |
+| +2 wis | 4000|Need |
+| 抄写移除诅咒卷轴 | 187.5|Need |
+| Elixir of swimming | 250|Need |
+| bag of holding type I | 2500|Greed|
+**Total gp (Need/Greed): 6937.5/2500**
