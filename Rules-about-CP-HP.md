@@ -1,6 +1,6 @@
 ###基本信息
 
-**从roll20搬运**
+*从roll20搬运*
 
 在线规则书：http://paizo.com/pathfinderRPG/prd/
 
