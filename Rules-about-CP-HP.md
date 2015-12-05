@@ -7,12 +7,9 @@
 
 
 做卡规则：
-
-只开放核心规则。初始等级为Lv1，未来加入角色等级由队伍平均等级决定。
-
-GM做卡为15点购买，PC需提供人物基本信息，包括姓名、职业、性别以及种族。
-
-PC自己做卡为18点购买。自己制作token以及输入人物卡(https://wiki.roll20.net/Pathfinder_Character_Sheet )可获得1点Hero Points。额外的背景故事可增加2 Hero Points。
+* 只开放核心规则。初始等级为Lv1，未来加入角色等级由队伍平均等级决定。
+* GM做卡为15点购买，PC需提供人物基本信息，包括姓名、职业、性别以及种族。
+* PC自己做卡为18点购买。自己制作token以及输入人物卡(https://wiki.roll20.net/Pathfinder_Character_Sheet )可获得1点Hero Points。额外的背景故事可增加2 Hero Points。
 
 
 神祇与对应领域：
