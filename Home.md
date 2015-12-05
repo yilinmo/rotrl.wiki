@@ -1,4 +1,6 @@
-[[待编辑信息]], [[Loot|https://github.com/yilinmo/rotrl/wiki/Loot-20151203,-after-Foxglove-Manor]]
+[[待编辑信息]]
+
+[[Loot]]
 
 [[Play-by-Post Thread|http://paizo.com/campaigns/v5748p75holba/gameplay&page=last]], [[PbP发文须知]], [[PbP当前状态|PbPStatus]]
 
