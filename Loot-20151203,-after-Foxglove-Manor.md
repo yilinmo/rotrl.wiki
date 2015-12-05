@@ -10,6 +10,7 @@
 *注2：目前gp缺口为2781.5；其中Greed为2000(Halys)+2500(Jozan)=4500，因此不算Greed结余1718.5。*
 
 *更新：已校对完毕loot，并与DM确认购买所有Need和Greed，欠2781.5gp。*
+*注3：目前默认贩卖了所有shared consumable（wand，potion等），请PC在Dec-6-2015 11:59pm前选购需要的物品。*
 
 [Current Equipment](https://github.com/yilinmo/rotrl/blob/master/inventory.org)
 
