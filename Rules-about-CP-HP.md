@@ -2,15 +2,13 @@
 
 在线规则书：http://paizo.com/pathfinderRPG/prd/
 
-3.5 / Pathfinder 区别：http://www.giantitp.com/forums/showthread.php?1368...
+3.5 / Pathfinder 区别：http://www.giantitp.com/forums/showthread.php?136890-The-3-5-Pathfinder-Handbook
 
 做卡规则：
 只开放核心规则。初始等级为Lv1，未来加入角色等级由队伍平均等级决定。
 GM做卡为15点购买，PC需提供人物基本信息，包括姓名、职业、性别以及种族。
 PC自己做卡为18点购买。自己制作token以及输入人物卡(https://wiki.roll20.net/Pathfinder_Character_Sheet )可获得1点Hero Points。额外的背景故事可增加2 Hero Points。
 
-参与游戏前请联系GM做一下单人测试，时间大约为20分钟。
-完成测试名单： Lunzy, Jerryzx, Duan, Conan
 神祇与对应领域：
 http://pathfinder.wikia.com/wiki/Portal:Religion
 理论上所有Major非邪恶神都可以选。本地区以Erastil，Abadar，Shelyn，Gozreh，Sarenrae，Desna信仰最为常见。
@@ -19,7 +17,7 @@ http://pathfinder.wikia.com/wiki/Portal:Religion
 特殊规则：Character Background：
 所有PC需选择自己的Trait, Ideal, Bond, Flaw
 一些可选项在以下pdf的37-42页（此pdf为dnd第五版规则，只有37-42页右边的trait, ideal, bond, flaw可以作为参考，其他规则和本战役无关）
-http://media.wizards.com/2014/downloads/dnd/Player...
+http://media.wizards.com/2014/downloads/dnd/PlayerDnDBasicRules_v0.2.pdf
 
 特殊规则：Hero Points（以下简称HP）：
 获得HP：
@@ -40,7 +38,7 @@ http://media.wizards.com/2014/downloads/dnd/Player...
 其他重要的group service根据情况增加CP（例如制作Macro，token，帮助输入Monster资料等等）。
 
 使用CP：
-重置当前人物的1项法术(针对Bard, Sor)，专长，或者职业特性选择：2CP(具体参见Retraining, 只有Hit Point不可retrain)
+重置当前人物的1项法术(针对Bard, Sor)，专长，或者职业特性选择：2CP(具体参见[Retraining|http://paizo.com/pathfinderRPG/prd/ultimateCampaign/campaignSystems/retraining.html], 只有Hit Point不可retrain)
 开放1项扩展规则 ： 5CP
 增加1个魔法物品到未来战役的loot table：5-10CP（基于魔法物品等级）
 永久增加某项属性1点（每项属性限1次）：10CP
