@@ -38,7 +38,7 @@ http://media.wizards.com/2014/downloads/dnd/PlayerDnDBasicRules_v0.2.pdf
 其他重要的group service根据情况增加CP（例如制作Macro，token，帮助输入Monster资料等等）。
 
 使用CP：
-重置当前人物的1项法术(针对Bard, Sor)，专长，或者职业特性选择：2CP(具体参见[Retraining|http://paizo.com/pathfinderRPG/prd/ultimateCampaign/campaignSystems/retraining.html], 只有Hit Point不可retrain)
+重置当前人物的1项法术(针对Bard, Sor)，专长，或者职业特性选择：2CP(具体参见[[Retraining|http://paizo.com/pathfinderRPG/prd/ultimateCampaign/campaignSystems/retraining.html]], 只有Hit Point不可retrain)
 开放1项扩展规则 ： 5CP
 增加1个魔法物品到未来战役的loot table：5-10CP（基于魔法物品等级）
 永久增加某项属性1点（每项属性限1次）：10CP
