@@ -9,7 +9,8 @@
 
 *注：目前loot还没有全部认领，请PC在北京时间Dec-5-2015 11pm之前认领自己需要的loot，没有时间的话请尽量让人代为修改（微信私信）。之后维护人会在一天之内校对，并请PC确认后完成本次loot。*
 
-*注2：目前gp缺口为2781.5；其中Greed为2000(Halys)+2500(Jozan)=4500，因此不算Greed结余1718.5。*
+*注2：目前gp缺口为2781.5；其中Greed为2000(Halys)+2500(Jozan)=4500，因此不算Greed结余1718.5。
+*
 
 [Current Equipment](https://github.com/yilinmo/rotrl/blob/master/inventory.org)
 
