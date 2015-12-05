@@ -6,15 +6,13 @@
 * 每次主要loot后，维护人更新Loot list，并提醒PC填写自己的purchase, loot（Loot list和Shopping plan均填写），sell。在一定时间（如3天）后，维护人统计总数并提醒PC可能存在的冲突（gp不足等），并给出一定时间（如1天）调整。之后维护人将更新当前inventory信息，loot完毕。
 * 本说明为暂行规则，欢迎讨论。
 
-*注：目前loot还没有全部认领，请PC在北京时间Dec-5-2015 11pm之前认领自己需要的loot，没有时间的话请尽量让人代为修改（微信私信）。之后维护人会在一天之内校对，并请PC确认后完成本次loot。*
-
-*注2：目前gp缺口为2781.5；其中Greed为2000(Halys)+2500(Jozan)=4500，因此不算Greed结余1718.5。*
+**北京时间Dec-4-2015更新：**
+* 目前loot还没有全部认领，请PC在北京时间Dec-5-2015 11pm之前认领自己需要的loot，没有时间的话请尽量让人代为修改（微信私信）。之后维护人会在一天之内校对，并请PC确认后完成本次loot。*
+* 目前gp缺口为2781.5；其中Greed为2000(Halys)+2500(Jozan)=4500，因此不算Greed结余1718.5。*
 
 **北京时间Dec-6-2015 1:30am更新：**
-
-*已校对完毕loot，并与DM确认购买所有Need和Greed，欠2781.5gp。*
-
-*注3：目前默认贩卖了所有shared consumable（wand，potion等），请PC在北京时间Dec-6-2015 11:59pm前选购需要的物品。*
+* 已校对完毕loot，并与DM确认购买所有Need和Greed，欠2781.5gp。*
+* 目前默认贩卖了所有shared consumable（wand，potion等），请PC在北京时间Dec-6-2015 11:59pm前选购需要的物品。*
 
 [Current Equipment](https://github.com/yilinmo/rotrl/blob/master/inventory.org)
 
