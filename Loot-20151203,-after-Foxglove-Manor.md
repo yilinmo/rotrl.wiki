@@ -15,6 +15,7 @@
 * 目前默认贩卖了所有shared consumable（wand，potion等），请PC在北京时间Dec-6-2015 11:59pm前选购需要的物品。
 
 [[Inventory-pre|https://github.com/yilinmo/rotrl/wiki/Inventory-before-20151203]]
+
 [[Inventory-post|https://github.com/yilinmo/rotrl/wiki/Inventory-after-20151203]]
 
 # Loot list
