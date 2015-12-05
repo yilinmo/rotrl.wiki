@@ -1,8 +1,8 @@
-#**从roll20搬运**
+**从roll20搬运**
 
-##在线规则书：http://paizo.com/pathfinderRPG/prd/
+在线规则书：http://paizo.com/pathfinderRPG/prd/
 
-##3.5 / Pathfinder 区别：http://www.giantitp.com/forums/showthread.php?136890-The-3-5-Pathfinder-Handbook
+3.5 / Pathfinder 区别：http://www.giantitp.com/forums/showthread.php?136890-The-3-5-Pathfinder-Handbook
 
 ##做卡规则：
 * 只开放核心规则。初始等级为Lv1，未来加入角色等级由队伍平均等级决定。
