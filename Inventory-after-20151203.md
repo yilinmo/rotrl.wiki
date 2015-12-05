@@ -1,3 +1,5 @@
+**请DM check一下weight**
+
 ## Shared
 | item                            | value(gp) | weight(lbs) | Comment |
 |---------------------------------|-----------|-------------|---------|
