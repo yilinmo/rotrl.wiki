@@ -31,7 +31,7 @@ Magnimar在4608AR，由一群无法忍受Korvosa高压政治而出逃的人所�
 
 ![Naos](http://epicwords.com/attachments/13880)
 
-* N3: Kaijitsu老宅
+* N3: Kaijitsu老宅。Kaijitsu的老宅就建在Seacleft的边上，透过客厅的窗户，可以看到整个Magnimar的下城区。Ameiko的祖父很早就买下了这个地方，后来我们家搬去Sandpoint，Magnimar的很多贵族还想要买这个宅子，可是她父亲一直没同意。
 * N7: Arvensoar纪念碑
 * N8: Iomedae神殿
 * Foxglove Townhouse:　在N11附近。
