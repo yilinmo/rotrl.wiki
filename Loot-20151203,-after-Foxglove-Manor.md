@@ -1,3 +1,5 @@
+[[Inventory-pre|https://github.com/yilinmo/rotrl/wiki/Inventory-before-20151203]]
+
 ## 编辑须知
 * Loot list中Old loot为Foxglove Manor之前的累计财产，Fight against Aldern与Misc. from Foxglove Manor为最新loot。请PC在新loot中找到自己需要的物品，在Claimed by PC中列出人物姓名，在Need/Greed中按情况填写。Need为很想要，Greed为有余钱时考虑；Greed优先级低于其他PC的Need。
 * Shopping plan中每位PC有三项表格，分别为新购买物品（purchase）,拾取当前loot（loot），和贩卖已有装备（sell）。其中purchase和loot都请同样注明Need/Greed，注意请PC把Loot list中的claim拷贝到loot列表里。
@@ -14,7 +16,7 @@
 * 已校对完毕loot，并与DM确认购买所有Need和Greed，欠2781.5gp。
 * 目前默认贩卖了所有shared consumable（wand，potion等），请PC在北京时间Dec-6-2015 11:59pm前选购需要的物品。
 
-[Current Equipment](https://github.com/yilinmo/rotrl/blob/master/inventory.org)
+[[Inventory-post|https://github.com/yilinmo/rotrl/wiki/Inventory-after-20151203]]
 
 # Loot list
 
