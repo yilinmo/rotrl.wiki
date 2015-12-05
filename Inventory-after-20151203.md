@@ -18,7 +18,7 @@
 | Neck         | +1 Natural Armor    |        |
 | Belt         | +2 Giant Strength   |      1 |
 | Weapon       |                     |        |
-|              | +1 Scimita r        |      4 |
+|              | +1 Scimitar         |      4 |
 |              | Mwk Scimitar        |      4 |
 |              | Scimitar, Cold Iron |      4 |
 |              | Longbow             |      3 |
@@ -34,29 +34,40 @@
 | Shoulder   | +1 Resistance Cloak       |      1 |
 | Armor      | Studded Leather           |     20 |
 | Weapon     |                           |        |
+|            | +1 war razor (short sword)|      2 |
+|            | +1 short sword            |      2 |
 |            | mwk Shortsword, Cold Iron |      2 |
 |            | mwk Shortsword, Cold Iron |      2 |
 |            | Dagger, Silver            |      1 |
 |            | Shortbow                  |      2 |
+| Belt       | belt, dex +2              |        |
+| Boots      | Boots of Striding and Springing |        |
+| Ring       | Ring of protection +1     |        |
 | Consumable |                           |        |
 |            | Potion of CMW             |        |
 |            | Arrow*20                  |      3 |
 | Others     |                           |        |
 |            | Masterwork Thieves' Tools |      2 |
-| **Total**  |                           |     33 |
+| **Total**  |                           |     37 |
 
 ##Jozan
 | Slot       | Item                   | Weight |
 |------------|------------------------|--------|
-| Armor      | +1 Breastplate         |     30 |
+| Armor      | +1 Full Plate          |     50 |
 | Shield     | +1 Darkwood Shield     |      5 |
 | Shoulder   | +1 Resistance Cloak    |      1 |
 | Eye        | Eyes of the Eagle      |        |
+|            | +2 wis                 |        |
 | Weapon     |                        |        |
 |            | Sling + Bullet         |      5 |
 |            | Morning Star           |      6 |
 |            | Dagger                 |      1 |
+|            | bag of holding type I  |        |
 | Consumable |                        |        |
+|            | clw wand               |        |
+|            | lesser restoration wand 剩5发 |        |
+|            | 抄写移除诅咒卷轴        |        |
+|            | Elixir of swimming     |        |
 |            | Scroll of CLW          |        |
 |            | CLW Wand (2 Charge)    |        |
 |            | Bless*2                |        |
@@ -77,7 +88,7 @@
 |            | resist energy*2        |        |
 |            | lesser restoration     |        |
 |            | silence *2             |        |
-| **Total**    |                        |     48 |
+| **Total**    |                        |     68 |
 
 ##Aias
 | Slot       | Item                          | Weight |
@@ -86,6 +97,8 @@
 | Weapon     |                               |        |
 |            | +1 Longsword                  |      4 |
 |            | +1 composite Longbow (+1 str) |      3 |
+| belt       | belt, dex +2                  |        |
+|            | +1 cloak of resistance        |        |
 | Consumable |                               |        |
 |            | Arrow*20                      |      3 |
 | **Total**  |                               |     30 |
@@ -97,6 +110,7 @@
 | Shield     | Heavy Wooden Shield    |     10 |
 | shoulders  | +1 Cloak of Resistance |      1 |
 | headband   | +2 Alluring Charisma   |      1 |
+|            | Circlet of Persuasion  |        |
 | Weapon     |                        |        |
 |            | Longsword              |      4 |
 |            | Shortbow               |      2 |
