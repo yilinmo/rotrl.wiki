@@ -90,9 +90,9 @@
 ## Tod
 |purchase|cost|Need/Greed|
 | --- | ---|----------|
-|+1 banded mail 升级为 +1 full plate|1250GP|Need |
+|+1 full plate|1250+xGP|Need |
 |+1 Scimitar|2315GP|Need |
-|**Total (Need/Greed)**|**3565/0**|
+|**Total (Need/Greed)**|**3565+x/0**|
 
 |loot|cost|Need/Greed|
 | --- | ---|----------|
@@ -101,8 +101,8 @@
 
 |sell|cost|
 | --- | ---|
-|something|money|
-|**Total**|**0**|
+|+1 banded mail|x|
+|**Total**|**x**|
 
 ## Halys
 |purchase|cost|Need/Greed|
