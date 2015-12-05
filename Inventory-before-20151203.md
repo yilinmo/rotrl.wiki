@@ -1,5 +1,4 @@
-* Shared
-
+## Shared
 | item                            | value(gp) | weight(lbs) | Comment |
 |---------------------------------|-----------|-------------|---------|
 | 3700gp                          |      3700 |          74 |         |
@@ -13,10 +12,9 @@
 | Wand of gentle repose (17 left) |      1530 |             |         |
 | Potion of CLW                   |        50 |             |         |
 | Potion of CMW                   |       300 |             |         |
-|---------------------------------|-----------|-------------|---------|
 | *Total*                         |     12015 |          94 |         |
 
-* Tod
+##Tod
  | Slot         | Item                | Weight |
  |--------------|---------------------|--------|
  | Armor        | +1 Full Plate       |     50 |
@@ -34,10 +32,9 @@
  |              | Potion of CLW       |        |
  |              | Potion of CMW       |        |
  |              | Arrow*20            |      3 |
- |--------------|---------------------|--------|
  | *Total*      |                     |     80 |
 
-* Halys
+##Halys
  | Slot       | Item                      | Weight |
  |------------|---------------------------|--------|
  | Shoulder   | +1 Resistance Cloak       |      1 |
@@ -52,7 +49,6 @@
  |            | Arrow*20                  |      3 |
  | Others     |                           |        |
  |            | Masterwork Thieves' Tools |      2 |
- |------------|---------------------------|--------|
  | *Total*    |                           |     33 |
 
 * Jozan
