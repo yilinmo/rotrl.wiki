@@ -1,18 +1,12 @@
 ## Shared
 | item                            | value(gp) | weight(lbs) | Comment |
 |---------------------------------|-----------|-------------|---------|
-| 3700gp                          |      3700 |          74 |         |
+| -2781.5gp                       |   -2781.5 |             |         |
 | Everburning torch *2            |           |           2 |         |
 | Sihedron Medallion              |           |             |         |
-| +1 padded armor                 |      1000 |          10 |         |
-| +1 heavy pick                   |      2000 |           6 |         |
-| Masterwork Dagger *2            |       600 |           2 |         |
-| Wand of false life (29 left)    |      2610 |             |         |
-| Wand of identify (15 left)      |       225 |             |         |
-| Wand of gentle repose (17 left) |      1530 |             |         |
-| Potion of CLW                   |        50 |             |         |
-| Potion of CMW                   |       300 |             |         |
-| **Total**                       |     12015 |          94 |         |
+| Silver key ring                 |        10 |             |         |
+| Bronze key                      |           |             | With a roaring lion's head |
+| **Total**                       |   -2771.5 |           2 |         |
 
 ##Tod
 | Slot         | Item                | Weight |
@@ -116,6 +110,8 @@
 | shoulders  | +1 Cloak of Resistance |      1 |
 | Shield     | +1 Mithral Buckler     |    2.5 |
 | Weapon     |                        |        |
+| headband   | +2 headband of int     |        |
+|            | lesser metamagic rod, extend     |        |
 |            | Staff                  |      5 |
 | Consumable |                        |        |
 |            | Scroll of Mage Armor*3 |        |
