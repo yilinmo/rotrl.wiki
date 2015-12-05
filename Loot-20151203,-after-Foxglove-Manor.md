@@ -1,4 +1,4 @@
-# 编辑须知
+## 编辑须知
 * Loot list中Old loot为Foxglove Manor之前的累计财产，Fight against Aldern与Misc. from Foxglove Manor为最新loot。请PC在新loot中找到自己需要的物品，在Claimed by PC中列出人物姓名，在Need/Greed中按情况填写。Need为很想要，Greed为有余钱时考虑；Greed优先级低于其他PC的Need。
 * Shopping plan中每位PC有三项表格，分别为新购买物品（purchase）,拾取当前loot（loot），和贩卖已有装备（sell）。其中purchase和loot都请同样注明Need/Greed，注意请PC把Loot list中的claim拷贝到loot列表里。
 * 不卖掉的共同财产请在Claimed by PC栏目中写为shared，并维护到Shopping plan中。原则上维护人负责处理这部分。Loot完毕后所有未被PC认领或标记为shared的就卖钱了。
