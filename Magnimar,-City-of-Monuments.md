@@ -27,6 +27,8 @@ Magnimar在4608AR，由一群无法忍受Korvosa高压政治而出逃的人所�
 
 ![Capital District](http://epicwords.com/attachments/13872)
 
+* C6: 市政大厅
+
 ## Naos
 
 ![Naos](http://epicwords.com/attachments/13880)
@@ -56,6 +58,8 @@ Magnimar在4608AR，由一群无法忍受Korvosa高压政治而出逃的人所�
 ## Orderllia
 
 ![Orderllia](http://epicwords.com/attachments/13882)
+
+* O7: Pug's Contraptions
 
 ## Underbridge
 
