@@ -2,7 +2,7 @@
 
 [[Play-by-Post Thread|http://paizo.com/campaigns/v5748p75holba/gameplay&page=last]], [[PbP发文须知]], [[PbP当前状态|PbPStatus]]
 
-[[CP, HP信息]]
+[[CP, HP信息]], [[相关规定|https://github.com/yilinmo/rotrl/wiki/Rules-about-CP-HP]]
 
 [[Level Up信息]]
 
