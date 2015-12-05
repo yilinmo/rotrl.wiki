@@ -125,7 +125,7 @@
 
 ## Maria
 |purchase|cost|Need/Greed|
-| Circlet of Persuasion | 4500|----------|
+| Circlet of Persuasion | 4500||
 |something|money|     |
 |**Total (Need/Greed)**|**0/0**|
 
