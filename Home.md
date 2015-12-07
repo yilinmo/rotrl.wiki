@@ -2,6 +2,8 @@
 
 [[Loot and Inventory|https://github.com/yilinmo/rotrl/wiki/Loot&Inventory]]
 
+[[PC简明人物信息|https://github.com/yilinmo/rotrl/wiki/PC-Information]]
+
 [[Play-by-Post Thread|http://paizo.com/campaigns/v5748p75holba/gameplay&page=last]], [[PbP发文须知]], [[PbP当前状态|PbPStatus]]
 
 [[CP, HP信息]], [[相关规定|https://github.com/yilinmo/rotrl/wiki/Rules-about-CP-HP]]
