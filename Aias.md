@@ -15,12 +15,12 @@
 HP 44  
 BAB +6/+1  
 **AC**  
-AC 17 = 10 + 4(Chain Shirt) + 3(Dex)  
-Touch 13 = 10 + 3(Dex)  
+AC 18 = 10 + 4(Chain Shirt) + 4(Dex)  
+Touch 14 = 10 + 4(Dex)  
 Flat-Footed 14 = 10 + 4(Chain Shirt)  
 **Saving**   
 Fort +10 = +5(Base)+1(Con)+4(Char)  
-Ref +9 = +2(Base)+3(Dex)+4(Char)  
+Ref +10 = +2(Base)+4(Dex)+4(Char)  
 Will +8 = +5(Base)-1(Wis)+4(Char)  
 
 **Skills**   
