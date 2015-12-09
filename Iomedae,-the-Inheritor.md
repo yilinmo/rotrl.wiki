@@ -49,3 +49,17 @@ Iomedae经典中最神圣的是《Iomedae奇功录》，在她的信徒中简称
 艾奥梅黛的战士有许多战斗口号，不同的口号在不同的地区流行程度也有所不同，但多数引自奇功录。在战斗外，有一句话经常被女神的信徒所引用。
 
 _To victory, To the heart_: 这句话有时是轻声的祷文，有时候是战斗中的口号，其意指需要攻击心脏来确保杀死敌人。骑士在战斗中使用这句话，祭司在為新辅祭洗礼时使用这句话，甚至农夫在砍树的时候也使用这句话。
+
+# Paladin Code
+
+The paladins of Iomedae are just and strong, crusaders who live for the joy of righteous battle. Their mission is to right wrongs and eliminate evil at its root. They serve as examples to others, and their code demands they protect the weak and innocent by eliminating sources of oppression, rather than merely the symptoms. They may back down or withdraw from a fight if they are overmatched, but if their lives will buy time for others to escape, they must give them. Their tenets include the following affirmations.
+- I will learn the weight of my sword. Without my heart to guide it, it is worthless—my strength is not in my sword, but in my heart. If I lose my sword, I have lost a tool. If I betray my heart, I have died.
+- I will have faith in the Inheritor. I will channel her strength through my body. I will shine in her legion, and I will not tarnish her glory through base actions.
+- I am the first into battle, and the last to leave it.
+- I will not be taken prisoner by my free will. I will not surrender those under my command.
+- I will never abandon a companion, though I will honor sacrifice freely given.
+- I will guard the honor of my fellows, both in thought and deed, and I will have faith in them.
+- When in doubt, I may force my enemies to surrender, but I am responsible for their lives.
+- I will never refuse a challenge from an equal. I will give honor to worthy enemies, and contempt to the rest.
+- I will suffer death before dishonor.
+- I will be temperate in my actions and moderate in my behavior. I will strive to emulate Iomedae’s perfection.
