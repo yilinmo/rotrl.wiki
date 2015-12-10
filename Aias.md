@@ -12,7 +12,7 @@
 # 人物卡重要信息
 ## 基本信息
 ###Level 6 Paladin
-HP 44  
+HP 49 = 10+5+6+5+6+5+6+6  
 BAB +6/+1  
 **AC**  
 AC 18 = 10 + 4(Chain Shirt) + 4(Dex)  
