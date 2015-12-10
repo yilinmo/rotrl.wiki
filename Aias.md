@@ -23,6 +23,7 @@ Fort +10 = +5(Base)+1(Con)+4(Char)
 Ref +10 = +2(Base)+4(Dex)+4(Char)  
 Will +8 = +5(Base)-1(Wis)+4(Char)  
 
+Caster level = Lv6 - 3 = 3
 **Skills**   
 Total skills 18 = (6 Level Pal)*(2Pal +1Human) 
 
