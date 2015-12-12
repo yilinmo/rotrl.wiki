@@ -1,4 +1,9 @@
 #Kaijitsu 的家信
+与Xanesha战斗后得到的一封Kaijitsu的家信。大意是Kaijitsu家族其实有一个巨大的秘密，似乎与什么遗产宝藏有关。然而Kaijitsu家族的敌人一直在搜寻Kaijitsu家族的遗留血脉，并追查这一宝藏。Kaijitsu的儿子Longjiku Kaijitsu，应该就是之前的玻璃店老板，Ameiko的老爹，因为不小心打开了封印，惹了危机。导致家族的敌人找上来，干掉了他老爹。
+
+值得怀疑的是，为什么Longjiku收到这个邮件并没有按照指示向南跑掉，而是继续在sandpoint生活，从时间上看，这封信应该是写在很早的时候了。
+
+但事实就是Ameiko应该是Kaijitsu的继承人，这也应就是Xanesha会绑架走Ameiko的真实原因。
 
 ## 翻译版
 致吾子，我族血脉之继承人。
