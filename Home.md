@@ -35,6 +35,8 @@
 * 探地窖两战阿登，策众力趋散邪魔 : [[肃清狐疑庄|log13]] 
 * [[Magnimar寻真凶|log14]], [[线索1|Xanesha]]，[[线索2|Foxglove Townhouse的线索]]
 
+[[Kaijitsu Letter]]
+
 # Heroes of Sandpoint
 * [[Tod]]
 * [[Jozan]]
