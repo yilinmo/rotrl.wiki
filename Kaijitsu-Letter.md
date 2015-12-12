@@ -1,11 +1,22 @@
-# 翻译版
+#Kaijitsu 的家信
+
+## 翻译版
 致吾子，我族血脉之继承人。
 
 你是个敏感而聪明的人，你早已感觉到我一直对你隐藏着一个巨大的秘密，但是你可能却并不知道我所隐瞒的原因，但我希望你能够理解，这一切都是必要的。我希望你能理解，我生气并不是因为你打开了那个封印的盒子，我生气是因为我自己的优柔寡断，没有及时的把真相告知你，才导致你自己去亲自寻找了答案。我带着对自己的悔恨和愤怒给你写这些文字，我希望能得到你的原谅，并将这些秘密完全留作不为人知的历史。
 
 未来的几日将会是我所面临的最严峻考验，如果我们家族的敌人已经忘却了我们的存在，那将是最好的情况，这样我就能回到你和你母亲身边，我也就终将有机会将我们家族的故事、秘密的真相一五一十的给你讲述。然而，如果我族的敌人依然在寻找封印在盒子里的东西，我所面临的将是巨大的危机，我可能将无法再有机会与你相见。那个封印的盒子，保存着我族最重要的遗产宝藏，为了保护它，我将他深深掩埋在Brinewall城堡下面的隐秘之处，并由Kortun看管。至于我现在，只能祈祷，我们的敌人能够满足于我的毁灭，如果我的灭亡能够保护你，能够骗过我族的敌人，让他们认为我族已经没有后裔，那么你，就能够得以获得安宁。
 
-# English Version
+我将此书信交与Tsutamu保管，如果我顺利的回归于你们团聚，我就回亲自向你解释一切，而不用这封信件。然而，如果你看到这封信件，也就意味着我没有办法返回，仅能通过这封信件来给你最后的信息。当你看到此信，阅后即焚，远逃南洋，再也不要回到Brinewall。如果我们的敌人发现了我藏在那的遗产，Brinewall也就没有剩下任何你所需要的。如果有幸他们并没有得到遗产，我希望封印永远的留在那里，等待着我族后裔的伟大回归。
+
+我真心的希望还能再有机会见到你，然而，我的预感却告诉我相反的结果。我对于向你保守这个秘密表示抱歉，但我以你为荣，我知道你会很好的生活下去。你是个坚强的孩子，如果你看到这封信，得知了我们的敌人将会不停的继续搜查我们的信息，你就会知道我为了维持这个秘密的用心良苦。我本希望，在他们再无可能找到我们的时候，再向你展示一切的真相。
+
+Rokuro Kaijitsu
+
+Sunday, 29 Desnus, 4687
+
+
+## English Version
 
 My son, my heir. You know now that I have kept secrets from you. You were always a perceptive son, and while you may not understand my reasons for secrecy. I hope that you realize it was necessary. Know that I was not angry with you for opening the warding box – I was angry with myself for withholding the truth from you and forcing you to seek out what I should have given to you. The words I spoke to you were from anger with myself, and it shames me to think of them now. I write this note as an apology, and to beg you to leave these secrets to history.
 
