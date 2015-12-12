@@ -1,0 +1,6 @@
+My Sister,
+I trust your little band of murderers is doing well, gathering the greedy souls needed for our Lord's rise? Has Magnimar proven to be as sinful as you had hoped? It may interest you to know that my plan to nurture greed in this backwater has blossomed--the quality of greed in a soul is so much more refined when given the proper care. 
+
+Are you still simply carving the Sihedron on them as they expire? How crude! My method of marking is so much more elegant. In any event, I am sure your plans for harvesting greed where and when you can find it "in the wild" are progressing well enough--I just hope that your raw ungroomed, and likely inferior victims don't interact poorly when mixed with the purity of my subjects. If you tire of your little project there, know that you're always welcome to come to Turtleback Ferry and serve as my assistant, little sister! Fort Rannick should be in our control by the time you receive this letter, in any event, so there'll be plenty of room for you if you choose to take me up on my generous offer.
+
+Oh! Before I forget! Have you managed to harvest that Lord Mayor yet? By all accounts he might just be the cream of the crop in Magnimar--his soul might even rival several from my hand-grown harvest!
