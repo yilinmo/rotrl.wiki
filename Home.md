@@ -58,10 +58,12 @@
 
 # Lore
 
+## Map
+* [[Varisian]]
+
 ## Cities and Towns
 * [[Sandpoint]]
 * [[Magnimar, City of Monuments]]
-
 
 ## Divine Beings
 
