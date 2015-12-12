@@ -1,3 +1,10 @@
+# 翻译版
+致吾子，我族血脉之继承人。
+你是个敏感而聪明的人，你早已感觉到我一直对你隐藏着一个巨大的秘密，但是你可能却并不知道我所隐瞒的原因，但我希望你能够理解，这一切都是必要的。我希望你能理解，我生气并不是因为你打开了那个封印的盒子，我生气是因为我自己的优柔寡断，没有及时的把真相告知你，才导致你自己去亲自寻找了答案。我带着对自己的悔恨和愤怒给你写这些文字，我希望能得到你的原谅，并将这些秘密完全留作不为人知的历史。
+
+
+# English Version
+
 My son, my heir. You know now that I have kept secrets from you. You were always a perceptive son, and while you may not understand my reasons for secrecy. I hope that you realize it was necessary. Know that I was not angry with you for opening the warding box – I was angry with myself for withholding the truth from you and forcing you to seek out what I should have given to you. The words I spoke to you were from anger with myself, and it shames me to think of them now. I write this note as an apology, and to beg you to leave these secrets to history.
 
 The next few days will be the most important I have faced in many years. If our family’s enemies have, as I hope, forgotten us, I shall reunite with you and your wife, and your mother and I shall reveal the truth to you. But if they still seek the contents of the warding box, I fear that I may not speak to you again. The box holds our family’s greatest treasure, so I have returned it to Kortun’s care, and it shall remain hidden in the secret third vault under Brinewall Castle – obscured from our enemies. I hope and pray. I will not grant our foes the satisfaction of killing me themselves – if it comes to it, let my death, by my own hand, be my final act to protect you, so that our enemies believe our line ended.
