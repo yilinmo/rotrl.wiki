@@ -11,7 +11,7 @@ Lost Coast上的一座小镇，大约有1000人口。
 
 # 重要NPC
 
-* [[Kendra Deverin]], mayor
+* [[Kendra Deverin|Mayor Kendra Deverin]], mayor
 * [[Belor Hemlock|sheriff belor hemlock]], sheriff 
 * [[Abstalar Zantus|father abstalar zantus]], town priest
 * [[Titus Scarnetti]], noble 
