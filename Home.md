@@ -52,6 +52,7 @@
 * [[Tsuto Kaijitsu|Tsuto-Kaijitsu]]
 * [[Nualia Tobyn|Nualia-Tobyn]]
 * [[Foxglove家族|Foxglove]]
+* [[Longjiku Kaijitsu|Longjiku Kaijitsu]]
 * [[Ameiko Kaijitsu]]
 * [[Brodert Quink]]
 * [[Father Abstalar Zantus|Father-Abstalar-Zantus]]
