@@ -1,4 +1,4 @@
-<https://s3.amazonaws.com/files.d20.io/images/6843769/Vzwv7NdYNke7aOaUHIKBOw/max.png?1419447294>
+![Father Abstalar Zantus](https://s3.amazonaws.com/files.d20.io/images/6843769/Vzwv7NdYNke7aOaUHIKBOw/max.png?1419447294)
 
 教堂新神父。前任神父Ezakien Tobyn死于教堂大火。
 
