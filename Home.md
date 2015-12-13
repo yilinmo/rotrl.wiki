@@ -54,7 +54,7 @@
 * [[Foxglove家族|Foxglove]]
 * [[Ameiko Kaijitsu]]
 * [[Brodert Quink]]
-* [[Father Abstalar Zantus]]
+* [[Father Abstalar Zantus|Father-Abstalar-Zantus]]
 * [[Mayor Kendra Deverin]]
 * [[Shalelu Andosana]]
 * [Vinder家族](Vinder)
