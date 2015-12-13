@@ -65,7 +65,7 @@
 # Lore
 
 ## Map
-* [[Varisian]]
+* [[Varisia]]
 
 ## Cities and Towns
 * [[Sandpoint]]
