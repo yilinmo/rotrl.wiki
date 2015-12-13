@@ -54,6 +54,7 @@
 * [[Foxglove家族|Foxglove]]
 * [[Longjiku Kaijitsu|Longjiku Kaijitsu]]
 * [[Ameiko Kaijitsu]]
+* [[Tsuto Kaijitsu]]
 * [[Brodert Quink]]
 * [[Father Abstalar Zantus|Father-Abstalar-Zantus]]
 * [[Mayor Kendra Deverin]]
