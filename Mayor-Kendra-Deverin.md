@@ -1,3 +1,3 @@
-![Mayor Kendra Deverin](http://http://vignette3.wikia.nocookie.net/pathfinder/images/4/48/Kendra_Deverin.jpg)
+![Mayor Kendra Deverin](https://s3.amazonaws.com/files.d20.io/images/6843728/kO7HHKb20OkG5srn66PFzQ/max.jpg?1419446948)
 
 Kendra Deverin has served as Sandpoint's mayor since 4702 AR. Lawmaker, judge, and general peacemaker, she has proven to be both an adept diplomat and stern hand when need be, both skills honed during her youth in Magnimar. With a personal—some say sisterly—style of governing, most of Sandpoint's citizens hold deep respect for their fiery-haired mayor.
