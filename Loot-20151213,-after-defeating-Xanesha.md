@@ -12,7 +12,7 @@
 # Loot list
 | item                            | value(gp) | weight(lbs) | Comment | Claimed by PC | Need/Greed |
 |--------------------------------:|----------:|------------:|---------|---------------|------------|
-| +1 Agile War Razor (Short Sword)|      2310 |           2 |         |               |            |
+| +1 Agile War Razor (Short Sword)|      8310 |           2 |         |               |            |
 | +1 Mithral Chain Shirt          |      2250 |          10 |         | Halys         | Need       |
 | +1 Buckler                      |      1155 |           5 |         |               |            |
 | CMW Wand (12 charge left)       |      1080 |             |         |               |            |
@@ -28,7 +28,7 @@
 | +2 Kukri                        |      8308 |             |         |               |            |
 | Ring of jumping                 |      2500 |             |         |               |            |
 | Reward from Mayor Haldmeer      |     30000 |             | Sarah left |               |            |
-|**Total**|**82153**|
+|**Total**|**88153**|
 
 # Shopping plan
 
