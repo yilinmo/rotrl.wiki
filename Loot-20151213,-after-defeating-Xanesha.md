@@ -101,8 +101,9 @@
 ## Jozan
 |purchase|cost|Need/Greed|
 | --- | ---|----------|
-|Rod of lesser echoing|14000|Need|
-|**Total (Need/Greed)**|**14000/0**|
+|gloves of elvenkind|7500|Need|
+|Resistence cloak from +1 to +3|8000|Need|
+|**Total (Need/Greed)**|**15500/0**|
 
 |loot|cost|Need/Greed|
 | --- | ---|----------|
