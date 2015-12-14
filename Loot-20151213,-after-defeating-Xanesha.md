@@ -100,7 +100,7 @@
 
 ## Jozan
 |purchase|cost|Need/Greed|
-| --- | ---|----------|
+| Rod of lesser echoing | 14,000GP|need|
 |something|money|     |
 |**Total (Need/Greed)**|**0/0**|
 
