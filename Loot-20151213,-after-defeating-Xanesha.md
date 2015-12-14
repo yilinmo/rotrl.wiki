@@ -18,15 +18,15 @@
 | CMW Wand (12 charge left)       |           |             |         |               |            |
 | Masterwork War Razor(Short Sword) *6 |      |             |         |               |            |
 | Skinsaw Mask *7                 |           |             | Evil and dangerous |               |            |
-| Impaler of Thorns               |           |             |         |               |            |
+| Impaler of Thorns               |      9000 |             |         |               |            |
 | Sihedron medallion              |           |             |         |               |            |
-| Snakeskin tunic                 |           |             |         |               |            |
-| ring of protection +1           |           |             |         |               |            |
-| 33000cp, 8100sp, 900gp, 100pp   |           |             |         |               |            |
+| Snakeskin tunic                 |      8000 |             |         |               |            |
+| ring of protection +1           |      2000 |             |         |               |            |
+| 33000cp, 8100sp, 900gp, 100pp   |      3040 |             |         |               |            |
 | Gems                            |      4200 |             |         |               |            |
-| CMW Potion *4                   |           |             |         |               |            |
+| CMW Potion *4                   |      1200 |             |         |               |            |
 | +2 Kukri                        |           |             |         |               |            |
-| Ring of jumping                 |           |             |         |               |            |
+| Ring of jumping                 |      2500 |             |         |               |            |
 | Reward from Mayor Haldmeer      |     36000 |             |         |               |            |
 |**Total**|** **|
 
