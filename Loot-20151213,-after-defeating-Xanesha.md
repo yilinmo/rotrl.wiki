@@ -102,6 +102,7 @@
 |purchase|cost|Need/Greed|
 | --- | ---|----------|
 |Rod of lesser echoing|14000|     |
+|Shirt of quick runners|1000|     |
 |**Total (Need/Greed)**|**0/0**|
 
 |loot|cost|Need/Greed|
