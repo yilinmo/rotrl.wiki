@@ -15,18 +15,18 @@
 | +1 Agile War Razor (Short Sword)|      8310 |           2 |         |               |            |
 | +1 Mithral Chain Shirt          |      2250 |          10 |         | Halys         | Need       |
 | +1 Buckler                      |      1155 |           5 |         |               |            |
-| CMW Wand (12 charge left)       |      1080 |             |         |               |            |
-| Masterwork War Razor(Short Sword) *6 | 1860 |             |         |               |            |
+| CMW Wand (12 charge left)       |      1080 |           - |         |               |            |
+| Masterwork War Razor(Short Sword) *6 | 1860 |         2*6 |         |               |            |
 | Skinsaw Mask *7                 |      5250 | | Evil and dangerous, 50% reward from government | | |
-| Impaler of Thorns               |      9000 |             |         |               |            |
-| Sihedron medallion              |           |             |         | Shared        |            |
-| Snakeskin tunic                 |      8000 |             |         |               |            |
-| ring of protection +1           |      2000 |             |         |               |            |
+| Impaler of Thorns               |      9000 |           9 |         |               |            |
+| Sihedron medallion              |           |           - |         | Shared        |            |
+| Snakeskin tunic                 |      8000 |           2 |         |               |            |
+| ring of protection +1           |      2000 |           - |         |               |            |
 | 33000cp, 8100sp, 900gp, 100pp   |      3040 |             |         |               |            |
 | Gems                            |      4200 |             |         |               |            |
-| CMW Potion *4                   |      1200 |             |         |               |            |
-| +2 Kukri                        |      8308 |             |         |               |            |
-| Ring of jumping                 |      2500 |             |         |               |            |
+| CMW Potion *4                   |      1200 |           - |         |               |            |
+| +2 Kukri                        |      8308 |           2 |         |               |            |
+| Ring of jumping                 |      2500 |           - |         |               |            |
 | Reward from Mayor Haldmeer      |     30000 |             | Sarah left |               |            |
 |**Total**|**88153**|
 
@@ -51,14 +51,15 @@
 ## Halys
 |purchase|cost|Need/Greed|
 | --- | ---|----------|
-|something|money|     |
-|**Total (Need/Greed)**|**0/0**|
+|mwk sap*2|602|Need|
+|Headband of vast intelligence +2|4000|Need|
+|**Total (Need/Greed)**|**4602/0**|
 
 |loot|cost|Need/Greed|
 | --- | ---|----------|
-| +1 Mithral Chain Shirt | | Need       |
+| +1 Mithral Chain Shirt | 2250 | Need |
 |something|money|     |
-|**Total (Need/Greed)**|**0/0**|
+|**Total (Need/Greed)**|**2250/0**|
 
 |sell|cost|
 | --- | ---|
