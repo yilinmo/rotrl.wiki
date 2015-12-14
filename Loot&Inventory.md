@@ -8,5 +8,5 @@
 
 **在击杀Xanesha之后第二次整理**
 * [[Inventory-pre|https://github.com/yilinmo/rotrl/wiki/Inventory-after-20151203]]
-* [[Loot|]]
+* [[Loot|https://github.com/yilinmo/rotrl/wiki/Loot-20151213,-after-defeating-Xanesha]]
 * [[Inventory-post|]]
