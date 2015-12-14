@@ -12,9 +12,9 @@
 # Loot list
 | item                            | value(gp) | weight(lbs) | Comment | Claimed by PC | Need/Greed |
 |--------------------------------:|----------:|------------:|---------|---------------|------------|
-| +1 Agile War Razor (Short Sword)|           |             |         |               |            |
-| +1 Mithral Chain Shirt          |           |             |         | Halys         | Need       |
-| +1 Buckler                      |           |             |         |               |            |
+| +1 Agile War Razor (Short Sword)|      2310 |           2 |         |               |            |
+| +1 Mithral Chain Shirt          |      2250 |          10 |         | Halys         | Need       |
+| +1 Buckler                      |      1155 |           5 |         |               |            |
 | CMW Wand (12 charge left)       |           |             |         |               |            |
 | Masterwork War Razor(Short Sword) *6 |      |             |         |               |            |
 | Skinsaw Mask *7                 |           |             | Evil and dangerous |               |            |
