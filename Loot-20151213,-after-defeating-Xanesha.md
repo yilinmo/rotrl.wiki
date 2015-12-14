@@ -101,8 +101,8 @@
 ## Jozan
 |purchase|cost|Need/Greed|
 | --- | ---|----------|
-|Rod of lesser echoing|14000|  Need|
-|Shirt of quick runners|1000|  Need|
+|Rod of lesser echoing|14000|Need|
+|Shirt of quick runners|1000|Need|
 |**Total (Need/Greed)**|**0/0**|
 
 |loot|cost|Need/Greed|
