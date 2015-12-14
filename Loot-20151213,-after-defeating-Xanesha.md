@@ -100,13 +100,13 @@
 
 ## Jozan
 |purchase|cost|Need/Greed|
-| --- | 14000|----------|
+| --- | ---|----------|
 |something|money|     |
 |**Total (Need/Greed)**|**0/0**|
 
 |loot|cost|Need/Greed|
 | --- | ---|----------|
-|something|money|     |
+|Rod of lesser echoing|14000|     |
 |**Total (Need/Greed)**|**0/0**|
 
 |sell|cost|
