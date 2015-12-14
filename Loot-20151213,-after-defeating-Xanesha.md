@@ -15,38 +15,22 @@
 | +1 Agile War Razor (Short Sword)|      2310 |           2 |         |               |            |
 | +1 Mithral Chain Shirt          |      2250 |          10 |         | Halys         | Need       |
 | +1 Buckler                      |      1155 |           5 |         |               |            |
-| CMW Wand (12 charge left)       |           |             |         |               |            |
-| Masterwork War Razor(Short Sword) *6 |      |             |         |               |            |
-| Skinsaw Mask *7                 |           |             | Evil and dangerous |               |            |
+| CMW Wand (12 charge left)       |      1080 |             |         |               |            |
+| Masterwork War Razor(Short Sword) *6 | 1860 |             |         |               |            |
+| Skinsaw Mask *7                 |      5250 | | Evil and dangerous, 50% reward from government | | |
 | Impaler of Thorns               |      9000 |             |         |               |            |
-| Sihedron medallion              |           |             |         |               |            |
+| Sihedron medallion              |           |             |         | Shared        |            |
 | Snakeskin tunic                 |      8000 |             |         |               |            |
 | ring of protection +1           |      2000 |             |         |               |            |
 | 33000cp, 8100sp, 900gp, 100pp   |      3040 |             |         |               |            |
 | Gems                            |      4200 |             |         |               |            |
 | CMW Potion *4                   |      1200 |             |         |               |            |
-| +2 Kukri                        |           |             |         |               |            |
+| +2 Kukri                        |      8308 |             |         |               |            |
 | Ring of jumping                 |      2500 |             |         |               |            |
-| Reward from Mayor Haldmeer      |     36000 |             |         |               |            |
-|**Total**|** **|
+| Reward from Mayor Haldmeer      |     30000 |             | Sarah left |               |            |
+|**Total**|**82153**|
 
 # Shopping plan
-
-## Sarah
-|purchase|cost|Need/Greed|
-| --- | ---|----------|
-|something|money|     |
-|**Total (Need/Greed)**|**0/0**|
-
-|loot|cost|Need/Greed|
-| --- | ---|----------|
-|something|money|     |
-|**Total (Need/Greed)**|**0/0**|
-
-|sell|cost|
-| --- | ---|
-|something|money|
-|**Total**|**0**|
 
 ## Tod
 |purchase|cost|Need/Greed|
