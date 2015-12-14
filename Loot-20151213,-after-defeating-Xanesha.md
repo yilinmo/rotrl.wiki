@@ -100,7 +100,7 @@
 
 ## Jozan
 |purchase|cost|Need/Greed|
-| --- | ---|----------|
+| --- | 14000|----------|
 |something|money|     |
 |**Total (Need/Greed)**|**0/0**|
 
