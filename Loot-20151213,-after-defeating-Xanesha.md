@@ -35,9 +35,8 @@
 ## Sarah
 |purchase|cost|Need/Greed|
 | --- | ---|----------|
-|+2 headband of int| 4000gp|Need |
-|lesser metamagic rod, extend|3000gp|Need |
-|**Total (Need/Greed)**|**7000/0**|
+|something|money|     |
+|**Total (Need/Greed)**|**0/0**|
 
 |loot|cost|Need/Greed|
 | --- | ---|----------|
@@ -52,9 +51,8 @@
 ## Tod
 |purchase|cost|Need/Greed|
 | --- | ---|----------|
-|+1 full plate|1250+xGP|Need |
-|+1 Scimitar|2315GP|Need |
-|**Total (Need/Greed)**|**3565+x/0**|
+|something|money|     |
+|**Total (Need/Greed)**|**0/0**|
 
 |loot|cost|Need/Greed|
 | --- | ---|----------|
@@ -63,22 +61,19 @@
 
 |sell|cost|
 | --- | ---|
-|+1 banded mail|x|
-|**Total**|**x**|
+|something|money|
+|**Total**|**0**|
 
 ## Halys
 |purchase|cost|Need/Greed|
 | --- | ---|----------|
-| +1 short sword | 2300|Need |
-| belt, dex +2 | 4000|Need |
-|**Total (Need/Greed)**|**6300/0**|
+|something|money|     |
+|**Total (Need/Greed)**|**0/0**|
 
 |loot|cost|Need/Greed|
 | --- | ---|----------|
-| +1 war razor (short sword)      |    2300       |  Need       |
-| Boots of Striding and Springing |    5500       |  Need       |
-| ring of protection +1           |    2000       |  Greed      |
-|**Total (Need/Greed)**|**7800/2000**|
+|something|money|     |
+|**Total (Need/Greed)**|**0/0**|
 
 |sell|cost|
 | --- | ---|
@@ -88,8 +83,8 @@
 ## Maria
 |purchase|cost|Need/Greed|
 | --- | ---|----------|
-| Circlet of Persuasion | 4500|Need|
-|**Total (Need/Greed)**|**4500/0**|
+|something|money|     |
+|**Total (Need/Greed)**|**0/0**|
 
 |loot|cost|Need/Greed|
 | --- | ---|----------|
@@ -104,9 +99,8 @@
 ## Aias
 |purchase|cost|Need/Greed|
 | --- | ---|----------|
-| belt, dex +2 | 4000|Need |
-| +1 cloak of resistance| 1000|Need |
-|**Total (Need/Greed)**|**5000/0**|
+|something|money|     |
+|**Total (Need/Greed)**|**0/0**|
 
 |loot|cost|Need/Greed|
 | --- | ---|----------|
@@ -121,14 +115,8 @@
 ## Jozan
 |purchase|cost|Need/Greed|
 | --- | ---|----------|
-| +1 Full Plate| 1300+x|Need |
-| clw wand | 750|Need |
-| lesser restoration wand 剩5发 | 450|Need |
-| +2 wis | 4000|Need |
-| 抄写移除诅咒卷轴 | 187.5|Need |
-| Elixir of swimming | 250|Need |
-| bag of holding type I | 2500|Greed|
-|**Total (Need/Greed)**|**6937.5+x/2500**|
+|something|money|     |
+|**Total (Need/Greed)**|**0/0**|
 
 |loot|cost|Need/Greed|
 | --- | ---|----------|
@@ -137,11 +125,11 @@
 
 |sell|cost|
 | --- | ---|
-|+1 Breast Plate|x|
-|**Total**|**x**|
+|something|money|
+|**Total**|**0**|
 
 ## shared
 |loot|cost|Need/Greed|
 | --- | ---|----------|
-| Silver key ring | 10 |
-|**Total (Need/Greed)**|**10/0**|
+|something|money|     |
+|**Total (Need/Greed)**|**0/0**|
