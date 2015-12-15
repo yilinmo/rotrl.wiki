@@ -24,8 +24,7 @@
 **Flat-Footed** 18 = 10+6(Armor)+1(Natural)+1(Deflection)  
 *: +2 against attacks made by traps (Dodge, Danger Sense)
 
-###Saving  
-
+####Saving  
 | Type | Value | Comment |
 | ----- | ------ | ------ |
 | Fort | +6 = +2(Base)+2(Con)+2(Cloak) |
@@ -33,7 +32,7 @@
 | Will | +5 = +2(Base)+1(Wis)+2(Cloak) |
   
   
-###Skills  
+####Skills  
 Total skills 77 = (7 Level)x(8 Rogue + 1 Human + 2 Int)  
 
 | Skill | Value | Comment |
