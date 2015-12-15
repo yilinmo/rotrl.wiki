@@ -13,54 +13,59 @@
 # 人物卡
 #### 基本信息  
 **Level 7 Unchained Rogue**  
-
-Str 10 Dex 20+2(Belt) Con 14 Int 12+2(Headband) Wis 12 Cha 7  
-HP 50 = 8+4+5+4+5+4+5+7x2(Con)+1(FC)  
-Speed Land 30+10(Boot)  
-BAB +5  
-Initiative +14 = +6(Dex)+4(Feat)+4(Familar)
+**Str 10**  
+**Dex 22** = 20+2(Belt)  
+**Con 14**  
+**Int 14** = 12+2(Headband)  
+**Wis 12**  
+**Cha 7**
+  
+**HP 50** = 8+4+5+4+5+4+5+7x2(Con)+1(FC)  
+**Speed Land 40** = 30+10(Boot)  
+**BAB +5**  
+**Initiative +14** = +6(Dex)+4(Feat)+4(Familar)
 
 #### Attack  
 | Type | Attack | Threat | Damage | 
 | ----- | ------ | ------ | ------ |
-|Melee | +12 = +5(BAB)+6(Dex)+1(Weapon) | 19-20/x2 | 1d6+6(Finesse Training)+1(Weapon)+4d6(Sneak Attack) |
-|DW main | +10 = +5(BAB)+6(Dex)+1(Weapon)-2(TWF) | 19-20/x2 | 1d6+6(Finesse Training)+1(Weapon)+4d6(Sneak |Attack) |
-|DW offhand | +10 = +5(BAB)+6(Dex)+1(Weapon)-2(TWF) | 19-20/x2 | 1d6+3(Finesse Training)+1(Weapon)+4d6(Sneak Attack) |   
-|Ranged | +11 = +5(BAB)+6(Dex) | 20/x3 | 1d6+4d6(Sneak Attack) |
+|**Melee** | **+12** = +5(BAB)+6(Dex)+1(Weapon) | 19-20/x2 | 1d6+6(Finesse Training)+1(Weapon)+4d6(Sneak Attack) |
+|**DW main** | **+10** = +5(BAB)+6(Dex)+1(Weapon)-2(TWF) | 19-20/x2 | 1d6+6(Finesse Training)+1(Weapon)+4d6(Sneak |Attack) |
+|**DW offhand** | **+10** = +5(BAB)+6(Dex)+1(Weapon)-2(TWF) | 19-20/x2 | 1d6+3(Finesse Training)+1(Weapon)+4d6(Sneak Attack) |   
+|**Ranged** | **+11** = +5(BAB)+6(Dex) | 20/x3 | 1d6+4d6(Sneak Attack) |
 
 *Comment: Use shortsword and shortbow*
 
 #### Defense  
-AC 24 = 10+6(Armor)+6(Dex)+1(Natural)+1(Deflection)  
-Touch 17 = 10+6(Dex)+1(Deflection)  
-Flat-Footed 18 = 10+6(Armor)+1(Natural)+1(Deflection)  
+**AC 24** = 10+6(Armor)+6(Dex)+1(Natural)+1(Deflection)  
+**Touch 17** = 10+6(Dex)+1(Deflection)  
+**Flat-Footed 18** = 10+6(Armor)+1(Natural)+1(Deflection)  
 
 *Comment: +2 against attacks made by traps (Dodge, Danger Sense)*
 
 #### Combat Maneuver  
-CMB, w/ weapon 6 = 5(BAB)+0(Str)+1(Weapon)  
-CMB, w/o weapon 5 = 5(BAB)+0(Str)  
-CMD 22 = 10+5(BAB)+0(Str)+6(Dex)+1(Deflection)  
-CMD, Flat-Footed 16 = 10+5(BAB)+0(Str)+1(Deflection)  
+**CMB, w/ weapon 6** = 5(BAB)+0(Str)+1(Weapon)  
+**CMB, w/o weapon 5** = 5(BAB)+0(Str)  
+**CMD 22** = 10+5(BAB)+0(Str)+6(Dex)+1(Deflection)  
+**CMD, Flat-Footed 16** = 10+5(BAB)+0(Str)+1(Deflection)  
 
 ####Save throws
 | Save | Value | Comment |
 | ---- | ------ | ------ |
-| Fort | +6 = +2(Base)+2(Con)+2(Cloak) |
-| Ref  | +13 = +5(Base)+6(Dex)+2(Cloak)| +2 avoid traps (Danger Sense) |
-| Will | +5 = +2(Base)+1(Wis)+2(Cloak) |
+| **Fort** | **+6** = +2(Base)+2(Con)+2(Cloak) |
+| **Ref**  | **+13** = +5(Base)+6(Dex)+2(Cloak)| +2 avoid traps (Danger Sense) |
+| **Will** | **+5** = +2(Base)+1(Wis)+2(Cloak) |
 
 ####Skills  
 | Skill | Value | Comment |
 | ----- | ------ | ------ |
-| Acrobatics           | 16 = 7(Rank)+3(Class)+6(Dex) | +5 jump (competence,boot) |
-| Climb                | 4 = 1(Rank)+3(Class)+0(Str)  |
-| Disable Device       | 19 = 7(Rank)+3(Class)+6(Dex)+3(Trapfinding) |
-| Escape Artist        | 16 = 7(Rank)+3(Class)+6(Dex) |
-| Perception           | 11 = 7(Rank)+3(Class)+1(Wis) | +3 locate trap (Trapfinding), +2 avoid being surprised by a foe (Danger Sense) |
-| Sense Motive         | 11 = 7(Rank)+3(Class)+1(Wis) |
-| Stealth              | 16 = 7(Rank)+3(Class)+6(Dex) |
-| Swim                 | 4 = 1(Rank)+3(Class)+0(Str)  |
+| **Acrobatics**           | **16** = 7(Rank)+3(Class)+6(Dex) | +5 jump (competence,boot) |
+| **Climb**                | **4** = 1(Rank)+3(Class)+0(Str)  |
+| **Disable Device**       | **19** = 7(Rank)+3(Class)+6(Dex)+3(Trapfinding) |
+| **Escape Artist**        | **16** = 7(Rank)+3(Class)+6(Dex) |
+| **Perception**           | **11** = 7(Rank)+3(Class)+1(Wis) | +3 locate trap (Trapfinding), +2 avoid being surprised by a foe (Danger Sense) |
+| **Sense Motive**         | **11** = 7(Rank)+3(Class)+1(Wis) |
+| **Stealth**              | **16** = 7(Rank)+3(Class)+6(Dex) |
+| **Swim**                 | **4** = 1(Rank)+3(Class)+0(Str)  |
 *Total skills 77 = (7 Level) x (8 Rogue + 1 Human + 2 Int)*  
   
 ### Abilities/Talents/Feats  
