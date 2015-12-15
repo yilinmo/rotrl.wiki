@@ -10,13 +10,12 @@
 * Flaw: Secretly, I believe that things would be better if I were a tyrant lording over the land.
 
 
-# 人物卡重要信息，待编辑
+# 人物卡重要信息
 ## 基本信息
-###Level 7 Unchained Rogue
+**Level 7 Unchained Rogue**
+
 Ability points (+Enhancement): Str 10 Dex 20+2 Con 14 Int 12+2 Wis 12 Cha 7
-
 HP: 50 = 8+4+5+4+5+4+5+7*2(Con)+1(FC)
-
 Speed (+Enhancement): 30+10
 
 BAB +4
@@ -45,7 +44,7 @@ Total skills 21 = (7 Level Pal)*(2Pal +1Human)
 | Ride                 | 7 = 3(Rank)+3(Class)+3(Dex)-2(Armor)  |
 | Sense Motive         | 4 = 1(Rank）+3(Class)-1(Wis) |
 
-**[[Inventory|https://github.com/yilinmo/rotrl/wiki/Inventory-after-20151213]]**
+##[[Inventory|https://github.com/yilinmo/rotrl/wiki/Inventory-after-20151213]]
 
 | Slot       | Item                      | Weight | Comment|
 |------------|---------------------------|--------|--------|
