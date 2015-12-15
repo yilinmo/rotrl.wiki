@@ -44,6 +44,7 @@ Total skills 21 = (7 Level Pal)*(2Pal +1Human)
 | Sense Motive         | 4 = 1(Rank）+3(Class)-1(Wis) |
 
 **Inventory**
+
 | Slot       | Item                      | Weight | Comment|
 |------------|---------------------------|--------|--------|
 | Armor      | +2 Mithral Shirt          |     10 |+4 Armor Bonus, +6 Max Dex Bonus, no ACP, light|
