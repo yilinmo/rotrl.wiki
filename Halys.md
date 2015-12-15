@@ -29,7 +29,7 @@
 | Type | Value | Comment |
 | ----- | ------ | ------ |
 | Fort | +6 = +2(Base)+2(Con)+2(Cloak) |
-| Ref  | +13 = +5(Base)+6(Dex)+2(Cloak)| avoid traps +2 |
+| Ref  | +13 = +5(Base)+6(Dex)+2(Cloak)| +2 avoid traps (Danger Sense) |
 | Will | +5 = +2(Base)+1(Wis)+2(Cloak) |
 
 **Skills**  
@@ -37,14 +37,15 @@ Total skills 77 = (7 Level)x(8 Rogue + 1 Human + 2 Int)
 
 | Skill | Value | Comment |
 | ----- | ------ | ------ |
-| Acrobatics           | 16 = 7(Rank)+3(Class)+6(Dex)  | +5 jump (competence,boot) |
+| Acrobatics           | 16 = 7(Rank)+3(Class)+6(Dex) | +5 jump (competence,boot) |
+| Climb                | 4 = 1(Rank)+3(Class)+0(Str)  |
 | Disable Device       | 19 = 7(Rank)+3(Class)+6(Dex)+3(Trapfinding) |
+| Escape Artist        | 16 = 7(Rank)+3(Class)+6(Dex) |
 | Perception           | 11 = 7(Rank)+3(Class)+1(Wis) | +3 locate trap (Trapfinding), +2 avoid being surprised by a foe (Danger Sense) |
-| Heal                 | 3 = 1(Rank)+3(Class)-1(Wis)  |
-| Knowledge(Nobility)  | 4 = 1(Rank)+3(Class)+0(Int)  |
-| Knowledge(Religion)  | 10 = 7(Rank)+3(Class)+0(Int)  |
-| Ride                 | 7 = 3(Rank)+3(Class)+3(Dex)-2(Armor)  |
-| Sense Motive         | 4 = 1(Rank）+3(Class)-1(Wis) |
+| Sense Motive         | 11 = 7(Rank)+3(Class)+1(Wis) |
+| Stealth              | 16 = 7(Rank)+3(Class)+6(Dex) |
+| Swim                 | 4 = 1(Rank)+3(Class)+0(Str)  |
+
 
 ##[[Inventory|https://github.com/yilinmo/rotrl/wiki/Inventory-after-20151213]]
 
