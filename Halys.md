@@ -29,12 +29,12 @@ Ref +13 = +5(Base)+6(Dex)+2(Cloak)
 Will +5 = +2(Base)+1(Wis)+2(Cloak)  
 
 **Skills**  
-Total skills 77 = (7 Level)*(8Rogue + 1Human + 2Int)  
+Total skills 77 = (7 Level)x(8 Rogue + 1 Human + 2 Int)  
 
 
 | Skill | Value | 
 | ----- | ------ |
-| Diplomacy            | 14 = 7(Rank)+3(Class)+4(Char)    |
+| Acrobatics            | 14 = 7(Rank)+3(Class)+4(Char)    |
 | Handel Animal        | 8 = 1(Rank)+3(Class)+4(Char)  |
 | Heal                 | 3 = 1(Rank)+3(Class)-1(Wis)  |
 | Knowledge(Nobility)  | 4 = 1(Rank)+3(Class)+0(Int)  |
@@ -58,7 +58,7 @@ Total skills 77 = (7 Level)*(8Rogue + 1Human + 2Int)
 |            | mwk Shortsword, Cold Iron |      2*|
 |            | Dagger, Silver            |      1*|
 |            | Shortbow                  |      2*|
-| Shoulder   | Cloak of Resistance +     |      1 |
+| Shoulder   | Cloak of Resistance +2    |      1 |
 | Neck       | Amulet of Natural Armor +1|      - |
 | Headband   | Headband of vast intelligence +2|1 |
 | Belt       | Belt of Incredible Dexterity +2 |1 |
