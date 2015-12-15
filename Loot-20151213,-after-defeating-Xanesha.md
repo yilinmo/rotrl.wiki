@@ -46,6 +46,7 @@
 |**Total (Need/Greed)**|**0/0**|
 
 |sell|cost|
+| --- | ---|
 |Ring of Protection|2000|
 |**Total**|**2000**|
 
