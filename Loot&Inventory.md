@@ -1,4 +1,4 @@
-###[[Current inventory|https://github.com/yilinmo/rotrl/wiki/Inventory-after-20151203]]
+###[[Current inventory|https://github.com/yilinmo/rotrl/wiki/Inventory-after-20151213]]
 
 ###Loot history
 **在[[肃清狐疑庄|https://github.com/yilinmo/rotrl/wiki/log13]]之后初次整理**
