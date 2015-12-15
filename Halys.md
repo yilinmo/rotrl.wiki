@@ -10,7 +10,7 @@
 * Flaw: Secretly, I believe that things would be better if I were a tyrant lording over the land.
 
 
-# 人物卡重要信息
+# 人物卡
 #### 基本信息  
 **Level 7 Unchained Rogue**  
 
