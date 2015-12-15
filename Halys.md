@@ -35,6 +35,7 @@
   
 ####Skills  
 Total skills 77 = (7 Level)x(8 Rogue + 1 Human + 2 Int)  
+
 | Skill | Value | Comment |
 | ----- | ------ | ------ |
 | Acrobatics           | 16 = 7(Rank)+3(Class)+6(Dex) | +5 jump (competence,boot) |
