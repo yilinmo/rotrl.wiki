@@ -18,14 +18,13 @@
 **Speed** Land 30+10(Boot)  
 **BAB** +4  
 
-**AC**  
-AC 24 = 10+6(Armor)+6(Dex)+1(Natural)+1(Deflection)  
-Touch 17 = 10+6(Dex)+1(Deflection)  
-Flat-Footed 18 = 10+6(Armor)+1(Natural)+1(Deflection)  
-
-Misc +2 against attacks made by traps (Dodge, Danger Sense)
+**AC** 24* = 10+6(Armor)+6(Dex)+1(Natural)+1(Deflection)  
+**Touch** 17* = 10+6(Dex)+1(Deflection)  
+**Flat-Footed** 18 = 10+6(Armor)+1(Natural)+1(Deflection)  
+*: +2 against attacks made by traps (Dodge, Danger Sense)
 
 **Saving**   
+
 | Type | Value | Comment |
 | ----- | ------ | ------ |
 | Fort | +6 = +2(Base)+2(Con)+2(Cloak) |
