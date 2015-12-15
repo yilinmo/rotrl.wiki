@@ -69,7 +69,6 @@
 |loot|cost|Need/Greed|
 | --- | ---|----------|
 | +1 Mithral Chain Shirt | 2250 | Need |
-|something|money|     |
 |**Total (Need/Greed)**|**2250/0**|
 
 |sell|cost|
