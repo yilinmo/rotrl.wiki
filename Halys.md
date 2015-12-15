@@ -23,19 +23,23 @@ AC 24 = 10+6(Armor)+6(Dex)+1(Natural)+1(Deflection)
 Touch 17 = 10+6(Dex)+1(Deflection)  
 Flat-Footed 18 = 10+6(Armor)+1(Natural)+1(Deflection)  
 
+Misc +2 against attacks made by traps (Dodge, Danger Sense)
+
 **Saving**   
-Fort +6 = +2(Base)+2(Con)+2(Cloak)  
-Ref +13 = +5(Base)+6(Dex)+2(Cloak), 
-Will +5 = +2(Base)+1(Wis)+2(Cloak)  
+| Type | Value | Comment |
+| ----- | ------ | ------ |
+| Fort | +6 = +2(Base)+2(Con)+2(Cloak) |
+| Ref  | +13 = +5(Base)+6(Dex)+2(Cloak)| avoid traps +2 |
+| Will | +5 = +2(Base)+1(Wis)+2(Cloak) |
 
 **Skills**  
 Total skills 77 = (7 Level)x(8 Rogue + 1 Human + 2 Int)  
 
 | Skill | Value | Comment |
 | ----- | ------ | ------ |
-| Acrobatics           | 16 = 7(Rank)+3(Class)+6(Dex)  | jump +5(competence,boot) |
+| Acrobatics           | 16 = 7(Rank)+3(Class)+6(Dex)  | +5 jump (competence,boot) |
 | Disable Device       | 19 = 7(Rank)+3(Class)+6(Dex)+3(Trapfinding) |
-| Perception           | 11 = 7(Rank)+3(Class)+1(Wis) | locate trap +3(Trapfinding), avoid being surprised by a foe +2(Danger Sense) |
+| Perception           | 11 = 7(Rank)+3(Class)+1(Wis) | +3 locate trap (Trapfinding), +2 avoid being surprised by a foe (Danger Sense) |
 | Heal                 | 3 = 1(Rank)+3(Class)-1(Wis)  |
 | Knowledge(Nobility)  | 4 = 1(Rank)+3(Class)+0(Int)  |
 | Knowledge(Religion)  | 10 = 7(Rank)+3(Class)+0(Int)  |
