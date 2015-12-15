@@ -35,7 +35,10 @@
 *Comment: +2 against attacks made by traps (Dodge, Danger Sense)*
 
 #### Combat Maneuver  
-
+**CMB, w/ weapon** 6 = 5(BAB)+0(Str)+1(Weapon)  
+**CMB, w/o weapon** 5 = 5(BAB)+0(Str)  
+**CMD** 22 = 10+5(BAB)+0(Str)+6(Dex)+1(Deflection)  
+**CMD, Flat-Footed** 16 = 10+5(BAB)+0(Str)+1(Deflection)  
 
 ####Save throws
 | Save | Value | Comment |
