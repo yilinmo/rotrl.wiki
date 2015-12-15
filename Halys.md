@@ -14,13 +14,15 @@
 ## 基本信息
 ###Level 7 Unchained Rogue
 Ability points (+Enhancement): Str 10 Dex 20+2 Con 14 Int 12+2 Wis 12 Cha 7
+
 HP: 50 = 8+4+5+4+5+4+5+7*2(Con)+1(FC)
+
 Speed (+Enhancement): 30+10
 
-BAB +7/+2 
+BAB +4
 
 **AC**  
-AC 18 = 10 + 4(Chain Shirt) + 4(Dex)  
+AC 18 = 10 + 6(Armor) + 6(Dex) + 1(Dodge)
 Touch 14 = 10 + 4(Dex)  
 Flat-Footed 14 = 10 + 4(Chain Shirt)  
 **Saving**   
