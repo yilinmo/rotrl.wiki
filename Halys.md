@@ -12,28 +12,24 @@
 
 # 人物卡重要信息
 ## 基本信息
-**Level 7 Unchained Rogue**
-
-Str 10 Dex 20+2(Belt) Con 14 Int 12+2(Headband) Wis 12 Cha 7
-
-HP 50 = 8+4+5+4+5+4+5+7*2(Con)+1(FC)
-
-Speed 30+10(Boot)
-
-BAB +4
+**Level 7 Unchained Rogue**  
+Str 10 Dex 20+2(Belt) Con 14 Int 12+2(Headband) Wis 12 Cha 7  
+HP 50 = 8+4+5+4+5+4+5+7*2(Con)+1(FC)  
+Speed 30+10(Boot)  
+BAB +4  
 
 **AC**  
-AC 24 = 10+6(Armor)+6(Dex)+1(Natural)+1(Deflection)
-Touch 17 = 10+6(Dex)+1(Deflection)
-Flat-Footed 18 = 10+6(Armor)+1(Natural)+1(Deflection)
+AC 24 = 10+6(Armor)+6(Dex)+1(Natural)+1(Deflection)  
+Touch 17 = 10+6(Dex)+1(Deflection)  
+Flat-Footed 18 = 10+6(Armor)+1(Natural)+1(Deflection)  
 
 **Saving**   
-Fort +6 = +2(Base)+2(Con)+2(Cloak)
+Fort +6 = +2(Base)+2(Con)+2(Cloak)  
 Ref +13 = +5(Base)+6(Dex)+2(Cloak)  
-Will +5 = +2(Base)+1(Wis)+2(Cloak) 
+Will +5 = +2(Base)+1(Wis)+2(Cloak)  
 
-**Skills**   
-Total skills 21 = (7 Level Pal)*(2Pal +1Human) 
+**Skills**  
+Total skills 21 = (7 Level Pal)*(2Pal +1Human)  
 
 
 | Skill | Value | 
