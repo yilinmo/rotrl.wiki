@@ -70,8 +70,8 @@
 
 |sell|cost|
 | --- | ---|
-|something|money|
-|**Total**|**0**|
+|Studded Leather|25|
+|**Total**|**25**|
 
 ## Maria
 |purchase|cost|Need/Greed|
