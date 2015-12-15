@@ -43,7 +43,7 @@
 |            | mwk Shortsword, Cold Iron |      2*|
 |            | Dagger, Silver            |      1*|
 |            | Shortbow                  |      2*|
-| Shoulder   | Cloak of Resistance +     |      1 |
+| Shoulder   | Cloak of Resistance +2    |      1 |
 | Neck       | Amulet of Natural Armor +1|      - |
 | Headband   | Headband of vast intelligence +2|1 |
 | Belt       | Belt of Incredible Dexterity +2 |1 |
