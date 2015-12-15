@@ -75,7 +75,7 @@
 [[Danger Sense|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Danger-Sense-Ex-]] +2  
 [[Rogue's Edge|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Rogue-s-Edge-Ex-]] ([[Escape Artist|http://www.d20pfsrd.com/skills/escape-artist]])  
 
-[[Resiliency|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained/rogue-talents/paizo---rogue-talents/resiliency]] 2*lvl temporal HP  
+[[Resiliency|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained/rogue-talents/paizo---rogue-talents/resiliency]] 2*lv temporal HP  
 [[Offensive Defense*|http://www.d20pfsrd.com/classes/core-classes/rogue/rogue-talents/paizo---rogue-talents/offensive-defense-ex]] #SA dice dodge bonus on AC against target, on SA damage, 1 round   
 [[Minor Magic|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained/rogue-talents/paizo---rogue-talents/minor-magic]] lv 0 wizard spell, at will  
 [[Major Magic|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained/rogue-talents/paizo---rogue-talents/major-magic]] lv 1 wizard spell, 3/day
