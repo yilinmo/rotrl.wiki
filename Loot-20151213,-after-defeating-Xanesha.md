@@ -38,7 +38,6 @@
 | Scimitar from +1 to +3 | 6000 | Need |
 | Bane Baldric| 10000 | Need |
 | Shield Spike +1 | 2000 | Need |
-|something|money|     |
 |**Total (Need/Greed)**|**18000/0**|
 
 |loot|cost|Need/Greed|
