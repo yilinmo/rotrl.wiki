@@ -11,7 +11,7 @@
 
 
 # 人物卡重要信息
-## 基本信息
+#### 基本信息  
 **Level 7 Unchained Rogue**  
 
 **Str** 10 **Dex** 20+2(Belt) **Con** 14 **Int** 12+2(Headband) **Wis** 12 **Cha** 7  
@@ -19,6 +19,7 @@
 **Speed** Land 30+10(Boot)  
 **BAB** +4  
 
+####AC  
 **AC** 24* = 10+6(Armor)+6(Dex)+1(Natural)+1(Deflection)  
 **Touch** 17* = 10+6(Dex)+1(Deflection)  
 **Flat-Footed** 18 = 10+6(Armor)+1(Natural)+1(Deflection)  
@@ -34,7 +35,6 @@
   
 ####Skills  
 Total skills 77 = (7 Level)x(8 Rogue + 1 Human + 2 Int)  
-
 | Skill | Value | Comment |
 | ----- | ------ | ------ |
 | Acrobatics           | 16 = 7(Rank)+3(Class)+6(Dex) | +5 jump (competence,boot) |
