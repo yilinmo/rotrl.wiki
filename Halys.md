@@ -14,31 +14,31 @@
 #### 基本信息  
 **Level 7 Unchained Rogue**  
 
-**Str** 10 **Dex** 20+2(Belt) **Con** 14 **Int** 12+2(Headband) **Wis** 12 **Cha** 7  
-**HP** 50 = 8+4+5+4+5+4+5+7x2(Con)+1(FC)  
-**Speed** Land 30+10(Boot)  
+Str 10 Dex 20+2(Belt) Con 14 Int 12+2(Headband) Wis 12 Cha 7  
+HP 50 = 8+4+5+4+5+4+5+7x2(Con)+1(FC)  
+Speed Land 30+10(Boot)  
 
 #### Attack  
-**BAB** +5  
-**Melee** AB +12 = +5(BAB)+6(Dex)+1(Weapon), Threat 19-20/x2, Damage 1d6+6(Finesse Training)+1(Weapon)+4d6(Sneak Attack)  
-**DW, main** AB +10 = +5(BAB)+6(Dex)+1(Weapon)-2(TWF), Threat 19-20/x2, Damage 1d6+6(Finesse Training)+1(Weapon)+4d6(Sneak Attack)   
-**DW, offhand** AB +10 = +5(BAB)+6(Dex)+1(Weapon)-2(TWF), Threat 19-20/x2, Damage 1d6+3(Finesse Training)+1(Weapon)+4d6(Sneak Attack)   
-**Ranged** AB +11 = +5(BAB)+6(Dex), Threat 20/x3, Damage 1d6+4d6(Sneak Attack)   
+BAB +5  
+Melee AB +12 = +5(BAB)+6(Dex)+1(Weapon), Threat 19-20/x2, Damage 1d6+6(Finesse Training)+1(Weapon)+4d6(Sneak Attack)  
+DW, main AB +10 = +5(BAB)+6(Dex)+1(Weapon)-2(TWF), Threat 19-20/x2, Damage 1d6+6(Finesse Training)+1(Weapon)+4d6(Sneak Attack)   
+DW, offhand AB +10 = +5(BAB)+6(Dex)+1(Weapon)-2(TWF), Threat 19-20/x2, Damage 1d6+3(Finesse Training)+1(Weapon)+4d6(Sneak Attack)   
+Ranged AB +11 = +5(BAB)+6(Dex), Threat 20/x3, Damage 1d6+4d6(Sneak Attack)   
 
 *Comment: Use shortsword and shortbow*
 
 #### Defense  
-**AC** 24 = 10+6(Armor)+6(Dex)+1(Natural)+1(Deflection)  
-**Touch** 17 = 10+6(Dex)+1(Deflection)  
-**Flat-Footed** 18 = 10+6(Armor)+1(Natural)+1(Deflection)  
+AC 24 = 10+6(Armor)+6(Dex)+1(Natural)+1(Deflection)  
+Touch 17 = 10+6(Dex)+1(Deflection)  
+Flat-Footed 18 = 10+6(Armor)+1(Natural)+1(Deflection)  
 
 *Comment: +2 against attacks made by traps (Dodge, Danger Sense)*
 
 #### Combat Maneuver  
-**CMB, w/ weapon** 6 = 5(BAB)+0(Str)+1(Weapon)  
-**CMB, w/o weapon** 5 = 5(BAB)+0(Str)  
-**CMD** 22 = 10+5(BAB)+0(Str)+6(Dex)+1(Deflection)  
-**CMD, Flat-Footed** 16 = 10+5(BAB)+0(Str)+1(Deflection)  
+CMB, w/ weapon 6 = 5(BAB)+0(Str)+1(Weapon)  
+CMB, w/o weapon 5 = 5(BAB)+0(Str)  
+CMD 22 = 10+5(BAB)+0(Str)+6(Dex)+1(Deflection)  
+CMD, Flat-Footed 16 = 10+5(BAB)+0(Str)+1(Deflection)  
 
 ####Save throws
 | Save | Value | Comment |
