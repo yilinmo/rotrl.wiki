@@ -68,10 +68,8 @@
 | Eye        | Eyes of the Eagle      |        |
 | Head       | +2 wis                 |        |
 | Weapon     |                        |        |
-|            | Sling + Bullet         |      0 |
-|            | Morning Star           |      0 |
-|            | Dagger                 |      0 |
-|            | bag of holding type I  |     15 |
+|            | Club                   |      3 |
+|            | Dagger                 |      1 |
 | Consumable |                        |        |
 |            | clw wand               |        |
 |            | lesser restoration wand 剩5发 |        |
@@ -97,7 +95,7 @@
 |            | resist energy*2        |        |
 |            | lesser restoration     |        |
 |            | silence *2             |        |
-| **Total**    |                        |     68 |
+| **Total**    |                        |     60 |
 
 ##Aias
 | Slot       | Item                          | Weight |
