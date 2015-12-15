@@ -46,8 +46,7 @@
 | Fort | +6 = +2(Base)+2(Con)+2(Cloak) |
 | Ref  | +13 = +5(Base)+6(Dex)+2(Cloak)| +2 avoid traps (Danger Sense) |
 | Will | +5 = +2(Base)+1(Wis)+2(Cloak) |
-  
-  
+
 ####Skills  
 Total skills 77 = (7 Level) x (8 Rogue + 1 Human + 2 Int)  
 
@@ -63,6 +62,12 @@ Total skills 77 = (7 Level) x (8 Rogue + 1 Human + 2 Int)
 | Swim                 | 4 = 1(Rank)+3(Class)+0(Str)  |
   
   
+### Feats List  
+
+
+### Leveling History  
+
+
 ###[[Inventory|https://github.com/yilinmo/rotrl/wiki/Inventory-after-20151213]]
 
 | Slot       | Item                      | Weight | Comment|
