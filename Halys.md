@@ -77,7 +77,7 @@
 *- Unchained Rogue*
 
 [[Resiliency|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained/rogue-talents/paizo---rogue-talents/resiliency]] 2*lv temporal HP  
-[[Offensive Defense*|http://www.d20pfsrd.com/classes/core-classes/rogue/rogue-talents/paizo---rogue-talents/offensive-defense-ex]] #SA dice dodge bonus on AC against target, on SA damage, 1 round   
+[[Offensive Defense|http://www.d20pfsrd.com/classes/core-classes/rogue/rogue-talents/paizo---rogue-talents/offensive-defense-ex]] #SA dice dodge bonus on AC against target, on SA damage, 1 round, **SA ability**   
 [[Minor Magic|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained/rogue-talents/paizo---rogue-talents/minor-magic]] lv 0 wizard spell, at will  
 [[Major Magic|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained/rogue-talents/paizo---rogue-talents/major-magic]] lv 1 wizard spell, 3/day  
 *- Rogue Talent*
