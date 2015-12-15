@@ -7,7 +7,7 @@
 
 [[Inventory-pre|https://github.com/yilinmo/rotrl/wiki/Inventory-after-20151203]]
 
-[[Inventory-post|]]
+[[Inventory-post|https://github.com/yilinmo/rotrl/wiki/Inventory-after-20151213]]
 
 # Loot list
 | item                            | value(gp) | weight(lbs) | Comment | Claimed by PC | Need/Greed |
