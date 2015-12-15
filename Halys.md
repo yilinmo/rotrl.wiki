@@ -45,14 +45,14 @@
 **CMD, Flat-Footed 16** = 10+5(BAB)+0(Str)+1(Deflection)  
 
 ####Save throws
-| Save | Value | Comment |
+| Save | Value | Situational |
 | ---- | ------ | ------ |
 | **Fort** | **+6** = +2(Base)+2(Con)+2(Cloak) |
 | **Ref**  | **+13** = +5(Base)+6(Dex)+2(Cloak)| +2 avoid traps (Danger Sense) |
 | **Will** | **+5** = +2(Base)+1(Wis)+2(Cloak) |
 
 ####Skills  
-| Skill | Value | Comment |
+| Skill | Value | Situational |
 | ----- | ------ | ------ |
 | **Acrobatics**           | **16** = 7(Rank)+3(Class)+6(Dex) | +5 jump (competence,boot) |
 | **Climb**                | **4** = 1(Rank)+3(Class)+0(Str)  |
