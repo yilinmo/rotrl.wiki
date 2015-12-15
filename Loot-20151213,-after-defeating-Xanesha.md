@@ -54,12 +54,13 @@
 | --- | ---|----------|
 |Headband of vast intelligence +2|4000|Need|
 |Amulet of Natural Armor +1|2000|Need|
-|Cloak of Resistance from +1 to +2|3000|Need|
 |Spiked Gauntlet *2|10|Need|
 |sap *2|2|Need|
 |Handy Haversack|2000|Need|
 |Ioun Torch|75|Need|
-|**Total (Need/Greed)**|**11087/0**|
+|Cloak of Resistance from +1 to +2|3000|Need|
+|Mithral Chain Shirt from +1 to +2|3000|Need|
+|**Total (Need/Greed)**|**14087/0**|
 
 |loot|cost|Need/Greed|
 | --- | ---|----------|
