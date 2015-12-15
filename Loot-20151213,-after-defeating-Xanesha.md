@@ -34,6 +34,7 @@
 
 ## Tod
 |purchase|cost|Need/Greed|
+| --- | ---|----------|
 | Scimitar from +1 to +3 | 6000 | Need |
 | Bane Baldric| 10000 | Need |
 | Shield Spike +1 | 2000 | Need |
