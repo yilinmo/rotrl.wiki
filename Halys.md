@@ -12,7 +12,7 @@
 
 # 人物卡
 #### 基本信息  
-**Level 7** Unchained Rogue  
+**Level 7** Unchained Rogue, Human, Male  
 **Str 10** **Dex 22** = 20+2(Belt) **Con 14**  
 **Int 14** = 12+2(Headband) **Wis 12** **Cha 7**  
 
