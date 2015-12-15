@@ -34,9 +34,11 @@
 
 ## Tod
 |purchase|cost|Need/Greed|
-| --- | ---|----------|
+| Scimitar from +1 to +3 | 6000 | Need |
+| Bane Baldric| 10000 | Need |
+| Shield Spike +1 | 2000 | Need |
 |something|money|     |
-|**Total (Need/Greed)**|**0/0**|
+|**Total (Need/Greed)**|**18000/0**|
 
 |loot|cost|Need/Greed|
 | --- | ---|----------|
@@ -44,16 +46,25 @@
 |**Total (Need/Greed)**|**0/0**|
 
 |sell|cost|
-| --- | ---|
-|something|money|
-|**Total**|**0**|
+|Ring of Protection|2000|
+|**Total**|**2000**|
 
 ## Halys
 |purchase|cost|Need/Greed|
 | --- | ---|----------|
-|mwk sap*2|602|Need|
 |Headband of vast intelligence +2|4000|Need|
-|**Total (Need/Greed)**|**4602/0**|
+|mwk sap *2|602|Need|
+|mwk Spiked Gauntlet *2|610|Need|
+|Handy Haversack|2000|Need|
+|Amulet of Natural Armor +1|2000|Need|
+|Ioun Stone, Dark Blue Cracked (+1 Perception and Sense Motive)|400|Need|
+|Ioun Stone, Dusty Rose Cracked (+1 Initiative)|500|Need|
+|Ioun Stone, Pink and Green Sphere Cracked (+1 Intimidate)|200|Need|
+|Ioun Stone, Deep Red Sphere (+1 Escape Artist)|200|Need|
+|Ioun Torch|75|Need|
+|Amulet of Natural Armor +1|2000|Need|
+|Cloak of Resistance from +1 to +2|3000|Need|
+|**Total (Need/Greed)**|**15587/0**|
 
 |loot|cost|Need/Greed|
 | --- | ---|----------|
