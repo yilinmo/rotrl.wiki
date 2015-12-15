@@ -53,18 +53,13 @@
 |purchase|cost|Need/Greed|
 | --- | ---|----------|
 |Headband of vast intelligence +2|4000|Need|
-|mwk sap *2|602|Need|
-|mwk Spiked Gauntlet *2|610|Need|
-|Handy Haversack|2000|Need|
-|Amulet of Natural Armor +1|2000|Need|
-|Ioun Stone, Dark Blue Cracked (+1 Perception and Sense Motive)|400|Need|
-|Ioun Stone, Dusty Rose Cracked (+1 Initiative)|500|Need|
-|Ioun Stone, Pink and Green Sphere Cracked (+1 Intimidate)|200|Need|
-|Ioun Stone, Deep Red Sphere (+1 Escape Artist)|200|Need|
-|Ioun Torch|75|Need|
 |Amulet of Natural Armor +1|2000|Need|
 |Cloak of Resistance from +1 to +2|3000|Need|
-|**Total (Need/Greed)**|**15587/0**|
+|Spiked Gauntlet *2|10|Need|
+|sap *2|2|Need|
+|Handy Haversack|2000|Need|
+|Ioun Torch|75|Need|
+|**Total (Need/Greed)**|**11087/0**|
 
 |loot|cost|Need/Greed|
 | --- | ---|----------|
