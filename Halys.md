@@ -25,14 +25,14 @@
 **DW, offhand** AB +10 = +5(BAB)+6(Dex)+1(Weapon)-2(TWF), Threat 19-20/x2, Damage 1d6+3(Finesse Training)+1(Weapon)+4d6(Sneak Attack)   
 **Ranged** AB +11 = +5(BAB)+6(Dex), Threat 20/x3, Damage 1d6+4d6(Sneak Attack)   
 
-*Use shortsword and shortbow*
+*Comment: Use shortsword and shortbow*
 
 #### Defense  
 **AC** 24 = 10+6(Armor)+6(Dex)+1(Natural)+1(Deflection)  
 **Touch** 17 = 10+6(Dex)+1(Deflection)  
 **Flat-Footed** 18 = 10+6(Armor)+1(Natural)+1(Deflection)  
 
-*+2 against attacks made by traps (Dodge, Danger Sense)*
+*Comment: +2 against attacks made by traps (Dodge, Danger Sense)*
 
 #### Combat Maneuver  
 
