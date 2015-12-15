@@ -48,8 +48,6 @@
 | Will | +5 = +2(Base)+1(Wis)+2(Cloak) |
 
 ####Skills  
-Total skills 77 = (7 Level) x (8 Rogue + 1 Human + 2 Int)  
-
 | Skill | Value | Comment |
 | ----- | ------ | ------ |
 | Acrobatics           | 16 = 7(Rank)+3(Class)+6(Dex) | +5 jump (competence,boot) |
@@ -60,7 +58,7 @@ Total skills 77 = (7 Level) x (8 Rogue + 1 Human + 2 Int)
 | Sense Motive         | 11 = 7(Rank)+3(Class)+1(Wis) |
 | Stealth              | 16 = 7(Rank)+3(Class)+6(Dex) |
 | Swim                 | 4 = 1(Rank)+3(Class)+0(Str)  |
-  
+*Total skills 77 = (7 Level) x (8 Rogue + 1 Human + 2 Int)*  
   
 ### Feats List  
 
