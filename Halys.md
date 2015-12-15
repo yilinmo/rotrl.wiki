@@ -14,7 +14,7 @@
 ## 基本信息
 **Level 7 Unchained Rogue**  
 **Str** 10 **Dex** 20+2(Belt) **Con** 14 **Int** 12+2(Headband) **Wis** 12 **Cha** 7  
-**HP** 50 = 8+4+5+4+5+4+5+7*2(Con)+1(FC)  
+**HP** 50 = 8+4+5+4+5+4+5+7x2(Con)+1(FC)  
 **Speed** 30+10(Boot)  
 **BAB** +4  
 
