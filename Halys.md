@@ -46,7 +46,7 @@ Total skills 77 = (7 Level)*(8Rogue + 1Human + 2Int)
 
 | Slot       | Item                      | Weight | Comment|
 |------------|---------------------------|--------|--------|
-| Armor      | +2 Mithral Shirt          |     10 |+4 Armor Bonus, +6 Max Dex Bonus, no ACP, light|
+| Armor      | +2 Mithral Shirt          |     10 |+4 Armor, +6 Max Dex, no ACP|
 | Weapon     |                           |        |
 |            | +1 war razor (short sword)|      2 |
 |            | +1 short sword            |      2 |
