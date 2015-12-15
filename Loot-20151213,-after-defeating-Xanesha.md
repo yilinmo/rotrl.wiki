@@ -110,7 +110,9 @@
 | --- | ---|----------|
 |gloves of elvenkind|7500|Need|
 |Resistence cloak from +1 to +3|8000|Need|
-|**Total (Need/Greed)**|**15500/0**|
+|AC戒指+1|2000|Greed|
+|AC护符+1|2000|Greed|
+|**Total (Need/Greed)**|**15500/4000**|
 
 |loot|cost|Need/Greed|
 | --- | ---|----------|
