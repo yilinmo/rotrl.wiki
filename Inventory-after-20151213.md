@@ -56,7 +56,7 @@
 |            | Handy Haversack           |      5 |
 |            | Ioun Torch                |      - |
 | **Total**  |                           |     25 |
-*: Put in Handy Haversack. Drawing requires a movement action to draw but doesn't provoke AoO.
+*: Put in Handy Haversack. Drawing requires a movement action, but doesn't provoke AoO.
 
 ##Jozan
 | Slot       | Item                   | Weight |
