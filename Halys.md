@@ -24,15 +24,16 @@
 **Flat-Footed** 18 = 10+6(Armor)+1(Natural)+1(Deflection)  
 *: +2 against attacks made by traps (Dodge, Danger Sense)
 
-**Saving**   
+###Saving  
 
 | Type | Value | Comment |
 | ----- | ------ | ------ |
 | Fort | +6 = +2(Base)+2(Con)+2(Cloak) |
 | Ref  | +13 = +5(Base)+6(Dex)+2(Cloak)| +2 avoid traps (Danger Sense) |
 | Will | +5 = +2(Base)+1(Wis)+2(Cloak) |
-
-**Skills**  
+  
+  
+###Skills  
 Total skills 77 = (7 Level)x(8 Rogue + 1 Human + 2 Int)  
 
 | Skill | Value | Comment |
@@ -45,9 +46,9 @@ Total skills 77 = (7 Level)x(8 Rogue + 1 Human + 2 Int)
 | Sense Motive         | 11 = 7(Rank)+3(Class)+1(Wis) |
 | Stealth              | 16 = 7(Rank)+3(Class)+6(Dex) |
 | Swim                 | 4 = 1(Rank)+3(Class)+0(Str)  |
-
-
-##[[Inventory|https://github.com/yilinmo/rotrl/wiki/Inventory-after-20151213]]
+  
+  
+###[[Inventory|https://github.com/yilinmo/rotrl/wiki/Inventory-after-20151213]]
 
 | Slot       | Item                      | Weight | Comment|
 |------------|---------------------------|--------|--------|
