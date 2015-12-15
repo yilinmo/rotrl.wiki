@@ -12,9 +12,13 @@
 
 # 人物卡重要信息，待编辑
 ## 基本信息
-###Level 6 Paladin
-HP 55 = 10+5+6+5+6+5+6+5+7(FC)  
+###Level 7 Unchained Rogue
+Ability points (+Enhancement): Str 10 Dex 20+2 Con 14 Int 12+2 Wis 12 Cha 7
+HP: 50 = 8+4+5+4+5+4+5+7*2(Con)+1(FC)
+Speed (+Enhancement): 30+10
+
 BAB +7/+2 
+
 **AC**  
 AC 18 = 10 + 4(Chain Shirt) + 4(Dex)  
 Touch 14 = 10 + 4(Dex)  
@@ -38,3 +42,33 @@ Total skills 21 = (7 Level Pal)*(2Pal +1Human)
 | Knowledge(Religion)  | 10 = 7(Rank)+3(Class)+0(Int)  |
 | Ride                 | 7 = 3(Rank)+3(Class)+3(Dex)-2(Armor)  |
 | Sense Motive         | 4 = 1(Rank）+3(Class)-1(Wis) |
+
+**Inventory**
+| Slot       | Item                      | Weight | Comment|
+|------------|---------------------------|--------|--------|
+| Armor      | +2 Mithral Shirt          |     10 |+4 Armor Bonus, +6 Max Dex Bonus, no ACP, light|
+| Weapon     |                           |        |
+|            | +1 war razor (short sword)|      2 |
+|            | +1 short sword            |      2 |
+|            | Spiked Gauntlet           |      1 |
+|            | Spiked Gauntlet           |      1 |
+|            | Sap                       |      2*|
+|            | Sap                       |      2*|
+|            | mwk Shortsword, Cold Iron |      2*|
+|            | mwk Shortsword, Cold Iron |      2*|
+|            | Dagger, Silver            |      1*|
+|            | Shortbow                  |      2*|
+| Shoulder   | +2 Resistance Cloak       |      1 |
+| Headband   | Headband of vast intelligence +2|1 |
+| Belt       | Belt of Incredible Dexterity +2 |1 |
+| Boots      | Boots of Striding and Springing |1 |
+| Ring       | Ring of protection +1     |      - |
+| Consumable |                           |        |
+|            | Potion of CMW             |        |
+|            | Arrow*20                  |      3*|
+| Others     |                           |        |
+|            | Masterwork Thieves' Tools |      2*|
+|            | Handy Haversack           |      5 |
+|            | Ioun Torch                |      - |
+| **Total**  |                           |     25 |
+*: Put in Handy Haversack. Drawing requires a movement action, but doesn't provoke AoO.
