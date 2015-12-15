@@ -45,7 +45,7 @@ Total skills 21 = (7 Level Pal)*(2Pal +1Human)
 | Ride                 | 7 = 3(Rank)+3(Class)+3(Dex)-2(Armor)  |
 | Sense Motive         | 4 = 1(Rank）+3(Class)-1(Wis) |
 
-**Inventory**
+**[[Inventory|https://github.com/yilinmo/rotrl/wiki/Inventory-after-20151213]]**
 
 | Slot       | Item                      | Weight | Comment|
 |------------|---------------------------|--------|--------|
@@ -61,7 +61,8 @@ Total skills 21 = (7 Level Pal)*(2Pal +1Human)
 |            | mwk Shortsword, Cold Iron |      2*|
 |            | Dagger, Silver            |      1*|
 |            | Shortbow                  |      2*|
-| Shoulder   | +2 Resistance Cloak       |      1 |
+| Shoulder   | Cloak of Resistance +     |      1 |
+| Neck       | Amulet of Natural Armor +1|      - |
 | Headband   | Headband of vast intelligence +2|1 |
 | Belt       | Belt of Incredible Dexterity +2 |1 |
 | Boots      | Boots of Striding and Springing |1 |
