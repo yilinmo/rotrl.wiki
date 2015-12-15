@@ -20,10 +20,10 @@
 
 #### Attack  
 **BAB** +5  
-**Melee** AB +12 = +5(BAB)+6(Dex)+1(Weapon), Threat 19-20/x2, Damage 1d6+6(Finesse Training)+1(Weapon)+3*d6(Sneak Attack)  
-**DW, main** AB +10 = +5(BAB)+6(Dex)+1(Weapon)-2(TWF), Threat 19-20/x2, Damage 1d6+6(Finesse Training)+1(Weapon)+3*d6(Sneak Attack)   
-**DW, offhand** AB +10 = +5(BAB)+6(Dex)+1(Weapon)-2(TWF), Threat 19-20/x2, Damage 1d6+3(Finesse Training)+1(Weapon)+3*d6(Sneak Attack)   
-**Ranged** AB +11 = +5(BAB)+6(Dex), Threat 20/x3, Damage 1d6+3*d6(Sneak Attack)   
+**Melee** AB +12 = +5(BAB)+6(Dex)+1(Weapon), Threat 19-20/x2, Damage 1d6+6(Finesse Training)+1(Weapon)+4d6(Sneak Attack)  
+**DW, main** AB +10 = +5(BAB)+6(Dex)+1(Weapon)-2(TWF), Threat 19-20/x2, Damage 1d6+6(Finesse Training)+1(Weapon)+4d6(Sneak Attack)   
+**DW, offhand** AB +10 = +5(BAB)+6(Dex)+1(Weapon)-2(TWF), Threat 19-20/x2, Damage 1d6+3(Finesse Training)+1(Weapon)+4d6(Sneak Attack)   
+**Ranged** AB +11 = +5(BAB)+6(Dex), Threat 20/x3, Damage 1d6+4d6(Sneak Attack)   
 *Use shortsword and shortbow.*
 
 #### Defense  
