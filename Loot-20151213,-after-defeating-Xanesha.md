@@ -5,7 +5,7 @@
 * 原则上请每位PC负责计算自己的Shopping plan的分项total（已加粗）；维护人负责维护Loot list的total（已加粗），并核对Loot list total+sell~=purchase+loot。
 * 请PC填写自己的purchase, loot（Loot list和Shopping plan均填写），sell。在北京时间Dec-15-2015 23PM后，维护人统计总数并提醒PC可能存在的冲突（gp不足等），并给1天时间调整。之后维护人将更新当前inventory信息，loot完毕。
 
-[[Inventory-pre|https://github.com/yilinmo/rotrl/wiki/Loot-20151203,-after-Foxglove-Manor]]
+[[Inventory-pre|https://github.com/yilinmo/rotrl/wiki/Inventory-after-20151203]]
 
 [[Inventory-post|]]
 
