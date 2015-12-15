@@ -63,8 +63,14 @@
 ### Feats List  
 
 
-### Leveling History  
-
+### Leveling choice  
+Lv 1, Two-Weapon Fighting, Improved Initiative  
+Lv 2, Minor Magic  
+Lv 3, Familar: Greensting Scorpion  
+Lv 4, Resiliency, +1 Dex  
+Lv 5, Combat Reflexes, Rogue's Edge (Escape Artist)  
+Lv 6, Offensive Defense*, Major Magic  
+Lv 7, Shift   
 
 ###[[Inventory|https://github.com/yilinmo/rotrl/wiki/Inventory-after-20151213]]
 
