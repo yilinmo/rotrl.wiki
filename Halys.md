@@ -63,18 +63,19 @@ CMD, Flat-Footed 16    = 10+5(BAB)+0(Str)+1(Deflection)
 *Total skills 77 = (7 Level) x (8 Rogue + 1 Human + 2 Int)*  
   
 ### Abilities/Talents/Feats  
-Proficiency  
-Finesse Training (Short Sword)  
-Sneak Attack 4d6  
+[[Proficiency|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained]]  
+[[Finesse Training|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Finesse-Training-Ex-]] (Short Sword)  
+[[Sneak Attack|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Sneak-Attack]] 4d6  
 
-Debilitating Injury -2/-4  
-Offensive Defense*  
+[[Debilitating Injury|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Debilitating-Injury-Ex-]] -2/-4  
+[[Offensive Defense*|http://www.d20pfsrd.com/classes/core-classes/rogue/rogue-talents/paizo---rogue-talents/offensive-defense-ex]]  
 
-Minor Magic  
-Major Magic  
+[[Minor Magic|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained/rogue-talents/paizo---rogue-talents/minor-magic]]  
+[[Major Magic|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained/rogue-talents/paizo---rogue-talents/major-magic]]  
 
-Familar (Greensting Scorpion)  
-Shift  
+[[Familar|http://www.d20pfsrd.com/classes/core-classes/wizard/familiar]] ([[Greensting Scorpion|http://www.d20pfsrd.com/bestiary/monster-listings/vermin/scorpion/scorpion-greensting]])  
+[[Shift|http://www.d20pfsrd.com/classes/core-classes/wizard/arcane-schools/paizo---arcane-schools/classic-arcane-schools/conjuration/teleportation]]  
+*From Variant Multilassing, [[Wizard|http://www.d20pfsrd.com/classes/character-advancement]] (Teleportation)*  
 
 Resiliency  
 Evasion  
