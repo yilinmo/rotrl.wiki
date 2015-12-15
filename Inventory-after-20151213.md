@@ -66,12 +66,12 @@
 | Shield     | +1 Darkwood Shield     |      5 |
 | Shoulder   | +1 Resistance Cloak    |      1 |
 | Eye        | Eyes of the Eagle      |        |
-|            | +2 wis                 |        |
+| Head       | +2 wis                 |        |
 | Weapon     |                        |        |
-|            | Sling + Bullet         |      5 |
-|            | Morning Star           |      6 |
-|            | Dagger                 |      1 |
-|            | bag of holding type I  |        |
+|            | Sling + Bullet         |      0 |
+|            | Morning Star           |      0 |
+|            | Dagger                 |      0 |
+|            | bag of holding type I  |     15 |
 | Consumable |                        |        |
 |            | clw wand               |        |
 |            | lesser restoration wand 剩5发 |        |
