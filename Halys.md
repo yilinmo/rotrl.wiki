@@ -15,7 +15,7 @@
 **Level 7 Unchained Rogue**  
 **Str** 10 **Dex** 20+2(Belt) **Con** 14 **Int** 12+2(Headband) **Wis** 12 **Cha** 7  
 **HP** 50 = 8+4+5+4+5+4+5+7x2(Con)+1(FC)  
-**Speed** 30+10(Boot)  
+**Speed** Land 30+10(Boot)  
 **BAB** +4  
 
 **AC**  
@@ -25,17 +25,17 @@ Flat-Footed 18 = 10+6(Armor)+1(Natural)+1(Deflection)
 
 **Saving**   
 Fort +6 = +2(Base)+2(Con)+2(Cloak)  
-Ref +13 = +5(Base)+6(Dex)+2(Cloak)  
+Ref +13 = +5(Base)+6(Dex)+2(Cloak), 
 Will +5 = +2(Base)+1(Wis)+2(Cloak)  
 
 **Skills**  
 Total skills 77 = (7 Level)x(8 Rogue + 1 Human + 2 Int)  
 
-
-| Skill | Value | 
-| ----- | ------ |
-| Acrobatics            | 14 = 7(Rank)+3(Class)+4(Char)    |
-| Handel Animal        | 8 = 1(Rank)+3(Class)+4(Char)  |
+| Skill | Value | Comment |
+| ----- | ------ | ------ |
+| Acrobatics           | 16 = 7(Rank)+3(Class)+6(Dex)  | jump +5(competence,boot) |
+| Disable Device       | 19 = 7(Rank)+3(Class)+6(Dex)+3(Trapfinding) |
+| Perception           | 11 = 7(Rank)+3(Class)+1(Wis) | locate trap +3(Trapfinding), avoid being surprised by a foe +2(Danger Sense) |
 | Heal                 | 3 = 1(Rank)+3(Class)-1(Wis)  |
 | Knowledge(Nobility)  | 4 = 1(Rank)+3(Class)+0(Int)  |
 | Knowledge(Religion)  | 10 = 7(Rank)+3(Class)+0(Int)  |
