@@ -120,8 +120,8 @@
 
 |sell|cost|
 | --- | ---|
-|something|money|
-|**Total**|**0**|
+|Bag of Holding|2500|
+|**Total**|**2500**|
 
 ## shared
 |loot|cost|Need/Greed|
