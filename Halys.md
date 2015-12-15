@@ -14,16 +14,18 @@
 #### 基本信息  
 **Level 7 Unchained Rogue**  
 
-Str 10 Dex 22 Con 14 Int 14 Wis 12 Cha 7  
+Str 10 Dex 20+2(Belt) Con 14 Int 12+2(Headband) Wis 12 Cha 7  
 HP 50    = 8+4+5+4+5+4+5+7x2(Con)+1(FC)  
 Speed Land 30+10(Boot)  
+BAB +5  
 
 #### Attack  
-BAB +5  
-Melee AB +12    = +5(BAB)+6(Dex)+1(Weapon), Threat 19-20/x2, Damage 1d6+6(Finesse Training)+1(Weapon)+4d6(Sneak Attack)  
-DW main AB +10    = +5(BAB)+6(Dex)+1(Weapon)-2(TWF), Threat 19-20/x2, Damage 1d6+6(Finesse Training)+1(Weapon)+4d6(Sneak Attack)   
-DW offhand AB +10    = +5(BAB)+6(Dex)+1(Weapon)-2(TWF), Threat 19-20/x2, Damage 1d6+3(Finesse Training)+1(Weapon)+4d6(Sneak Attack)   
-Ranged AB +11    = +5(BAB)+6(Dex), Threat 20/x3, Damage 1d6+4d6(Sneak Attack)   
+| Type | Attack | Threat | Damage | 
+| ----- | ------ | ------ | ------ |
+|Melee | +12    = +5(BAB)+6(Dex)+1(Weapon) | 19-20/x2 | 1d6+6(Finesse Training)+1(Weapon)+4d6(Sneak Attack) |
+|DW main | +10    = +5(BAB)+6(Dex)+1(Weapon)-2(TWF) | 19-20/x2 | 1d6+6(Finesse Training)+1(Weapon)+4d6(Sneak |Attack) |
+|DW offhand | +10    = +5(BAB)+6(Dex)+1(Weapon)-2(TWF) | 19-20/x2 | 1d6+3(Finesse Training)+1(Weapon)+4d6(Sneak Attack) |   
+|Ranged | +11    = +5(BAB)+6(Dex) | 20/x3 | 1d6+4d6(Sneak Attack) |
 
 *Comment: Use shortsword and shortbow*
 
