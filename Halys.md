@@ -60,13 +60,36 @@
 | Swim                 | 4 = 1(Rank)+3(Class)+0(Str)  |
 *Total skills 77 = (7 Level) x (8 Rogue + 1 Human + 2 Int)*  
   
-### Feats List  
+### Abilities/Talents/Feats  
+Proficiency  
+Finesse Training (Short Sword)  
+Sneak Attack 4d6  
 
+Debilitating Injury -2/-4  
+Offensive Defense*  
+
+Minor Magic  
+Major Magic  
+
+Familar (Greensting Scorpion)  
+Shift  
+
+Resiliency  
+Evasion  
+Uncanny Dodge  
+
+Trapfinding  
+Danger Sense +2  
+Rogue's Edge (Escape Artist)  
+
+Two-Weapon Fighting  
+Improved Initiative  
+Combat Reflexes  
 
 ### Leveling choice  
 Lv 1, Two-Weapon Fighting, Improved Initiative  
 Lv 2, Minor Magic  
-Lv 3, Familar: Greensting Scorpion  
+Lv 3, Familar (Greensting Scorpion), Finesse Training (Short Sword)  
 Lv 4, Resiliency, +1 Dex  
 Lv 5, Combat Reflexes, Rogue's Edge (Escape Artist)  
 Lv 6, Offensive Defense*, Major Magic  
