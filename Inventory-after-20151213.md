@@ -31,24 +31,32 @@
 ##Halys
 | Slot       | Item                      | Weight |
 |------------|---------------------------|--------|
-| Shoulder   | +1 Resistance Cloak       |      1 |
-| Armor      | Studded Leather           |     20 |
+| Armor      | +2 Mithral Shirt          |     10 |
 | Weapon     |                           |        |
 |            | +1 war razor (short sword)|      2 |
 |            | +1 short sword            |      2 |
-|            | mwk Shortsword, Cold Iron |      2 |
-|            | mwk Shortsword, Cold Iron |      2 |
-|            | Dagger, Silver            |      1 |
-|            | Shortbow                  |      2 |
-| Belt       | belt, dex +2              |        |
-| Boots      | Boots of Striding and Springing |        |
-| Ring       | Ring of protection +1     |        |
+|            | Spiked Gauntlet           |      1 |
+|            | Spiked Gauntlet           |      1 |
+|            | Sap                       |      2*|
+|            | Sap                       |      2*|
+|            | mwk Shortsword, Cold Iron |      2*|
+|            | mwk Shortsword, Cold Iron |      2*|
+|            | Dagger, Silver            |      1*|
+|            | Shortbow                  |      2*|
+| Shoulder   | +2 Resistance Cloak       |      1 |
+| Headband   | Headband of vast intelligence +2|1 |
+| Belt       | Belt of Incredible Dexterity +2 |1 |
+| Boots      | Boots of Striding and Springing |1 |
+| Ring       | Ring of protection +1     |      - |
 | Consumable |                           |        |
 |            | Potion of CMW             |        |
-|            | Arrow*20                  |      3 |
+|            | Arrow*20                  |      3*|
 | Others     |                           |        |
-|            | Masterwork Thieves' Tools |      2 |
-| **Total**  |                           |     37 |
+|            | Masterwork Thieves' Tools |      2*|
+|            | Handy Haversack           |      5 |
+|            | Ioun Torch                |      - |
+| **Total**  |                           |     25 |
+*: Put in Handy Haversack. It requires a movement action to draw but doesn't provoke AoO.
 
 ##Jozan
 | Slot       | Item                   | Weight |
