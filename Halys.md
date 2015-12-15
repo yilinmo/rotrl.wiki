@@ -72,20 +72,20 @@
 [[Evasion|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Evasion-Ex-]]  
 [[Uncanny Dodge|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Uncanny-Dodge-Ex-]]  
 [[Trapfinding|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Trapfinding]]  
-[[Danger Sense +2|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Danger-Sense-Ex-]]  
+[[Danger Sense|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Danger-Sense-Ex-]] +2  
 [[Rogue's Edge|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Rogue-s-Edge-Ex-]] ([[Escape Artist|http://www.d20pfsrd.com/skills/escape-artist]])  
 
-[[Resiliency|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained/rogue-talents/paizo---rogue-talents/resiliency]]  
-[[Offensive Defense*|http://www.d20pfsrd.com/classes/core-classes/rogue/rogue-talents/paizo---rogue-talents/offensive-defense-ex]]  
-[[Minor Magic|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained/rogue-talents/paizo---rogue-talents/minor-magic]]  
-[[Major Magic|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained/rogue-talents/paizo---rogue-talents/major-magic]]  
+[[Resiliency|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained/rogue-talents/paizo---rogue-talents/resiliency]] 2*lvl temporal HP  
+[[Offensive Defense*|http://www.d20pfsrd.com/classes/core-classes/rogue/rogue-talents/paizo---rogue-talents/offensive-defense-ex]] #SA dice dodge bonus on AC against target, on SA damage, 1 round   
+[[Minor Magic|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained/rogue-talents/paizo---rogue-talents/minor-magic]] lv 0 wizard spell, at will  
+[[Major Magic|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained/rogue-talents/paizo---rogue-talents/major-magic]] lv 1 wizard spell, 3/day
 
 [[Two-Weapon Fighting|http://www.d20pfsrd.com/feats/combat-feats/two-weapon-fighting-combat---final]]  
 [[Improved Initiative|http://www.d20pfsrd.com/feats/combat-feats/improved-initiative-combat---final]]  
 [[Combat Reflexes|http://www.d20pfsrd.com/feats/combat-feats/combat-reflexes-combat]]  
 
-[[Familar|http://www.d20pfsrd.com/classes/core-classes/wizard/familiar]] ([[Greensting Scorpion|http://www.d20pfsrd.com/bestiary/monster-listings/vermin/scorpion/scorpion-greensting]])  
-[[Shift|http://www.d20pfsrd.com/classes/core-classes/wizard/arcane-schools/paizo---arcane-schools/classic-arcane-schools/conjuration/teleportation]]  
+[[Familar|http://www.d20pfsrd.com/classes/core-classes/wizard/familiar]] ([[Greensting Scorpion|http://www.d20pfsrd.com/bestiary/monster-listings/vermin/scorpion/scorpion-greensting]]) initiative +4 
+[[Shift|http://www.d20pfsrd.com/classes/core-classes/wizard/arcane-schools/paizo---arcane-schools/classic-arcane-schools/conjuration/teleportation]] teleport as move action as much as 15 feet (as [[Dimensional door|http://www.d20pfsrd.com/magic/all-spells/d/dimension-door]]), 5/day  
 *- From [[Variant Multilassing|http://www.d20pfsrd.com/classes/character-advancement]], Wizard ([[Teleportation|http://www.d20pfsrd.com/classes/core-classes/wizard/arcane-schools/paizo---arcane-schools/classic-arcane-schools/conjuration/teleportation]])*  
 
 ### Leveling choice  
