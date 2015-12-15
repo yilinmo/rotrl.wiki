@@ -110,8 +110,8 @@
 | --- | ---|----------|
 |gloves of elvenkind|7500|Need|
 |Resistence cloak from +1 to +3|8000|Need|
-|Con +2|4000|Greed|
-|**Total (Need/Greed)**|**15500/4000**|
+|Con +2|4000|Need|
+|**Total (Need/Greed)**|**19500**|
 
 |loot|cost|Need/Greed|
 | --- | ---|----------|
