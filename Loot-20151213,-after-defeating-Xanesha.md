@@ -21,7 +21,7 @@
 | Impaler of Thorns               |      9000 |           9 |         |               |            |
 | Sihedron medallion              |           |           - |         | Shared        |            |
 | Snakeskin tunic                 |      8000 |           2 |         |               |            |
-| ring of protection +1           |      2000 |           - |         |               |            |
+| ring of protection +1           |      2000 |           - |         | Aias          | Greed      |
 | 33000cp, 8100sp, 900gp, 100pp   |      3040 |             |         |               |            |
 | Gems                            |      4200 |             |         |               |            |
 | CMW Potion *4                   |      1200 |           - |         |               |            |
@@ -92,7 +92,7 @@
 ## Aias
 |purchase|cost|Need/Greed|
 | --- | ---|----------|
-|something|money|     |
+| Upgrade bow from +1 to +2| 6000 | Need     |
 |**Total (Need/Greed)**|**0/0**|
 
 |loot|cost|Need/Greed|
