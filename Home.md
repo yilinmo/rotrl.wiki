@@ -40,6 +40,7 @@
 ### 第三章
 * Log 15
   - [[Turtleback收集的情报|Sunk Ship of Paradise]]
+
 # Heroes of Sandpoint
 * [[Tod]]
 * [[Jozan]]
