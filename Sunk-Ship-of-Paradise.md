@@ -1,6 +1,17 @@
-村民信息翻译版
+在旅店收集到的情报
+- Fort Rannick的人已经有一段时间没来过Turtleback了。Turtleback排的去Fort Rannick的搜寻队也都失踪掉了，不见踪影。 
+- 这场雨已经下了有几周了。 
+- Turtleback本来是一个平静又无趣的小镇。但是前一阵子开了一个赌场，在Claybottom Lake的一艘叫做Paradise的船上。很多人都上去赌博消遣。可是大约几周之前，Paradise突然沉默，船上的十几名赌徒也被淹死了。 
 
-村民一：黑马格(Black Magga), 传说中斯托瓦尔迪普（Storval Deep）湖里的怪兽并不是一直都在那个湖里。传说她会不时通过水下通道来到灰底（Claybottom）湖内吃打渔人！我认为一定是她来湖里面把天使号（the Paradise）上面哪些恶心的罪人们都吞了。
+译文：
+“你们想聊天堂号（Paradise）？我同意她沉了是个悲剧。但是你知道吗，我觉得我们也终于甩掉了一个包袱。我知道在背后诅咒别人不好，但是我希望那个叫卢克莱西亚（Lucrecia）的荡妇也沉到湖底了。成天挺着大胸在镇上晃来晃去，还不时露出她的大腿……那种走法可能在柯沃萨（Korvosa）会很受欢迎，但是我们这里都是有修养的绅士！ 如果是沉船的原因是伊拉斯蒂尔（Erastil）对她所有罪行的审判，我一点也不会惊讶！老板似乎对Paradise有很多意见，也许是赌场抢了他的一些生意吧。
+
+原文：
+"You want to ask about Paradise? Paradise sunk-it's a tragedy, I 'll agree. But know what? Good riddance, I say. I know it ain't nice to wish ill on no one, but I hope that strumpet Lucrecia's at the bottom of the lake as well. Tartin' around town with her chest all pushed out and flashing leg with every other step .... That type of walk might go over well down in Korvosa, but we're respectable folk here! Wouldn't be surprised to find out Paradise sunk on account of her bringing down Erastil's judgment on the whole sinful lot of 'em!"
+
+找村民收集到的信息翻译版
+
+村民一：黑马格(Black Magga), 传说中斯托瓦尔迪普（Storval Deep）湖里的怪兽并不是一直都在那个湖里。传说她会不时通过水下通道来到灰底（Claybottom）湖内吃打渔人！我认为一定是她来湖里面把天堂号（the Paradise）上面哪些恶心的罪人们都吞了。
 
 村民二：今年的雨来得比往年更早一些。如果还不快停的话，我想我的庄稼可都要被淹没了。上次雨下得这么早的时候，我们就被洪水淹了，那是大概40多年前吧？ 后来才发现原来背后是一个女巫在作怪，她原计划是想用这些雨把我们全部变成青蛙或者其他东西
 
