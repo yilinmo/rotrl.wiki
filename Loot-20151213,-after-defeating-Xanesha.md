@@ -92,7 +92,8 @@
 ## Aias
 |purchase|cost|Need/Greed|
 | --- | ---|----------|
-| Upgrade bow from +1 to +2| 6000 | Need     |
+| Upgrade bow from +1 to +2 | 6000 | Need     |
+| Bracers of Falcon’s Aim | 4000 | Need |
 |**Total (Need/Greed)**|**0/0**|
 
 |loot|cost|Need/Greed|
