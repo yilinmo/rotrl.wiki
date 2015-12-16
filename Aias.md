@@ -21,9 +21,9 @@ AC 18 = 10 + 4(Chain Shirt) + 4(Dex)
 Touch 14 = 10 + 4(Dex)  
 Flat-Footed 14 = 10 + 4(Chain Shirt)  
 **Saving**   
-Fort +11 = +5(Base)+1(Con)+4(Char)+1(Cloak)
-Ref +11 = +2(Base)+4(Dex)+4(Char)+1(Cloak)  
-Will +9 = +5(Base)-1(Wis)+4(Char)+1(Cloak) 
+Fort +11 = +5(Base)+1(Con)+4(Char)+1(Cloak)    
+Ref +11 = +2(Base)+4(Dex)+4(Char)+1(Cloak)    
+Will +9 = +5(Base)-1(Wis)+4(Char)+1(Cloak)   
 
 Caster level = Lv7 - 3 = 4
 **Skills**   
