@@ -1,5 +1,6 @@
 ###在冉妮科堡垒（Fort Rannic）附近的龟背港（Turtle Back Ferry）收集到的情报
-- [[Sunk Ship of Paradise]]
+- [[从村民口中收集到的关于天使号沉船的情报|Sunk Ship of Paradise]]
+- [[龟背港的情报|Turtle Back Ferry]]
 
 ###关于Magnimar的基本情况和8g
 - [[Magnimar, City of Monuments]]
