@@ -13,7 +13,9 @@
 ## 基本信息
 ###Level 6 Paladin
 HP 55 = 10+5+6+5+6+5+6+5+7(FC)  
-BAB +7/+2 
+BAB +7/+2  
+**Attack**  
+
 **AC**  
 AC 18 = 10 + 4(Chain Shirt) + 4(Dex)  
 Touch 14 = 10 + 4(Dex)  
