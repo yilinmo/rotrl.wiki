@@ -58,8 +58,8 @@
 | **Climb**                | **4** = 1(Rank)+3(Class)+0(Str)  |
 | **Disable Device**       | **19** = 7(Rank)+3(Class)+6(Dex)+3(Trapfinding) |
 | **Escape Artist**        | **16** = 7(Rank)+3(Class)+6(Dex) |
-| **Perception**           | **11** = 7(Rank)+3(Class)+1(Wis) | +3 locate trap (Trapfinding), +2 avoid being surprised by a foe (Danger Sense) |
-| **Sense Motive**         | **11** = 7(Rank)+3(Class)+1(Wis) |
+| **Perception**           | **13** = 7(Rank)+3(Class)+1(Wis)+2(Alertness) | +3 locate trap (Trapfinding), +2 avoid being surprised by a foe (Danger Sense) |
+| **Sense Motive**         | **13** = 7(Rank)+3(Class)+1(Wis)+2(Alertness) |
 | **Stealth**              | **16** = 7(Rank)+3(Class)+6(Dex) |
 | **Swim**                 | **4** = 1(Rank)+3(Class)+0(Str)  |
 *Total skills 77 = (7 Level) x (8 Rogue + 1 Human + 2 Int)*  
@@ -87,7 +87,7 @@
 [[Combat Reflexes|http://www.d20pfsrd.com/feats/combat-feats/combat-reflexes-combat]]  
 *- Feat*
 
-[[Familar|http://www.d20pfsrd.com/classes/core-classes/wizard/familiar]] ([[Greensting Scorpion|http://www.d20pfsrd.com/bestiary/monster-listings/vermin/scorpion/scorpion-greensting]]) initiative +4  
+[[Familar|http://www.d20pfsrd.com/classes/core-classes/wizard/familiar]] ([[Greensting Scorpion|http://www.d20pfsrd.com/bestiary/monster-listings/vermin/scorpion/scorpion-greensting]]) initiative +4, master gains the [[Alertness|http://www.d20pfsrd.com/feats/general-feats/alertness---final]] feat if familiar is within arm's reach  
 [[Shift|http://www.d20pfsrd.com/classes/core-classes/wizard/arcane-schools/paizo---arcane-schools/classic-arcane-schools/conjuration/teleportation]] teleport as move action up to 15 feet (as [[Dimensional door|http://www.d20pfsrd.com/magic/all-spells/d/dimension-door]]), 5/day  
 *- Variant Multilassing: [[Wizard|http://www.d20pfsrd.com/classes/character-advancement]] ([[Teleportation|http://www.d20pfsrd.com/classes/core-classes/wizard/arcane-schools/paizo---arcane-schools/classic-arcane-schools/conjuration/teleportation]])*  
 
