@@ -1,3 +1,6 @@
+###在冉妮科堡垒（Fort Rannic）附近的龟背港（Turtle Back Ferry）收集到的情报
+- [[Sunk Ship of Paradise]]
+
 ###关于Magnimar的基本情况和8g
 - [[Magnimar, City of Monuments]]
 - Stories of merchants, politicians, crooked guards, and moneylenders showing up dead——their bodies mutilated, faces missing, and chests carved with seven-pointed stars——seem to be on everyone's lips, and it seems that every week brings a new victim to light.
