@@ -95,8 +95,9 @@
 | Upgrade bow from +1 to +2 | 6000 | Need     |
 | Bracers of Falcon’s Aim | 4000 | Need |
 | Headband of alluring charisma +2 | 4000 | Need |
-|Amulet of Natural Armor +1|2000|Greed|
-|**Total (Need/Greed)**|**14000/16000**|
+| Amulet of Natural Armor +1 |2000|Greed|
+| Chain Shirt +1 | 2000 | Greed |
+|**Total (Need/Greed)**|**14000/18000**|
 
 |loot|cost|Need/Greed|
 | --- | ---|----------|
