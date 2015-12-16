@@ -99,9 +99,9 @@
 | Upgrade bow from +1 to +2 | 6000 | Need     |
 | Bracers of Falcon’s Aim | 4000 | Need |
 | Headband of alluring charisma +2 | 4000 | Need |
-| Resist Cloak upgrade from +1 to +2 | 3000 |Greed|
 | Chain Shirt +1 | 2000 | Greed |
-|**Total (Need/Greed)**|**14000/19000**|
+| Resist Cloak upgrade from +1 to +2 | 3000 |Greed|
+|**Total (Need/Greed)**|**16000/19000**|
 
 |loot|cost|Need/Greed|
 | --- | ---|----------|
