@@ -35,10 +35,12 @@
 ## Tod
 |purchase|cost|Need/Greed|
 | --- | ---|----------|
-| Scimitar from +1 to +3 | 6000 | Need |
+| Scimitar from +1 to +2 | 6000 | Need |
 | Bane Baldric| 10000 | Need |
-| Shield Spike +1 | 2000 | Need |
-|**Total (Need/Greed)**|**18000/0**|
+| Shield Spike upgrade to +1 | 2000 | Need |
+| Full plate upgrade from +1 to +2 | 3000 | Greed |
+| Resist Cloak upgrade from +1 to +2 | 3000 | Greed |
+|**Total (Need/Greed)**|**18000/24000**|
 
 |loot|cost|Need/Greed|
 | --- | ---|----------|
@@ -49,6 +51,8 @@
 | --- | ---|
 |Ring of Protection|2000|
 |**Total**|**2000**|
+
+|**Total after sell (Need/Greed)**|**16000/22000**|
 
 ## Halys
 |purchase|cost|Need/Greed|
