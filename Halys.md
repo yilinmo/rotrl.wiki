@@ -13,33 +13,32 @@
 # 人物卡
 #### 基本信息  
 **Level 7** Unchained Rogue, Human, Male  
-**Str 10** **Dex 22** = 20+2(Belt) **Con 14**  
-**Int 14** = 12+2(Headband) **Wis 12** **Cha 7**  
+**Str 10** **Dex 22** = 20+2(Belt) **Con 14** **Int 12** **Wis 12** **Cha 7**  
 
 **HP 50** = 8+4+5+4+5+4+5+7x2(Con)+1(FC)  
-**Speed Land 40** = 30+10(Boot)  
+**Speed Land 30**
 **BAB +5**  
-**Initiative +14** = +6(Dex)+4(Feat)+4(Familar)
+**Initiative +14** = +6(Dex)+4(Feat)+4(Familiar)
 
 #### Attack  
 | Type | Attack | Threat | Damage | 
 | ----- | ------ | ------ | ------ |
-|**Melee** | **+12** = +5(BAB)+6(Dex)+1(Weapon) | 19-20/x2 | 1d6+6(Finesse Training)+1(Weapon)+4d6(Sneak Attack) |
-|**DW main** | **+10** = +5(BAB)+6(Dex)+1(Weapon)-2(TWF) | 19-20/x2 | 1d6+6(Finesse Training)+1(Weapon)+4d6(Sneak |Attack) |
-|**DW offhand** | **+10** = +5(BAB)+6(Dex)+1(Weapon)-2(TWF) | 19-20/x2 | 1d6+3(Finesse Training)+1(Weapon)+4d6(Sneak Attack) |   
+|**Melee** | **+13** = +5(BAB)+6(Dex)+1(Weapon)+1(Weapon Training) | 19-20/x2 | 1d6+6(Finesse Training)+1(Weapon)+4d6(Sneak Attack) |
+|**DW main** | **+11** = +5(BAB)+6(Dex)+1(Weapon)+1(Weapon Training)-2(TWF) | 19-20/x2 | 1d6+6(Finesse Training)+1(Weapon)+4d6(Sneak |Attack) |
+|**DW offhand** | **+11** = +5(BAB)+6(Dex)+1(Weapon)+1(Weapon Training)-2(TWF) | 19-20/x2 | 1d6+3(Finesse Training)+1(Weapon)+4d6(Sneak Attack) |   
 |**Ranged** | **+11** = +5(BAB)+6(Dex) | 20/x3 | 1d6+4d6(Sneak Attack) |
 
 *Comment: Use shortsword and shortbow*
 
 #### Defense  
-**AC 24** = 10+6(Armor)+6(Dex)+1(Natural)+1(Deflection)  
+**AC 23** = 10+5(Armor)+6(Dex)+1(Natural)+1(Deflection)  
 **Touch 17** = 10+6(Dex)+1(Deflection)  
-**Flat-Footed 18** = 10+6(Armor)+1(Natural)+1(Deflection)  
+**Flat-Footed 17** = 10+5(Armor)+1(Natural)+1(Deflection)  
 
 *Comment: +2 against attacks made by traps (Dodge, Danger Sense)*
 
 #### Combat Maneuver  
-**CMB, w/ weapon 6** = 5(BAB)+0(Str)+1(Weapon)  
+**CMB, w/ weapon 7** = 5(BAB)+0(Str)+1(Weapon)+1(Weapon Training)  
 **CMB, w/o weapon 5** = 5(BAB)+0(Str)  
 **CMD 22** = 10+5(BAB)+0(Str)+6(Dex)+1(Deflection)  
 **CMD, Flat-Footed 16** = 10+5(BAB)+0(Str)+1(Deflection)  
@@ -104,7 +103,7 @@ Lv 7, Shift
 
 | Slot       | Item                      | Weight | Comment|
 |------------|---------------------------|--------|--------|
-| Armor      | +2 Mithral Shirt          |     10 |+4 Armor, +6 Max Dex, no ACP|
+| Armor      | +1 Mithral Shirt          |     10 |+4 Armor Bonus, +6 Max Dex Bonus, no ACP, light|
 | Weapon     |                           |        |
 |            | +1 war razor (short sword)|      2 |
 |            | +1 short sword            |      2 |
@@ -116,14 +115,16 @@ Lv 7, Shift
 |            | mwk Shortsword, Cold Iron |      2*|
 |            | Dagger, Silver            |      1*|
 |            | Shortbow                  |      2*|
+| Eyes       | Lens of Detection         |      1 |+5 Perception (competence), +5 Survival when tracking (competence)|
 | Shoulder   | Cloak of Resistance +2    |      1 |
 | Neck       | Amulet of Natural Armor +1|      - |
-| Headband   | Headband of vast intelligence +2|1 |
+| Chest      | Vest of Escape            |      - |+4 Disable Device (competence), +6 Escape Artist (competence)|
 | Belt       | Belt of Incredible Dexterity +2 |1 |
-| Boots      | Boots of Striding and Springing |1 |
+| Boots      | Boots of Elvenkind        |      1 |+5 Acrobatics (competence)|
 | Ring       | Ring of protection +1     |      - |
 | Consumable |                           |        |
 |            | Potion of CMW             |        |
+|            | Elixir of Hiding *2       |        |+10 Stealth (competence), 1h|
 |            | Arrow*20                  |      3*|
 | Others     |                           |        |
 |            | Masterwork Thieves' Tools |      2*|
