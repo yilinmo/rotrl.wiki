@@ -8,25 +8,19 @@
 | Bronze key                      |           |             | With a roaring lion's head |
 | **Total**                       |   -2771.5 |           2 |         |
 
-##Tod
-| Slot         | Item                | Weight |
-|--------------|---------------------|--------|
-| Armor        | +1 Full Plate       |     50 |
-| Shield       | +1 Light Wooden     |     10 |
-| Shoulder     | +1 Resistance Cloak |      1 |
-| Ring         | +1 Deflection       |        |
-| Neck         | +1 Natural Armor    |        |
-| Belt         | +2 Giant Strength   |      1 |
-| Weapon       |                     |        |
-|              | +1 Scimitar         |      4 |
-|              | Mwk Scimitar        |      4 |
-|              | Scimitar, Cold Iron |      4 |
-|              | Longbow             |      3 |
-| Consumeables |                     |        |
-|              | Potion of CLW       |        |
-|              | Potion of CMW       |        |
-|              | Arrow*20            |      3 |
-| **Total**    |                     |     80 |
+##Aias
+| Slot       | Item                          | Weight |
+|------------|-------------------------------|--------|
+| Armor      | Chain Shirt                   |     20 |
+| Weapon     |                               |        |
+|            | +1 Longsword                  |      4 |
+|            | +1 composite Longbow (+1 str) |      3 |
+| belt       | belt, dex +2                  |        |
+|            | +1 cloak of resistance        |        |
+| Consumable |                               |        |
+|            | Arrow*20                      |      3 |
+| **Total**  |                               |     30 |
+
 
 ##Halys
 | Slot       | Item                      | Weight | Comment|
@@ -99,18 +93,6 @@
 |            | silence *2             |        |
 | **Total**    |                        |     60 |
 
-##Aias
-| Slot       | Item                          | Weight |
-|------------|-------------------------------|--------|
-| Armor      | Chain Shirt                   |     20 |
-| Weapon     |                               |        |
-|            | +1 Longsword                  |      4 |
-|            | +1 composite Longbow (+1 str) |      3 |
-| belt       | belt, dex +2                  |        |
-|            | +1 cloak of resistance        |        |
-| Consumable |                               |        |
-|            | Arrow*20                      |      3 |
-| **Total**  |                               |     30 |
 
 ##Maria
 | Slot       | Item                   | Weight |
@@ -144,3 +126,25 @@
 |            | Spell book             |      3 |
 |            | Spell component Pouch  |      2 |
 | **Total**  |                        |   14.5 |
+
+
+##Tod
+| Slot         | Item                | Weight |
+|--------------|---------------------|--------|
+| Armor        | +1 Full Plate       |     50 |
+| Shield       | +1 Light Wooden     |     10 |
+| Shoulder     | +1 Resistance Cloak |      1 |
+| Ring         | +1 Deflection       |        |
+| Neck         | +1 Natural Armor    |        |
+| Belt         | +2 Giant Strength   |      1 |
+| Weapon       |                     |        |
+|              | +1 Scimitar         |      4 |
+|              | Mwk Scimitar        |      4 |
+|              | Scimitar, Cold Iron |      4 |
+|              | Longbow             |      3 |
+| Consumeables |                     |        |
+|              | Potion of CLW       |        |
+|              | Potion of CMW       |        |
+|              | Arrow*20            |      3 |
+| **Total**    |                     |     80 |
+  
