@@ -40,7 +40,7 @@
 | Shield Spike upgrade to +1 | 2000 | Need |
 | Full plate upgrade from +1 to +2 | 3000 | Greed |
 | Resist Cloak upgrade from +1 to +2 | 3000 | Greed |
-|**Total (Need/Greed)**|**18000/24000**|
+|**Total (Need/Greed)**|**18000/6000**|
 
 |loot|cost|Need/Greed|
 | --- | ---|----------|
@@ -51,8 +51,6 @@
 | --- | ---|
 |Ring of Protection|2000|
 |**Total**|**2000**|
-
-|**Total after sell (Need/Greed)**|**16000/22000**|
 
 ## Halys
 |purchase|cost|Need/Greed|
@@ -101,7 +99,7 @@
 | Headband of alluring charisma +2 | 4000 | Need |
 | Chain Shirt +1 | 2000 | Greed |
 | Resist Cloak upgrade from +1 to +2 | 3000 |Greed|
-|**Total (Need/Greed)**|**16000/19000**|
+|**Total (Need/Greed)**|**14000/5000**|
 
 |loot|cost|Need/Greed|
 | --- | ---|----------|
