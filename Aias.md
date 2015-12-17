@@ -16,6 +16,7 @@
 Str 11+1(CP), Dex 16+2(Belt), Con 12, Int 10, Wis 8, Char 19+2(Headband)   
 HP 55 = 10+5+6+5+6+5+6+7(Con)+7(FC)  
 BAB +7/+2  
+
 ###Attack 
 * **Range**  
 **Long bow, composite +14/+9**   = +7/+2(BAB) + 4(Dex) + 2(Weapon) + 1(Weapon Focus)  
