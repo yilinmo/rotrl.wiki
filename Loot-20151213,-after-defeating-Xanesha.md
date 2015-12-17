@@ -52,6 +52,8 @@
 |something|money|
 |**Total**|**0**|
 
+**Sum: 14000/7000**  
+
 ## Halys, *待编辑*
 |purchase|cost|Need/Greed|
 | --- | ---|----------|
@@ -78,6 +80,8 @@
 |BOOTS OF STRIDING AND SPRINGING|5500|
 |**Total**|**5525**|
 
+**Sum: 15512/0**  
+
 ## Jozan
 |purchase|cost|Need/Greed|
 | --- | ---|----------|
@@ -96,6 +100,8 @@
 |Bag of Holding|2500|
 |**Total**|**2500**|
 
+**Sum: 17000/0**  
+
 ## Maria
 |purchase|cost|Need/Greed|
 | --- | ---|----------|
@@ -112,6 +118,7 @@
 |something|money|
 |**Total**|**0**|
 
+**Sum: 0/0**  
 
 ## Tod
 |purchase|cost|Need/Greed|
@@ -132,6 +139,8 @@
 | --- | ---|
 |Ring of Protection|2000|
 |**Total**|**2000**|
+
+**Sum: 16000/6000**  
 
 ## shared
 |loot|cost|Need/Greed|
