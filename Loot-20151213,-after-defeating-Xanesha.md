@@ -52,7 +52,7 @@
 |something|money|
 |**Total**|**0**|
 
-## Halys
+## Halys, *待编辑*
 |purchase|cost|Need/Greed|
 | --- | ---|----------|
 |Headband of vast intelligence +2|4000|Need|
