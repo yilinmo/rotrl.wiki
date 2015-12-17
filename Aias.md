@@ -39,3 +39,17 @@ Total skills 21 = (7 Level Pal)*(2Pal +1Human)
 | Knowledge(Religion)  | 10 = 7(Rank)+3(Class)+0(Int)  |
 | Ride                 | 7 = 3(Rank)+3(Class)+3(Dex)-2(Armor)  |
 | Sense Motive         | 4 = 1(Rank）+3(Class)-1(Wis) |
+
+
+##Items
+
+|Slot | Item| Weight | Effects|
+| --- | ---| ---| ---|
+| Armor | Chain Shirt +1 | 25  | AC +4 +1Magic MaxDex +4, ACP -2,  |
+|Weapon | +2 Composite Longbow | |  |
+|Wrists | Bracers of Falcon’s Aim | 1 | +3 competence Perception, a +1 competence ranged attacks, critical becomes 19–20/×3. |
+|Headband | Headband of alluring charisma +2 | -  | Charisma +2 |
+| Shoulder | Cloak of Resistance +2 | 1 |  |
+
+
+You gain a +3 competence bonus on Perception checks, a +1 competence bonus on ranged attacks, and the critical multiplier for your bows and crossbows becomes 19–20/×3. This effect does not stack with any other effect that expands the threat range of a weapon, such as the Improved Critical feat or a keen weapon.
