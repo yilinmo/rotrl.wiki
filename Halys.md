@@ -53,15 +53,16 @@
 ####Skills  
 | Skill | Value | Situational |
 | ----- | ------ | ------ |
-| **Acrobatics**           | **16** = 7(Rank)+3(Class)+6(Dex) | +5 jump (competence,boot) |
+| **Acrobatics**           | **21** = 7(Rank)+3(Class)+6(Dex)+5(Boots) |
 | **Climb**                | **4** = 1(Rank)+3(Class)+0(Str)  |
-| **Disable Device**       | **19** = 7(Rank)+3(Class)+6(Dex)+3(Trapfinding) |
-| **Escape Artist**        | **16** = 7(Rank)+3(Class)+6(Dex) |
-| **Perception**           | **13** = 7(Rank)+3(Class)+1(Wis)+2(Alertness) | +3 locate trap (Trapfinding), +2 avoid being surprised by a foe (Danger Sense) |
+| **Disable Device**       | **23** = 7(Rank)+3(Class)+6(Dex)+3(Trapfinding)+4(Vest) |
+| **Escape Artist**        | **22** = 7(Rank)+3(Class)+6(Dex)+6(Vest) |
+| **Perception**           | **18** = 7(Rank)+3(Class)+1(Wis)+2(Alertness)+5(Lens) | +3 locate trap (Trapfinding), +2 avoid being surprised by a foe (Danger Sense) |
 | **Sense Motive**         | **13** = 7(Rank)+3(Class)+1(Wis)+2(Alertness) |
 | **Stealth**              | **16** = 7(Rank)+3(Class)+6(Dex) |
 | **Swim**                 | **4** = 1(Rank)+3(Class)+0(Str)  |
-*Total skills 77 = (7 Level) x (8 Rogue + 1 Human + 2 Int)*  
+| **Survival**             | **1** = 0(Rank)+1(Wis)           | +5 when tracking (Lens) |
+*Total skill ranks 70 = (7 Level) x (8 Rogue + 1 Human + 1 Int)*  
   
 ### Abilities/Talents/Feats  
 [[Proficiency|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained]]  
@@ -75,10 +76,10 @@
 [[Rogue's Edge|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Rogue-s-Edge-Ex-]] ([[Escape Artist|http://www.d20pfsrd.com/skills/escape-artist]])  
 *- Unchained Rogue*
 
+[[Weapon Training|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained/rogue-talents/paizo---rogue-talents/weapon-training]] (Shortsword)
+[[Trap Spotter|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained/rogue-talents/paizo---rogue-talents/trap-spotter]] get an immediate Perception check within 10 feet of a trap, made by GM
 [[Resiliency|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained/rogue-talents/paizo---rogue-talents/resiliency]] 2xlv temporal HP  
 [[Offensive Defense|http://www.d20pfsrd.com/classes/core-classes/rogue/rogue-talents/paizo---rogue-talents/offensive-defense-ex]] dodge bonus on AC against target, #SA dies, 1 round, **SA ability**   
-[[Minor Magic|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained/rogue-talents/paizo---rogue-talents/minor-magic]] lv 0 wizard spell, at will  
-[[Major Magic|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained/rogue-talents/paizo---rogue-talents/major-magic]] lv 1 wizard spell, 3/day  
 *- Rogue Talent*
 
 [[Two-Weapon Fighting|http://www.d20pfsrd.com/feats/combat-feats/two-weapon-fighting-combat---final]]  
@@ -92,11 +93,11 @@
 
 ### Leveling choice  
 Lv 1, Two-Weapon Fighting, Improved Initiative  
-Lv 2, Minor Magic  
+Lv 2, Trap Spotter  
 Lv 3, Familar (Greensting Scorpion), Finesse Training (Short Sword)  
 Lv 4, Resiliency, +1 Dex  
 Lv 5, Combat Reflexes, Rogue's Edge (Escape Artist)  
-Lv 6, Offensive Defense*, Major Magic  
+Lv 6, Offensive Defense*, Weapon Training (Shortsword)  
 Lv 7, Shift   
 
 ###[[Inventory|https://github.com/yilinmo/rotrl/wiki/Inventory-after-20151213]]
