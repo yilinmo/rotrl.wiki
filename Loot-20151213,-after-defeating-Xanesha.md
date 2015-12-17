@@ -111,8 +111,8 @@
 |**Total (Need/Greed)**|**15000/0**|
 
 |loot|cost|Need/Greed|
+| --- | ---|----------|
 | ring of protection +1 | 2000 | Need |
-|something|money|     |
 |**Total (Need/Greed)**|**2000/0**|
 
 |sell|cost|
