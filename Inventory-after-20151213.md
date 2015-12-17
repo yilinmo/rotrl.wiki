@@ -71,6 +71,7 @@
 | Weapon     |                        |        |
 |            | Club                   |      3 |
 |            | Dagger                 |      1 |
+|            | Healer Kit             |      1 |
 | Consumable |                        |        |
 |            | clw wand               |        |
 |            | lesser restoration wand 剩5发 |        |
@@ -96,7 +97,7 @@
 |            | resist energy*2        |        |
 |            | lesser restoration     |        |
 |            | silence *2             |        |
-| **Total**    |                        |     62 |
+| **Total**    |                        |     63 |
 
 
 ##Maria
