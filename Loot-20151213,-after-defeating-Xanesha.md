@@ -27,7 +27,7 @@
 | CMW Potion *4                   |      1200 |           - |         |               |            |
 | +2 Kukri                        |      8308 |           2 |         |               |            |
 | Ring of jumping                 |      2500 |           - |         |               |            |
-| Reward from Mayor Haldmeer      |     30000 |             | Sarah left the team and took 6000 |               |            |
+| Reward from Mayor Haldmeer      |     30000 |             | 6000 per PC |               |            |
 |**Total**|**88153**|
 
 # Shopping plan
