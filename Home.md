@@ -32,7 +32,7 @@
 * 狐疑庄幻象环生，红围巾两斩诗人 : [[狐疑庄疑云|log12]] ，[[Foxglove家族的历史|haunt]]
 * 探地窖两战阿登，策众力趋散邪魔 : [[肃清狐疑庄|log13]] 
 * 携旅伴同行玛城，无面怪奇袭显踪 : [[Magnimar寻真凶|log14]]
-* 邪贼首险引内讧，历千险塔顶封喉 : [[追杀Xenasha|log15]] [[线索1|Xanesha]]
+* 捉贼首却引内讧，历千险塔顶封喉 : [[追杀Xenasha|log15]] [[线索1|Xanesha]]
   - [[线索2|Foxglove Townhouse的线索]]
   - [[Kaijitsu Letter]] 
   - [[Xanesha Sister Letter]]
