@@ -12,33 +12,33 @@
 # 人物卡重要信息
 ## 基本信息
 ###Level 7 Paladin
-Str 11+1(CP), Dex 16+2(Belt), Con 12, Int 10, Wis 8, Char 19+2(Headband)
-
+* **Basic**   
+Str 11+1(CP), Dex 16+2(Belt), Con 12, Int 10, Wis 8, Char 19+2(Headband)   
 HP 55 = 10+5+6+5+6+5+6+7(Con)+7(FC)  
 BAB +7/+2  
-**Attack**  
-Range  
+###Attack 
+* **Range**  
 **Long bow, composite +14/+9**   = +7/+2(BAB) + 4(Dex) + 2(Weapon) + 1(Weapon Focus)  
 **Damage 1d8 + 3** = +1(Str) +2(Weapon)  
 **Critical 19-20/x3 Piercing**   
 Common Buff State: Point-Blank Shot +1 Attack, +1 Damage; Rapid Shot -2 Attack for all; Deadly Aim -2 Attack +4 Damage (or half); Smite evil +5 Attack, +7 Damage (double first hit for undead, outsider)
 
-Melee
+* **Melee**  
 **Long-sword +9/+3** = +7/+2(BAB) + 1(Str) +1(Weapon)
 **Damage 1d8 + 2** = +1(Str) +1(Weapon)
 **Critical 19-20/x2 Slashing**  
 
-**AC**  
+###Defense 
+* **AC**   
 AC 19 = 10 + 5(+1Chain Shirt) + 4(Dex)  
 Touch 14 = 10 + 4(Dex)  
 Flat-Footed 15 = 10 + 5(+1Chain Shirt)  
 
-**Saving**   
+* **Saving**   
 Fort +13 = +5(Base)+1(Con)+5(Char)+2(Cloak)    
 Ref +13 = +2(Base)+4(Dex)+5(Char)+2(Cloak)    
 Will +11 = +5(Base)-1(Wis)+5(Char)+2(Cloak)   
 
-Caster level = Lv7 - 3 = 4
 **Skills**   
 Total skills 21 = (7 Level Pal)*(2Pal +1Human) 
 
@@ -56,6 +56,9 @@ Total skills 21 = (7 Level Pal)*(2Pal +1Human)
 ##Features
 * Smite Evil  
 Base 3 times per day. Can convert 2 lay on hands to one smite.
+
+##Spells
+Caster level = Lv7 - 3 = 4
 
 ##Items
 
