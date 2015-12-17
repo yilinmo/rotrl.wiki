@@ -21,7 +21,7 @@
 | Impaler of Thorns               |      9000 |           9 |         |               |            |
 | Sihedron medallion              |           |           - |         | Shared        |            |
 | Snakeskin tunic                 |      8000 |           2 |         |               |            |
-| ring of protection +1           |      2000 |           - |         |            |        |
+| ring of protection +1           |      2000 |           - |         | Maria         | Need       |
 | 33000cp, 8100sp, 900gp, 100pp   |      3040 |             |         |               |            |
 | Gems                            |      4200 |             |         |               |            |
 | CMW Potion *4                   |      1200 |           - |         |               |            |
@@ -39,8 +39,8 @@
 | Bracers of Falcon’s Aim | 4000 | Need |
 | Headband of alluring charisma +2 | 4000 | Need |
 | Resist Cloak upgrade from +1 to +2 | 3000 | Need |
-| Chain Shirt +1 | 2000 | Greed |
-|**Total (Need/Greed)**|**14000/5000**|
+| Chain Shirt +1 | 1000 | Need |
+|**Total (Need/Greed)**|**18000/0**|
 
 |loot|cost|Need/Greed|
 | --- | ---|----------|
@@ -51,7 +51,7 @@
 |something|money|
 |**Total**|**0**|
 
-**Sum: 17000/2000**  
+**Sum: 18000/0**  
 
 ## Halys
 |purchase|cost|Need/Greed|
@@ -104,20 +104,23 @@
 ## Maria
 |purchase|cost|Need/Greed|
 | --- | ---|----------|
-|something|money|     |
-|**Total (Need/Greed)**|**0/0**|
+|Resistence cloak from +1 to +3|8000|Need|
+|Amulet of Natural Armor +1|2000|Need|
+|Mithral Shirt enchant +2|4000|Need|
+|Heavy Wooden Shield enchant +1|1000|Need|
+|**Total (Need/Greed)**|**15000/0**|
 
 |loot|cost|Need/Greed|
-| --- | ---|----------|
+| ring of protection +1 | 2000 | Need |
 |something|money|     |
-|**Total (Need/Greed)**|**0/0**|
+|**Total (Need/Greed)**|**2000/0**|
 
 |sell|cost|
 | --- | ---|
 |something|money|
 |**Total**|**0**|
 
-**Sum: 0/0**  
+**Sum: 17000/0**  
 
 ## Tod
 |purchase|cost|Need/Greed|
