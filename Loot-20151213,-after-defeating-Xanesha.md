@@ -62,7 +62,10 @@
 |Handy Haversack|2000|Need|
 |Ioun Torch|75|Need|
 |Cloak of Resistance from +1 to +2|3000|Need|
-|Mithral Chain Shirt from +1 to +2|3000|Need|
+|ELIXIR OF HIDING *2|500|Need|
+|BOOTS OF ELVENKIND|2500|Need|
+|LENS OF DETECTION|3500|Need|
+|VEST OF ESCAPE|5200|Need|
 |**Total (Need/Greed)**|**14087/0**|
 
 |loot|cost|Need/Greed|
@@ -73,7 +76,8 @@
 |sell|cost|
 | --- | ---|
 |Studded Leather|25|
-|**Total**|**25**|
+|BOOTS OF STRIDING AND SPRINGING|5500|
+|**Total**|**5525**|
 
 ## Jozan
 |purchase|cost|Need/Greed|
