@@ -11,19 +11,25 @@
 
 # 人物卡重要信息
 ## 基本信息
-###Level 6 Paladin
-HP 55 = 10+5+6+5+6+5+6+5+7(FC)  
+###Level 7 Paladin
+Str 11+1(CP), Dex 16+2(Belt), Con 12, Int 10, Wis 8, Char 19+2(Headband)
+
+HP 55 = 10+5+6+5+6+5+6+7(Con)+7(FC)  
 BAB +7/+2  
 **Attack**  
+Range  
+Long bow, composite +14/+9 = +7/+2(BAB) + 4(Dex) + 2(Weapon) + 1(Weapon Focus)  
+Damage 1d8 +1(Str)+
 
 **AC**  
-AC 18 = 10 + 4(Chain Shirt) + 4(Dex)  
+AC 19 = 10 + 5(+1Chain Shirt) + 4(Dex)  
 Touch 14 = 10 + 4(Dex)  
-Flat-Footed 14 = 10 + 4(Chain Shirt)  
+Flat-Footed 15 = 10 + 5(+1Chain Shirt)  
+
 **Saving**   
-Fort +11 = +5(Base)+1(Con)+4(Char)+1(Cloak)    
-Ref +11 = +2(Base)+4(Dex)+4(Char)+1(Cloak)    
-Will +9 = +5(Base)-1(Wis)+4(Char)+1(Cloak)   
+Fort +13 = +5(Base)+1(Con)+5(Char)+2(Cloak)    
+Ref +13 = +2(Base)+4(Dex)+5(Char)+2(Cloak)    
+Will +11 = +5(Base)-1(Wis)+5(Char)+2(Cloak)   
 
 Caster level = Lv7 - 3 = 4
 **Skills**   
@@ -40,16 +46,17 @@ Total skills 21 = (7 Level Pal)*(2Pal +1Human)
 | Ride                 | 7 = 3(Rank)+3(Class)+3(Dex)-2(Armor)  |
 | Sense Motive         | 4 = 1(Rank）+3(Class)-1(Wis) |
 
+##Features
+* Smite Evil  
+Base 3 times per day. Can convert 2 lay on hands to one smite.
 
 ##Items
 
 |Slot | Item| Weight | Effects|
 | --- | ---| ---| ---|
-| Armor | Chain Shirt +1 | 25  | AC +4 +1Magic MaxDex +4, ACP -2,  |
-|Weapon | +2 Composite Longbow | |  |
+| Armor | Chain Shirt +1 | 25  | AC +4 +1Magic MaxDex +4, ACP -2  |
+|Weapon | +2 Composite Longbow | 3 | 1d8 Crit ×3 Range 110 ft |
 |Wrists | Bracers of Falcon’s Aim | 1 | +3 competence Perception, a +1 competence ranged attacks, critical becomes 19–20/×3. |
 |Headband | Headband of alluring charisma +2 | -  | Charisma +2 |
-| Shoulder | Cloak of Resistance +2 | 1 |  |
+| Shoulder | Cloak of Resistance +2 | 1 | Save+2 |
 
-
-You gain a +3 competence bonus on Perception checks, a +1 competence bonus on ranged attacks, and the critical multiplier for your bows and crossbows becomes 19–20/×3. This effect does not stack with any other effect that expands the threat range of a weapon, such as the Improved Critical feat or a keen weapon.
