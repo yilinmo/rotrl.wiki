@@ -43,16 +43,16 @@
 |            | mwk Shortsword, Cold Iron |      2*|
 |            | Dagger, Silver            |      1*|
 |            | Shortbow                  |      2*|
-| Eyes       | Lens of Detection         |      1 |
+| Eyes       | Lens of Detection         |      1 |+5 Perception (competence), +5 Survival when tracking (competence)|
 | Shoulder   | Cloak of Resistance +2    |      1 |
 | Neck       | Amulet of Natural Armor +1|      - |
-| Chest      | Vest of Escape            |      - |
+| Chest      | Vest of Escape            |      - |+4 Disable Device (competence), +6 Escape Artist (competence)|
 | Belt       | Belt of Incredible Dexterity +2 |1 |
-| Boots      | Boots of Elvenkind        |      1 |
+| Boots      | Boots of Elvenkind        |      1 |+5 Acrobatics (competence)|
 | Ring       | Ring of protection +1     |      - |
 | Consumable |                           |        |
 |            | Potion of CMW             |        |
-|            | Elixir of Hiding *2       |        |
+|            | Elixir of Hiding *2       |        |+10 Stealth (competence), 1h|
 |            | Arrow*20                  |      3*|
 | Others     |                           |        |
 |            | Masterwork Thieves' Tools |      2*|
