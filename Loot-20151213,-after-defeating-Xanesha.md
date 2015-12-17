@@ -54,7 +54,7 @@
 
 **Sum: 14000/7000**  
 
-## Halys, *待编辑*
+## Halys
 |purchase|cost|Need/Greed|
 | --- | ---|----------|
 |Amulet of Natural Armor +1|2000|Need|
