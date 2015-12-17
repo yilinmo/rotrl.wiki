@@ -40,7 +40,7 @@ Fort +13 = +5(Base)+1(Con)+5(Char)+2(Cloak)
 Ref +13 = +2(Base)+4(Dex)+5(Char)+2(Cloak)    
 Will +11 = +5(Base)-1(Wis)+5(Char)+2(Cloak)   
 
-**Skills**   
+###Skills   
 Total skills 21 = (7 Level Pal)*(2Pal +1Human) 
 
 
@@ -60,6 +60,11 @@ Base 3 times per day. Can convert 2 lay on hands to one smite.
 
 ##Spells
 Caster level = Lv7 - 3 = 4
+
+Spells per day
+| Lv0 | Lv1 | Lv2 |
+| --- | --- | --- |
+| 1+2 | 0+1 | - |
 
 ##Items
 
