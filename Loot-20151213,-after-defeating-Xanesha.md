@@ -144,5 +144,6 @@
 ## shared
 |loot|cost|Need/Greed|
 | --- | ---|----------|
+| platinum rings | 100 | Need |
 |something|money|     |
-|**Total (Need/Greed)**|**0/0**|
+|**Total (Need/Greed)**|**100/0**|
