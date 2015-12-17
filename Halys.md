@@ -12,7 +12,7 @@
 
 # 人物卡
 #### 基本信息  
-**Level 7** Unchained Rogue, Human, Male  
+**Level 7** Unchained Rogue, Human, Male, Neutral Good  
 **Str 10** **Dex 22** = 20+2(Belt) **Con 14** **Int 12** **Wis 12** **Cha 7**  
 
 **HP 50** = 8+4+5+4+5+4+5+7x2(Con)+1(FC)  
@@ -28,7 +28,7 @@
 |**DW offhand** | **+11** = +5(BAB)+6(Dex)+1(Weapon)+1(Weapon Training)-2(TWF) | 19-20/x2 | 1d6+3(Finesse Training)+1(Weapon)+4d6(Sneak Attack) |   
 |**Ranged** | **+11** = +5(BAB)+6(Dex) | 20/x3 | 1d6+4d6(Sneak Attack) |
 
-*Comment: Use shortsword and shortbow*
+*Comment: Normally use shortsword and shortbow*
 
 #### Defense  
 **AC 23** = 10+5(Armor)+6(Dex)+1(Natural)+1(Deflection)  
@@ -88,7 +88,7 @@
 *- Feat*
 
 [[Familar|http://www.d20pfsrd.com/classes/core-classes/wizard/familiar]] ([[Greensting Scorpion|http://www.d20pfsrd.com/bestiary/monster-listings/vermin/scorpion/scorpion-greensting]]) initiative +4, master gains the [[Alertness|http://www.d20pfsrd.com/feats/general-feats/alertness---final]] feat if familiar is within arm's reach  
-[[Shift|http://www.d20pfsrd.com/classes/core-classes/wizard/arcane-schools/paizo---arcane-schools/classic-arcane-schools/conjuration/teleportation]] teleport as move action up to 15 feet (as [[Dimensional door|http://www.d20pfsrd.com/magic/all-spells/d/dimension-door]]), 5/day  
+[[Shift|http://www.d20pfsrd.com/classes/core-classes/wizard/arcane-schools/paizo---arcane-schools/classic-arcane-schools/conjuration/teleportation]] teleport as move action up to 15 feet (as [[Dimensional door|http://www.d20pfsrd.com/magic/all-spells/d/dimension-door]]), 4/day  
 *- Variant Multilassing: [[Wizard|http://www.d20pfsrd.com/classes/character-advancement]] ([[Teleportation|http://www.d20pfsrd.com/classes/core-classes/wizard/arcane-schools/paizo---arcane-schools/classic-arcane-schools/conjuration/teleportation]])*  
 
 ### Leveling choice  
