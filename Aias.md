@@ -20,11 +20,13 @@ BAB +7/+2
 Range  
 **Long bow, composite +14/+9**   = +7/+2(BAB) + 4(Dex) + 2(Weapon) + 1(Weapon Focus)  
 **Damage 1d8 + 3** = +1(Str) +2(Weapon)  
-**Critical 19-20/x3**   
+**Critical 19-20/x3 Piercing**   
 Common Buff State: Point-Blank Shot +1 Attack, +1 Damage; Rapid Shot -2 Attack for all; Deadly Aim -2 Attack +4 Damage (or half); Smite evil +5 Attack, +7 Damage (double first hit for undead, outsider)
 
 Melee
-**Long-sword
+**Long-sword +9/+3** = +7/+2(BAB) + 1(Str) +1(Weapon)
+**Damage 1d8 + 2** = +1(Str) +1(Weapon)
+**Critical 19-20/x2 Slashing**  
 
 **AC**  
 AC 19 = 10 + 5(+1Chain Shirt) + 4(Dex)  
@@ -61,7 +63,7 @@ Base 3 times per day. Can convert 2 lay on hands to one smite.
 | --- | ---| ---| ---|
 | Armor | Chain Shirt +1 | 25  | AC +4 +1Magic MaxDex +4, ACP -2  |
 |Weapon | +2 Composite Longbow | 3 | 1d8 Crit ×3 Range 110 ft |
-|Weapon (backup)| +1 Long-sword | | |
+|Weapon (backup)| +1 Long-sword | 4 | |
 |Wrists | Bracers of Falcon’s Aim | 1 | +3 competence Perception, a +1 competence ranged attacks, critical becomes 19–20/×3. |
 |Headband | Headband of alluring charisma +2 | -  | Charisma +2 |
 | Shoulder | Cloak of Resistance +2 | 1 | Save+2 |
