@@ -16,7 +16,7 @@
 **Str 10** **Dex 22** = 20+2(Belt) **Con 14** **Int 12** **Wis 12** **Cha 7**  
 
 **HP 50** = 8+4+5+4+5+4+5+7x2(Con)+1(FC)  
-**Speed Land 30**
+**Speed Land 30**  
 **BAB +5**  
 **Initiative +14** = +6(Dex)+4(Feat)+4(Familiar)
 
