@@ -62,9 +62,14 @@ Base 3 times per day. Can convert 2 lay on hands to one smite.
 Caster level = Lv7 - 3 = 4
 
 Spells per day
+
 | Lv0 | Lv1 | Lv2 |
 | --- | --- | --- |
 | 1+2 | 0+1 | - |
+
+Standard Prepared Spell 
+Lv0 Divine Favor x2, Restoration, Lesser x1
+Lv1 Shield Other x1
 
 ##Items
 
