@@ -53,6 +53,7 @@ Total skills 21 = (7 Level Pal)*(2Pal +1Human)
 | Knowledge(Religion)  | 10 = 7(Rank)+3(Class)+0(Int)  |
 | Ride                 | 7 = 3(Rank)+3(Class)+3(Dex)-2(Armor)  |
 | Sense Motive         | 4 = 1(Rank）+3(Class)-1(Wis) |
+| Perception           | 2 = 0(Rank)-1(Wis)+3competence |
 
 ##Features
 * Smite Evil  
