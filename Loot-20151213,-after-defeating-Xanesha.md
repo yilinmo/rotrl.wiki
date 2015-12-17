@@ -55,7 +55,6 @@
 ## Halys, *待编辑*
 |purchase|cost|Need/Greed|
 | --- | ---|----------|
-|Headband of vast intelligence +2|4000|Need|
 |Amulet of Natural Armor +1|2000|Need|
 |Spiked Gauntlet *2|10|Need|
 |sap *2|2|Need|
@@ -66,7 +65,7 @@
 |BOOTS OF ELVENKIND|2500|Need|
 |LENS OF DETECTION|3500|Need|
 |VEST OF ESCAPE|5200|Need|
-|**Total (Need/Greed)**|**14087/0**|
+|**Total (Need/Greed)**|**18787/0**|
 
 |loot|cost|Need/Greed|
 | --- | ---|----------|
