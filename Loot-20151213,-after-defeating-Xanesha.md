@@ -32,25 +32,25 @@
 
 # Shopping plan
 
-## Tod
+## Aias
 |purchase|cost|Need/Greed|
 | --- | ---|----------|
-| Scimitar from +1 to +2 | 6000 | Need |
-| Bane Baldric| 10000 | Need |
-| Shield Spike upgrade to +1 | 2000 | Need |
-| Full plate upgrade from +1 to +2 | 3000 | Greed |
-| Resist Cloak upgrade from +1 to +2 | 3000 | Greed |
-|**Total (Need/Greed)**|**18000/6000**|
+| Upgrade bow from +1 to +2 | 6000 | Need     |
+| Bracers of Falcon’s Aim | 4000 | Need |
+| Headband of alluring charisma +2 | 4000 | Need |
+| Chain Shirt +1 | 2000 | Greed |
+| Resist Cloak upgrade from +1 to +2 | 3000 |Greed|
+|**Total (Need/Greed)**|**14000/5000**|
 
 |loot|cost|Need/Greed|
 | --- | ---|----------|
-|something|money|     |
-|**Total (Need/Greed)**|**0/0**|
+| ring of protection +1 | 2000 | Greed |
+|**Total (Need/Greed)**|**0/2000**|
 
 |sell|cost|
 | --- | ---|
-|Ring of Protection|2000|
-|**Total**|**2000**|
+|something|money|
+|**Total**|**0**|
 
 ## Halys
 |purchase|cost|Need/Greed|
@@ -75,42 +75,6 @@
 |Studded Leather|25|
 |**Total**|**25**|
 
-## Maria
-|purchase|cost|Need/Greed|
-| --- | ---|----------|
-|something|money|     |
-|**Total (Need/Greed)**|**0/0**|
-
-|loot|cost|Need/Greed|
-| --- | ---|----------|
-|something|money|     |
-|**Total (Need/Greed)**|**0/0**|
-
-|sell|cost|
-| --- | ---|
-|something|money|
-|**Total**|**0**|
-
-## Aias
-|purchase|cost|Need/Greed|
-| --- | ---|----------|
-| Upgrade bow from +1 to +2 | 6000 | Need     |
-| Bracers of Falcon’s Aim | 4000 | Need |
-| Headband of alluring charisma +2 | 4000 | Need |
-| Chain Shirt +1 | 2000 | Greed |
-| Resist Cloak upgrade from +1 to +2 | 3000 |Greed|
-|**Total (Need/Greed)**|**14000/5000**|
-
-|loot|cost|Need/Greed|
-| --- | ---|----------|
-| ring of protection +1 | 2000 | Greed |
-|**Total (Need/Greed)**|**0/2000**|
-
-|sell|cost|
-| --- | ---|
-|something|money|
-|**Total**|**0**|
-
 ## Jozan
 |purchase|cost|Need/Greed|
 | --- | ---|----------|
@@ -128,6 +92,43 @@
 | --- | ---|
 |Bag of Holding|2500|
 |**Total**|**2500**|
+
+## Maria
+|purchase|cost|Need/Greed|
+| --- | ---|----------|
+|something|money|     |
+|**Total (Need/Greed)**|**0/0**|
+
+|loot|cost|Need/Greed|
+| --- | ---|----------|
+|something|money|     |
+|**Total (Need/Greed)**|**0/0**|
+
+|sell|cost|
+| --- | ---|
+|something|money|
+|**Total**|**0**|
+
+
+## Tod
+|purchase|cost|Need/Greed|
+| --- | ---|----------|
+| Scimitar from +1 to +2 | 6000 | Need |
+| Bane Baldric| 10000 | Need |
+| Shield Spike upgrade to +1 | 2000 | Need |
+| Full plate upgrade from +1 to +2 | 3000 | Greed |
+| Resist Cloak upgrade from +1 to +2 | 3000 | Greed |
+|**Total (Need/Greed)**|**18000/6000**|
+
+|loot|cost|Need/Greed|
+| --- | ---|----------|
+|something|money|     |
+|**Total (Need/Greed)**|**0/0**|
+
+|sell|cost|
+| --- | ---|
+|Ring of Protection|2000|
+|**Total**|**2000**|
 
 ## shared
 |loot|cost|Need/Greed|
