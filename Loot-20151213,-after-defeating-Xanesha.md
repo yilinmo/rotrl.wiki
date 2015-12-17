@@ -21,7 +21,7 @@
 | Impaler of Thorns               |      9000 |           9 |         |               |            |
 | Sihedron medallion              |           |           - |         | Shared        |            |
 | Snakeskin tunic                 |      8000 |           2 |         |               |            |
-| ring of protection +1           |      2000 |           - |         | Aias          |    Greed   |
+| ring of protection +1           |      2000 |           - |         |            |        |
 | 33000cp, 8100sp, 900gp, 100pp   |      3040 |             |         |               |            |
 | Gems                            |      4200 |             |         |               |            |
 | CMW Potion *4                   |      1200 |           - |         |               |            |
@@ -38,13 +38,12 @@
 | Upgrade bow from +1 to +2 | 6000 | Need     |
 | Bracers of Falcon’s Aim | 4000 | Need |
 | Headband of alluring charisma +2 | 4000 | Need |
+| Resist Cloak upgrade from +1 to +2 | 3000 | Need |
 | Chain Shirt +1 | 2000 | Greed |
-| Resist Cloak upgrade from +1 to +2 | 3000 |Greed|
 |**Total (Need/Greed)**|**14000/5000**|
 
 |loot|cost|Need/Greed|
 | --- | ---|----------|
-| ring of protection +1 | 2000 | Greed |
 |**Total (Need/Greed)**|**0/2000**|
 
 |sell|cost|
@@ -52,7 +51,7 @@
 |something|money|
 |**Total**|**0**|
 
-**Sum: 14000/7000**  
+**Sum: 17000/2000**  
 
 ## Halys
 |purchase|cost|Need/Greed|
