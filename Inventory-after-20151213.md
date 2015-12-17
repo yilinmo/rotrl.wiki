@@ -31,7 +31,7 @@
 ##Halys
 | Slot       | Item                      | Weight | Comment|
 |------------|---------------------------|--------|--------|
-| Armor      | +2 Mithral Shirt          |     10 |+4 Armor Bonus, +6 Max Dex Bonus, no ACP, light|
+| Armor      | +1 Mithral Shirt          |     10 |+4 Armor Bonus, +6 Max Dex Bonus, no ACP, light|
 | Weapon     |                           |        |
 |            | +1 war razor (short sword)|      2 |
 |            | +1 short sword            |      2 |
@@ -43,14 +43,16 @@
 |            | mwk Shortsword, Cold Iron |      2*|
 |            | Dagger, Silver            |      1*|
 |            | Shortbow                  |      2*|
+| Eyes       | Lens of Detection         |      1 |
 | Shoulder   | Cloak of Resistance +2    |      1 |
 | Neck       | Amulet of Natural Armor +1|      - |
-| Headband   | Headband of vast intelligence +2|1 |
+| Chest      | Vest of Escape            |      - |
 | Belt       | Belt of Incredible Dexterity +2 |1 |
-| Boots      | Boots of Striding and Springing |1 |
+| Boots      | Boots of Elvenkind        |      1 |
 | Ring       | Ring of protection +1     |      - |
 | Consumable |                           |        |
 |            | Potion of CMW             |        |
+|            | Elixir of Hiding *2       |        |
 |            | Arrow*20                  |      3*|
 | Others     |                           |        |
 |            | Masterwork Thieves' Tools |      2*|
