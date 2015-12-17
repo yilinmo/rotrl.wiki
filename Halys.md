@@ -76,7 +76,7 @@
 [[Rogue's Edge|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Rogue-s-Edge-Ex-]] ([[Escape Artist|http://www.d20pfsrd.com/skills/escape-artist]])  
 *- Unchained Rogue*
 
-[[Weapon Training|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained/rogue-talents/paizo---rogue-talents/weapon-training]] (Shortsword)
+[[Weapon Training|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained/rogue-talents/paizo---rogue-talents/weapon-training]] (Shortsword)  
 [[Trap Spotter|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained/rogue-talents/paizo---rogue-talents/trap-spotter]] get an immediate Perception check within 10 feet of a trap, made by GM
 [[Resiliency|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained/rogue-talents/paizo---rogue-talents/resiliency]] 2xlv temporal HP  
 [[Offensive Defense|http://www.d20pfsrd.com/classes/core-classes/rogue/rogue-talents/paizo---rogue-talents/offensive-defense-ex]] dodge bonus on AC against target, #SA dies, 1 round, **SA ability**   
