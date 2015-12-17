@@ -1,25 +1,28 @@
 ## Shared
 | item                            | value(gp) | weight(lbs) | Comment |
 |---------------------------------|-----------|-------------|---------|
-| -2781.5gp                       |   -2781.5 |             |         |
+| Gems                            |      1759 |             |         |
 | Everburning torch *2            |           |           2 |         |
-| Sihedron Medallion              |           |             |         |
-| Silver key ring                 |        10 |             |         |
+| Sihedron Medallion *2           |           |             |         |
+| Silver key ring                 |           |             |         |
 | Bronze key                      |           |             | With a roaring lion's head |
-| **Total**                       |   -2771.5 |           2 |         |
+| **Total**                       |      1759 |           2 |         |
 
 ##Aias
 | Slot       | Item                          | Weight |
 |------------|-------------------------------|--------|
-| Armor      | Chain Shirt                   |     20 |
+| Armor      | Chain Shirt +1                |     20 |
 | Weapon     |                               |        |
 |            | +1 Longsword                  |      4 |
-|            | +1 composite Longbow (+1 str) |      3 |
-| belt       | belt, dex +2                  |        |
-|            | +1 cloak of resistance        |        |
+|            | +2 composite Longbow (+1 str) |      3 |
+| Belt       | belt, dex +2                  |      1 |
+| Ring       | Platinum ring                 |      - |
+| Shoulders  | cloak of resistance +2        |      1 |
+| Wrists     | Bracers of Falcon’s Aim       |      1 |
+| Headband   | Headband of alluring charisma +2 |   1 |
 | Consumable |                               |        |
 |            | Arrow*20                      |      3 |
-| **Total**  |                               |     30 |
+| **Total**  |                               |     34 |
 
 
 ##Halys
@@ -38,7 +41,7 @@
 |            | Dagger, Silver            |      1*|
 |            | Shortbow                  |      2*|
 | Eyes       | Lens of Detection         |      1 |+5 Perception (competence), +5 Survival when tracking (competence)|
-| Shoulder   | Cloak of Resistance +2    |      1 |
+| Shoulders  | Cloak of Resistance +2    |      1 |
 | Neck       | Amulet of Natural Armor +1|      - |
 | Chest      | Vest of Escape            |      - |+4 Disable Device (competence), +6 Escape Artist (competence)|
 | Belt       | Belt of Incredible Dexterity +2 |1 |
@@ -60,9 +63,11 @@
 |------------|------------------------|--------|
 | Armor      | +1 Full Plate          |     50 |
 | Shield     | +1 Darkwood Shield     |      5 |
-| Shoulder   | +1 Resistance Cloak    |      1 |
-| Eye        | Eyes of the Eagle      |        |
-| Head       | +2 wis                 |        |
+| Shoulders  | Resistance Cloak +3    |      1 |
+| Eye        | Eyes of the Eagle      |      - |
+| Headband   | Wis +2                 |      1 |
+| Belt       | Con +2                 |      1 |
+| Hands      | Gloves of Elvenkind    |      - |
 | Weapon     |                        |        |
 |            | Club                   |      3 |
 |            | Dagger                 |      1 |
@@ -91,17 +96,19 @@
 |            | resist energy*2        |        |
 |            | lesser restoration     |        |
 |            | silence *2             |        |
-| **Total**    |                        |     60 |
+| **Total**    |                        |     62 |
 
 
 ##Maria
 | Slot       | Item                   | Weight |
 |------------|------------------------|--------|
-| Armor      | Mithral Chain Shirt    |     10 |
-| Shield     | Heavy Wooden Shield    |     10 |
-| shoulders  | +1 Cloak of Resistance |      1 |
-| headband   | +2 Alluring Charisma   |      1 |
-|            | Circlet of Persuasion  |        |
+| Armor      | Mithral Chain Shirt +2 |     10 |
+| Neck       | Amulet of Natural Armor +1 |  - |
+| Shield     | Heavy Wooden Shield +1 |     10 |
+| Shoulders  | Cloak of Resistance +3 |      1 |
+| Headband   | Alluring Charisma +2   |      1 |
+| Head       | Circlet of Persuasion  |      - |
+| Ring       | Ring of protection +1  |      - |
 | Weapon     |                        |        |
 |            | Longsword              |      4 |
 |            | Shortbow               |      2 |
@@ -109,36 +116,18 @@
 |            | Arrow*20               |      3 |
 | **Total**  |                        |     31 |
 
-##Sarah 
-| Slot       | Item                   | Weight |
-|------------|------------------------|--------|
-| shoulders  | +1 Cloak of Resistance |      1 |
-| Shield     | +1 Mithral Buckler     |    2.5 |
-| Weapon     |                        |        |
-| headband   | +2 headband of int     |        |
-|            | lesser metamagic rod, extend     |        |
-|            | Staff                  |      5 |
-| Consumable |                        |        |
-|            | Scroll of Mage Armor*3 |        |
-|            | Scroll of Burning Hand |        |
-|            | Wand of MM(37)         |      1 |
-| others     |                        |        |
-|            | Spell book             |      3 |
-|            | Spell component Pouch  |      2 |
-| **Total**  |                        |   14.5 |
-
-
 ##Tod
 | Slot         | Item                | Weight |
 |--------------|---------------------|--------|
 | Armor        | +1 Full Plate       |     50 |
-| Shield       | +1 Light Wooden     |     10 |
-| Shoulder     | +1 Resistance Cloak |      1 |
-| Ring         | +1 Deflection       |        |
-| Neck         | +1 Natural Armor    |        |
-| Belt         | +2 Giant Strength   |      1 |
+| Shield       | +1 Light Wooden with +1 Shield Spike | 10 |
+| Shoulders    | Resistance Cloak +1 |      1 |
+| Neck         | Natural Armor +1    |      - |
+| Chest        | Bane Baldric        |      1 |
+| Belt         | Giant Strength +2   |      1 |
+| Ring         | Platinum ring       |      - |
 | Weapon       |                     |        |
-|              | +1 Scimitar         |      4 |
+|              | +2 Scimitar         |      4 |
 |              | Mwk Scimitar        |      4 |
 |              | Scimitar, Cold Iron |      4 |
 |              | Longbow             |      3 |
@@ -146,5 +135,5 @@
 |              | Potion of CLW       |        |
 |              | Potion of CMW       |        |
 |              | Arrow*20            |      3 |
-| **Total**    |                     |     80 |
+| **Total**    |                     |     81 |
   
