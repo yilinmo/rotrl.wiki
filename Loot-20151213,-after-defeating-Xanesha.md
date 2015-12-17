@@ -61,10 +61,10 @@
 |Handy Haversack|2000|Need|
 |Ioun Torch|75|Need|
 |Cloak of Resistance from +1 to +2|3000|Need|
-|ELIXIR OF HIDING *2|500|Need|
-|BOOTS OF ELVENKIND|2500|Need|
-|LENS OF DETECTION|3500|Need|
-|VEST OF ESCAPE|5200|Need|
+|Elixir of Hiding *2|500|Need|
+|Boots of Elvenkind|2500|Need|
+|Lens of Detection|3500|Need|
+|Vest of Escape|5200|Need|
 |**Total (Need/Greed)**|**18787/0**|
 
 |loot|cost|Need/Greed|
