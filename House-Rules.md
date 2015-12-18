@@ -10,3 +10,9 @@ GM同时结算所有PC的行动（注：如果PC一天没有行动，则视为�
 ### Sacred Summoning House Rule：
 
 一场战斗只可以使用一次Sacred Summoning的效果将Summon变成标准动作。Sacred Summoning适用于有天界模板的生物以及subtype相符的生物(subtype见summon的列表)。
+
+### 战斗后HP恢复
+
+- 战斗后不得使用魔法物品治疗（例如CLW杖)
+- 战斗后HP自动恢复满，Loot减去(损失HP×人物等级)金币
+- 玩家可要求用自身能力（法术，引导正能量）恢复HP，扣除能力，不扣除金钱。
