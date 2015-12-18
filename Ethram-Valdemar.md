@@ -1,0 +1,1 @@
+Ethram Valdemar is the aging head of the Valdemar family and is the only original member of the Sandpoint Mercantile League still alive. He does not expect to live much longer; he has a lung infection that resists permanent curing.
