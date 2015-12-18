@@ -40,4 +40,4 @@
 
 # All about combat
 
-[[pbp combat rules]]
+[[House Rules]]
