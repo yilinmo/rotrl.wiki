@@ -3,9 +3,9 @@
 Shelyn (读射林)是艺术，美丽，爱和音乐的女神，也是Zon-Kuthon同母异父的姐妹。她最早只是一个主管艺术，美丽，爱和音乐的较小的神祇，但是后来随着她母亲Thron，也就是前爱之女神的毁灭，Shelyn得到了她母亲的领域。Shelyn不仅继续专注于美丽和与其相关的艺术和音乐，还把她母亲狭义的爱发展成为更为丰满的包罗复杂感情的感情。 
 
 历史
-Shelyn女神生为Thorn的女儿，在First Gods (包括她同母异父烦人兄弟Dou-Bral) 囚禁了Rovagug 并同意把人性隐藏起来之后，曾近有一段时间她和Dou-Bral分享美丽，爱情和艺术的领域并被早 Taldans, until at some point they argued, and Dou-Bral abandoned Golarion for the far dark places between the planes.
+Shelyn女神生为Thorn的女儿，在先神们(包括她同母异父烦人兄弟Dou-Bral) 囚禁了Rovagug 并同意把人性隐藏起来之后，曾近有一段时间她和Dou-Bral分享美丽，爱情和艺术的领域并被Early Taldans崇拜，直到他们之间发生了争执，Dou-Bral离开了Golarion去往远方位面中的黑暗中。
 
-When Dou-Bral returned to Golarion, he had become the god of mutilation, misery and torture: Zon-Kuthon. Believing that Dou-Bral still existed within Zon-Kuthon, Shelyn reached out him, but he pierced her hand with his black nails. When Thron, their father, tried to welcome him, Zon-Kuthon captured and tortured the wolf-spirit beyond recognition. It was for these crimes, and for other terrible acts he committed against Shelyn and her works, that the gods of Golarion banished Zon-Kuthon to the Plane of Shadow, there to reside for as long as the sun hung in the sky.[citation needed] In an attempt to redeem her brother, Shelyn stole his malign weapon, the Whisperer of Souls, but was ultimately unable to turn him to the light. She kept the glaive out of love for him, despite its negative influence.
+当Dou-Bral回到Golarion的时候，他已经变成了破坏,痛苦和折磨之神：Zon-Kuthon。 Shelyn相信Dou-Bral仍然有一部分精神存在于Zon-Kuthon之中，于是伸出双臂迎接他，但是他缺用黑色的爪子刺穿了她的手。 当他们的母亲Thron欢迎他归来的时候, Zon-Kuthon囚禁并折磨了这个狼魂。因为对Shelyn和她的作品的这些罪行和其他可怕的行径，Golarion的众神把Zon-Kuthon放逐到了阴影位面。他将永远住在那个可怕的地方，直到海枯石烂。Shelyn为了救赎她的兄弟，偷了他那被亵渎的武器，魂之轻语者。但是即使这样，最终她也没能把他感召回来，她保留了这把大砍刀，以纪念他们的同胞之情，虽然这把武器已经被严重的负能量所影响。
 
 Shelyn was worshipped by the ancient Azlanti as patron of the arts. She would send lillends to devout communities to serve as muses.
 
