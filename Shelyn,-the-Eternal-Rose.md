@@ -1,9 +1,9 @@
 ![The goddess Shelyn, the Eternal Rose](http://pathfinderwiki.com/mediawiki/images/b/b6/Shelyn.jpg)
-这个坑我占了，我慢慢翻译成中文
-Shelyn (pronounced SHEHL-ihn) is the goddess of **art, beauty, love, and music**, and the half-sister of Zon-Kuthon. She started life as a relatively minor deity of beauty, art, and music, but with the destruction of her mother Thron, the former goddess of love, Shelyn gained her mother's portfolio. Shelyn continues to focus on beauty and the related areas of art and music, and has expanded upon her mother's relatively narrow view of love to include all forms of the emotion.
 
-History
-The goddess Shelyn was born the daughter of Thron, after the First Gods (including her half-brother Dou-Bral) had imprisoned Rovagug and had agreed to leave humanity to its own devices. For a time, she and Dou-Bral shared the portfolios of beauty, love and the arts, and were worshiped by the early Taldans, until at some point they argued, and Dou-Bral abandoned Golarion for the far dark places between the planes.
+Shelyn (读射林)是艺术，美丽，爱和音乐的女神，也是Zon-Kuthon同母异父的姐妹。她最早只是一个主管艺术，美丽，爱和音乐的较小的神祇，但是后来随着她母亲Thron，也就是前爱之女神的毁灭，Shelyn得到了她母亲的领域。Shelyn不仅继续专注于美丽和与其相关的艺术和音乐，还把她母亲狭义的爱发展成为更为丰满的包罗复杂感情的感情。 
+
+历史
+Shelyn女神生为Thorn的女儿，在First Gods (包括她同母异父烦人兄弟Dou-Bral) 囚禁了Rovagug 并同意把人性隐藏起来之后，曾近有一段时间她和Dou-Bral分享美丽，爱情和艺术的领域并被早 Taldans, until at some point they argued, and Dou-Bral abandoned Golarion for the far dark places between the planes.
 
 When Dou-Bral returned to Golarion, he had become the god of mutilation, misery and torture: Zon-Kuthon. Believing that Dou-Bral still existed within Zon-Kuthon, Shelyn reached out him, but he pierced her hand with his black nails. When Thron, their father, tried to welcome him, Zon-Kuthon captured and tortured the wolf-spirit beyond recognition. It was for these crimes, and for other terrible acts he committed against Shelyn and her works, that the gods of Golarion banished Zon-Kuthon to the Plane of Shadow, there to reside for as long as the sun hung in the sky.[citation needed] In an attempt to redeem her brother, Shelyn stole his malign weapon, the Whisperer of Souls, but was ultimately unable to turn him to the light. She kept the glaive out of love for him, despite its negative influence.
 
