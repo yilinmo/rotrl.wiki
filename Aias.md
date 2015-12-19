@@ -60,7 +60,10 @@ Total skills 21 = (7 Level Pal)*(2Pal +1Human)
 Base 3 times per day. Can convert 2 lay on hands to one smite.
 * Lay on hands  
 9 = Lv7/2 + 5 times per day. Heal 3d6.
-
+* Mercy
+LOH removes debuff  
+At 3rd level, - Sickened: The target is no longer sickened.  
+At 6th level, Diseased: The paladin's lay on hands ability also acts as remove disease, using the paladin's level as the caster level.  
 ##Spells
 Caster level = Lv7 - 3 = 4
 
