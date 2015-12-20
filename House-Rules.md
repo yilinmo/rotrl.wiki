@@ -9,7 +9,8 @@ GM同时结算所有PC的行动（注：如果PC一天没有行动，则视为�
 
 ### Sacred Summoning House Rule：
 
-一场战斗只可以使用一次Sacred Summoning的效果将Summon变成标准动作。Sacred Summoning适用于有天界模板的生物以及subtype相符的生物(subtype见summon的列表)。
+- Sacred Summoning适用于有天界模板的生物以及subtype相符的生物(subtype见summon的列表)。
+- 一个PC同时在场的召唤物只能有一组。召唤新的一组时替换掉之前一组。且每次结算只能有一组召唤物行动。
 
 ### 战斗后HP恢复
 
