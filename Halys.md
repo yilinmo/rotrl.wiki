@@ -129,7 +129,6 @@ Lv 7, Shift
 | Belt       | Belt of Incredible Dexterity +2 |1 |
 | Boots      | Boots of Elvenkind        |      1 |+5 Acrobatics (competence)|
 | Ring       | Ring of protection +1     |      - |
-|            | Ring of Rat Fangs         |      - |Get a bite attack as a primary natural attack, 1d4 piercing damage|
 | Consumable |                           |        |
 |            | Potion of CMW * 3         |        |
 |            | Elixir of Hiding *2       |        |+10 Stealth (competence), 1h|
