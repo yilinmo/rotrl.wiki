@@ -61,12 +61,11 @@
 |sap *2|2|Need|
 |Handy Haversack|2000|Need|
 |Ioun Torch|75|Need|
-|Cloak of Resistance from +1 to +2|3000|Need|
+|Cloak of Resistance from +1 to +3|5000|Need|
 |Elixir of Hiding *2|500|Need|
 |Boots of Elvenkind|2500|Need|
 |Lens of Detection|3500|Need|
 |Quick Runner's Shirt, chest|1000|Need|
-|Ring of Rat Fangs|5000|Need|
 |Alchemical Silver Light Mace|25|Need|
 |Alchemical Silver Light Mace|25|Need|
 |Cold Iron Dagger|4|Need|
@@ -75,6 +74,7 @@
 |Wooden Stake|0|Need|
 |2 * Potion of CMW|600|Need|
 |Wand of Shield (50 Charges)|750|Need|
+|Mithral Chain Shirt from +1 to +2|3000|Need|
 |**Total (Need/Greed)**|**20995/0**|
 
 |loot|cost|Need/Greed|
