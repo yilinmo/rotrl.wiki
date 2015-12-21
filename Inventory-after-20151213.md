@@ -28,7 +28,7 @@
 ##Halys
 | Slot       | Item                      | Weight | Comment|
 |------------|---------------------------|--------|--------|
-| Armor      | +1 Mithral Shirt          |     10 |+4 Armor Bonus, +6 Max Dex Bonus, no ACP, light|
+| Armor      | +2 Mithral Shirt          |     10 |+4 Armor Bonus, +6 Max Dex Bonus, no ACP, light|
 | Weapon     |                           |        |
 |            | +1 war razor (short sword)|      2 |
 |            | +1 short sword            |      2 |
@@ -44,13 +44,12 @@
 |            | Wooden Stake              |      0 |
 |            | Shortbow                  |      2*|
 | Eyes       | Lens of Detection         |      1 |+5 Perception (competence), +5 Survival when tracking (competence)|
-| Shoulders  | Cloak of Resistance +2    |      1 |
+| Shoulders  | Cloak of Resistance +3    |      1 |
 | Neck       | Amulet of Natural Armor +1|      - |
 | Chest      | Quick Runner's Shirt      |      - |Once per day as a swift action, the wearer can take an additional move action to move on his turn|
 | Belt       | Belt of Incredible Dexterity +2 |1 |
 | Boots      | Boots of Elvenkind        |      1 |+5 Acrobatics (competence)|
 | Ring       | Ring of protection +1     |      - |
-|            | Ring of Rat Fangs         |      - |Get a bite attack as a primary natural attack, 1d4 piercing damage|
 | Consumable |                           |        |
 |            | Potion of CMW * 3         |        |
 |            | Elixir of Hiding *2       |        |+10 Stealth (competence), 1h|
