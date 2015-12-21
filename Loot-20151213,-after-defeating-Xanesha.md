@@ -65,8 +65,16 @@
 |Elixir of Hiding *2|500|Need|
 |Boots of Elvenkind|2500|Need|
 |Lens of Detection|3500|Need|
-|Vest of Escape|5200|Need|
-|**Total (Need/Greed)**|**18787/0**|
+|Quick Runner's Shirt, chest|1000|Need|
+|Ring of Rat Fangs|5000|Need|
+|Alchemical Silver Light Mace|25|Need|
+|Alchemical Silver Light Mace|25|Need|
+|Cold Iron Dagger|4|Need|
+|Cold Iron Dagger|4|Need|
+|Wooden Stake|0|Need|
+|2 * Potion of CMW|600|Need|
+|Wand of Shield (50 Charges)|750|Need|
+|**Total (Need/Greed)**|**20995/0**|
 
 |loot|cost|Need/Greed|
 | --- | ---|----------|
@@ -75,11 +83,14 @@
 
 |sell|cost|
 | --- | ---|
+|mwk Shortsword, Cold Iron|320|
+|mwk Shortsword, Cold Iron|320|
+|Dagger, Silver|22|
 |Studded Leather|25|
 |BOOTS OF STRIDING AND SPRINGING|5500|
-|**Total**|**5525**|
+|**Total**|**6187**|
 
-**Sum: 15512/0**  
+**Sum: 17058/0**  
 
 ## Jozan
 |purchase|cost|Need/Greed|
