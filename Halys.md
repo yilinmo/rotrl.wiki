@@ -26,6 +26,7 @@
 |**Melee** | **+13** = +5(BAB)+6(Dex)+1(Weapon)+1(Weapon Training) | 19-20/x2 | 1d6+6(Finesse Training)+1(Weapon)+4d6(Sneak Attack) |
 |**DW main** | **+11** = +5(BAB)+6(Dex)+1(Weapon)+1(Weapon Training)-2(TWF) | 19-20/x2 | 1d6+6(Finesse Training)+1(Weapon)+4d6(Sneak |Attack) |
 |**DW offhand** | **+11** = +5(BAB)+6(Dex)+1(Weapon)+1(Weapon Training)-2(TWF) | 19-20/x2 | 1d6+3(Finesse Training)+1(Weapon)+4d6(Sneak Attack) |   
+|**[[Bite|http://www.d20pfsrd.com/magic-items/rings/ring-of-rat-fangs]]** | **+9** = +5(BAB)+6(Dex)-2(TWF) | 20/x2 | 1d4+4d6(Sneak Attack) |
 |**Ranged** | **+11** = +5(BAB)+6(Dex) | 20/x3 | 1d6+4d6(Sneak Attack) |
 
 *Comment: Normally use shortsword and shortbow*
@@ -55,8 +56,8 @@
 | ----- | ------ | ------ |
 | **Acrobatics**           | **21** = 7(Rank)+3(Class)+6(Dex)+5(Boots) |
 | **Climb**                | **4** = 1(Rank)+3(Class)+0(Str)  |
-| **Disable Device**       | **23** = 7(Rank)+3(Class)+6(Dex)+3(Trapfinding)+4(Vest) |
-| **Escape Artist**        | **22** = 7(Rank)+3(Class)+6(Dex)+6(Vest) |
+| **Disable Device**       | **19** = 7(Rank)+3(Class)+6(Dex)+3(Trapfinding) |
+| **Escape Artist**        | **16** = 7(Rank)+3(Class)+6(Dex) |
 | **Perception**           | **18** = 7(Rank)+3(Class)+1(Wis)+2(Alertness)+5(Lens) | +3 locate trap (Trapfinding), +2 avoid being surprised by a foe (Danger Sense) |
 | **Sense Motive**         | **13** = 7(Rank)+3(Class)+1(Wis)+2(Alertness) |
 | **Stealth**              | **16** = 7(Rank)+3(Class)+6(Dex) |
@@ -91,6 +92,9 @@
 [[Shift|http://www.d20pfsrd.com/classes/core-classes/wizard/arcane-schools/paizo---arcane-schools/classic-arcane-schools/conjuration/teleportation]] teleport as move action up to 15 feet (as [[Dimensional door|http://www.d20pfsrd.com/magic/all-spells/d/dimension-door]]), 4/day  
 *- Variant Multilassing: [[Wizard|http://www.d20pfsrd.com/classes/character-advancement]] ([[Teleportation|http://www.d20pfsrd.com/classes/core-classes/wizard/arcane-schools/paizo---arcane-schools/classic-arcane-schools/conjuration/teleportation]])*  
 
+[[Quick Runner's Shirt|http://www.d20pfsrd.com/magic-items/wondrous-items/wondrous-items/r-z/shirt-quick-runners]] Once per day as a swift action, the wearer can take an additional move action to move on his turn  
+*- Item  
+
 ### Leveling choice  
 Lv 1, Two-Weapon Fighting, Improved Initiative  
 Lv 2, Trap Spotter  
@@ -112,20 +116,25 @@ Lv 7, Shift
 |            | Spiked Gauntlet           |      1 |
 |            | Sap                       |      2*|
 |            | Sap                       |      2*|
-|            | mwk Shortsword, Cold Iron |      2*|
-|            | mwk Shortsword, Cold Iron |      2*|
-|            | Dagger, Silver            |      1*|
+|            | Alchemical Silver Light Mace |   4*|
+|            | Alchemical Silver Light Mace |   4*|
+|            | Cold Iron Dagger          |      1*|
+|            | Cold Iron Dagger          |      1*|
+|            | Wooden Stake              |      0 |
+|            | Wooden Stake              |      0 |
 |            | Shortbow                  |      2*|
 | Eyes       | Lens of Detection         |      1 |+5 Perception (competence), +5 Survival when tracking (competence)|
-| Shoulder   | Cloak of Resistance +2    |      1 |
+| Shoulders  | Cloak of Resistance +2    |      1 |
 | Neck       | Amulet of Natural Armor +1|      - |
-| Chest      | Vest of Escape            |      - |+4 Disable Device (competence), +6 Escape Artist (competence)|
+| Chest      | Quick Runner's Shirt      |      - |Once per day as a swift action, the wearer can take an additional move action to move on his turn|
 | Belt       | Belt of Incredible Dexterity +2 |1 |
 | Boots      | Boots of Elvenkind        |      1 |+5 Acrobatics (competence)|
 | Ring       | Ring of protection +1     |      - |
+|            | Ring of Rat Fangs         |      - |Get a bite attack as a primary natural attack, 1d4 piercing damage|
 | Consumable |                           |        |
-|            | Potion of CMW             |        |
+|            | Potion of CMW * 3         |        |
 |            | Elixir of Hiding *2       |        |+10 Stealth (competence), 1h|
+|            | Wand of Shield (50 Charges) |      |
 |            | Arrow*20                  |      3*|
 | Others     |                           |        |
 |            | Masterwork Thieves' Tools |      2*|
