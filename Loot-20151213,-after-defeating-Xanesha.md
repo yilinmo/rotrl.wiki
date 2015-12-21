@@ -72,6 +72,7 @@
 |Cold Iron Dagger|4|Need|
 |Cold Iron Dagger|4|Need|
 |Wooden Stake|0|Need|
+|Wooden Stake|0|Need|
 |2 * Potion of CMW|600|Need|
 |Wand of Shield (50 Charges)|750|Need|
 |**Total (Need/Greed)**|**20995/0**|
