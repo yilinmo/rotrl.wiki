@@ -1,12 +1,12 @@
 ## Shared
 | item                            | value(gp) | weight(lbs) | Comment |
 |---------------------------------|-----------|-------------|---------|
-| Gems                            |      1759 |             |         |
+| Gems                            |       213 |             |         |
 | Everburning torch *2            |           |           2 |         |
 | Sihedron Medallion *2           |           |             |         |
 | Silver key ring                 |           |             |         |
 | Bronze key                      |           |             | With a roaring lion's head |
-| **Total**                       |      1759 |           2 |         |
+| **Total**                       |       213 |           2 |         |
 
 ##Aias
 | Slot       | Item                          | Weight |
@@ -36,20 +36,25 @@
 |            | Spiked Gauntlet           |      1 |
 |            | Sap                       |      2*|
 |            | Sap                       |      2*|
-|            | mwk Shortsword, Cold Iron |      2*|
-|            | mwk Shortsword, Cold Iron |      2*|
-|            | Dagger, Silver            |      1*|
+|            | Alchemical Silver Light Mace |   4*|
+|            | Alchemical Silver Light Mace |   4*|
+|            | Cold Iron Dagger          |      1*|
+|            | Cold Iron Dagger          |      1*|
+|            | Wooden Stake              |      0 |
+|            | Wooden Stake              |      0 |
 |            | Shortbow                  |      2*|
 | Eyes       | Lens of Detection         |      1 |+5 Perception (competence), +5 Survival when tracking (competence)|
 | Shoulders  | Cloak of Resistance +2    |      1 |
 | Neck       | Amulet of Natural Armor +1|      - |
-| Chest      | Vest of Escape            |      - |+4 Disable Device (competence), +6 Escape Artist (competence)|
+| Chest      | Quick Runner's Shirt      |      - |Once per day as a swift action, the wearer can take an additional move action to move on his turn|
 | Belt       | Belt of Incredible Dexterity +2 |1 |
 | Boots      | Boots of Elvenkind        |      1 |+5 Acrobatics (competence)|
 | Ring       | Ring of protection +1     |      - |
+|            | Ring of Rat Fangs         |      - |
 | Consumable |                           |        |
-|            | Potion of CMW             |        |
+|            | Potion of CMW * 3         |        |
 |            | Elixir of Hiding *2       |        |+10 Stealth (competence), 1h|
+|            | Wand of Shield (50 Charges) |      |
 |            | Arrow*20                  |      3*|
 | Others     |                           |        |
 |            | Masterwork Thieves' Tools |      2*|
