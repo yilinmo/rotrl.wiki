@@ -26,15 +26,14 @@
 |**Melee** | **+13** = +5(BAB)+6(Dex)+1(Weapon)+1(Weapon Training) | 19-20/x2 | 1d6+6(Finesse Training)+1(Weapon)+4d6(Sneak Attack) |
 |**DW main** | **+11** = +5(BAB)+6(Dex)+1(Weapon)+1(Weapon Training)-2(TWF) | 19-20/x2 | 1d6+6(Finesse Training)+1(Weapon)+4d6(Sneak |Attack) |
 |**DW offhand** | **+11** = +5(BAB)+6(Dex)+1(Weapon)+1(Weapon Training)-2(TWF) | 19-20/x2 | 1d6+3(Finesse Training)+1(Weapon)+4d6(Sneak Attack) |   
-|**[[Bite|http://www.d20pfsrd.com/magic-items/rings/ring-of-rat-fangs]]** | **+9** = +5(BAB)+6(Dex)-2(TWF) | 20/x2 | 1d4+4d6(Sneak Attack) |
 |**Ranged** | **+11** = +5(BAB)+6(Dex) | 20/x3 | 1d6+4d6(Sneak Attack) |
 
 *Comment: Normally use shortsword and shortbow*
 
 #### Defense  
-**AC 23** = 10+5(Armor)+6(Dex)+1(Natural)+1(Deflection)  
+**AC 24** = 10+6(Armor)+6(Dex)+1(Natural)+1(Deflection)  
 **Touch 17** = 10+6(Dex)+1(Deflection)  
-**Flat-Footed 17** = 10+5(Armor)+1(Natural)+1(Deflection)  
+**Flat-Footed 18** = 10+6(Armor)+1(Natural)+1(Deflection)  
 
 *Comment: +2 against attacks made by traps (Dodge, Danger Sense)*
 
@@ -47,9 +46,9 @@
 ####Save throws
 | Save | Value | Situational |
 | ---- | ------ | ------ |
-| **Fort** | **+6** = +2(Base)+2(Con)+2(Cloak) |
-| **Ref**  | **+13** = +5(Base)+6(Dex)+2(Cloak)| +2 avoid traps (Danger Sense) |
-| **Will** | **+5** = +2(Base)+1(Wis)+2(Cloak) |
+| **Fort** | **+7** = +2(Base)+2(Con)+3(Cloak) |
+| **Ref**  | **+14** = +5(Base)+6(Dex)+3(Cloak)| +2 avoid traps (Danger Sense) |
+| **Will** | **+6** = +2(Base)+1(Wis)+3(Cloak) |
 
 ####Skills  
 | Skill | Value | Situational |
@@ -108,7 +107,7 @@ Lv 7, Shift
 
 | Slot       | Item                      | Weight | Comment|
 |------------|---------------------------|--------|--------|
-| Armor      | +1 Mithral Shirt          |     10 |+4 Armor Bonus, +6 Max Dex Bonus, no ACP, light|
+| Armor      | +2 Mithral Shirt          |     10 |+4 Armor Bonus, +6 Max Dex Bonus, no ACP, light|
 | Weapon     |                           |        |
 |            | +1 war razor (short sword)|      2 |
 |            | +1 short sword            |      2 |
@@ -124,7 +123,7 @@ Lv 7, Shift
 |            | Wooden Stake              |      0 |
 |            | Shortbow                  |      2*|
 | Eyes       | Lens of Detection         |      1 |+5 Perception (competence), +5 Survival when tracking (competence)|
-| Shoulders  | Cloak of Resistance +2    |      1 |
+| Shoulders  | Cloak of Resistance +3    |      1 |
 | Neck       | Amulet of Natural Armor +1|      - |
 | Chest      | Quick Runner's Shirt      |      - |Once per day as a swift action, the wearer can take an additional move action to move on his turn|
 | Belt       | Belt of Incredible Dexterity +2 |1 |
