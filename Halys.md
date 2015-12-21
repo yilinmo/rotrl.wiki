@@ -92,7 +92,7 @@
 *- Variant Multilassing: [[Wizard|http://www.d20pfsrd.com/classes/character-advancement]] ([[Teleportation|http://www.d20pfsrd.com/classes/core-classes/wizard/arcane-schools/paizo---arcane-schools/classic-arcane-schools/conjuration/teleportation]])*  
 
 [[Quick Runner's Shirt|http://www.d20pfsrd.com/magic-items/wondrous-items/wondrous-items/r-z/shirt-quick-runners]] Once per day as a swift action, the wearer can take an additional move action to move on his turn  
-*- Item  
+*- Item*  
 
 ### Leveling choice  
 Lv 1, Two-Weapon Fighting, Improved Initiative  
