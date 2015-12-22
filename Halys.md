@@ -57,11 +57,17 @@
 | **Climb**                | **4** = 1(Rank)+3(Class)+0(Str)  |
 | **Disable Device**       | **19** = 7(Rank)+3(Class)+6(Dex)+3(Trapfinding) |
 | **Escape Artist**        | **16** = 7(Rank)+3(Class)+6(Dex) |
+| **Knowledge(Arcana)**        | **8** = 7(Rank)+1(Int) |
+| **Knowledge(Dungeoneering)**        | **6** = 2(Rank)+3(Class)+1(Int) |
+| **Knowledge(Local)**        | **6** = 2(Rank)+3(Class)+1(Int) |
+| **Knowledge(Nature)**        | **8** = 7(Rank)+1(Int) |
 | **Perception**           | **18** = 7(Rank)+3(Class)+1(Wis)+2(Alertness)+5(Lens) | +3 locate trap (Trapfinding), +2 avoid being surprised by a foe (Danger Sense) |
 | **Sense Motive**         | **13** = 7(Rank)+3(Class)+1(Wis)+2(Alertness) |
+| **Sleight of Hand**              | **10** = 1(Rank)+3(Class)+6(Dex) |
 | **Stealth**              | **16** = 7(Rank)+3(Class)+6(Dex) |
 | **Swim**                 | **4** = 1(Rank)+3(Class)+0(Str)  |
 | **Survival**             | **1** = 0(Rank)+1(Wis)           | +5 when tracking (Lens) |
+| **Use Magic Device**        | **8** = 7(Rank)+3(Class)-2(Cha) |
 *Total skill ranks 70 = (7 Level) x (8 Rogue + 1 Human + 1 Int)*  
   
 ### Abilities/Talents/Feats  
