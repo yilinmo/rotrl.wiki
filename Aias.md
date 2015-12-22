@@ -19,7 +19,7 @@ BAB +7/+2
 
 ###Attack 
 * **Range**  
-**Long bow, composite +13/+8**   = +7/+2(BAB) + 4(Dex) + 2(Weapon)
+**Long bow, composite +13/+8**   = +7/+2(BAB) + 4(Dex) + 2(Weapon)   
 **Damage 1d8 + 3** = +1(Str) +2(Weapon)  
 **Critical 19-20/x3 Piercing**   
 Common Buff State: Point-Blank Shot +1 Attack, +1 Damage; Rapid Shot -2 Attack for all; Deadly Aim -2 Attack +4 Damage (or half); Smite evil +5 Attack, +7 Damage (double first hit for undead, outsider)
