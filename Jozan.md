@@ -101,7 +101,7 @@ Lv 4,
 Lv 5,  
 Lv 6,  
 Lv 7,    
-*To Jozan: Please list the CHOICE(Feats, Class Abilities with several alternatives, Ability Scores) during leveling.*  
+*To Jozan: Please list your leveling CHOICES (Feats, Class Abilities with several alternatives, Ability Scores).*  
   
 ###[[Inventory|https://github.com/yilinmo/rotrl/wiki/Inventory-after-20151213]]
 
