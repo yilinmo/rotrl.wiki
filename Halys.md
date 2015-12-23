@@ -55,7 +55,7 @@
 | ----- | ------ | ------ |
 | **Acrobatics**           | **21** = 7(Rank)+3(Class)+6(Dex)+5(Boots) |
 | **Climb**                | **4** = 1(Rank)+3(Class)+0(Str)  |
-| **Disable Device**       | **19** = 7(Rank)+3(Class)+6(Dex)+3(Trapfinding) |
+| **Disable Device**       | **21** = 7(Rank)+3(Class)+6(Dex)+3(Trapfinding)+2(Tool) |
 | **Escape Artist**        | **16** = 7(Rank)+3(Class)+6(Dex) |
 | **Knowledge(Arcana)**        | **8** = 7(Rank)+1(Int) |
 | **Knowledge(Dungeoneering)**        | **6** = 2(Rank)+3(Class)+1(Int) |
@@ -141,7 +141,7 @@ Lv 7, Shift
 |            | Wand of Shield (50 Charges) |      |
 |            | Arrow*20                  |      3*|
 | Others     |                           |        |
-|            | Masterwork Thieves' Tools |      2*|
+|            | Masterwork Thieves' Tools |      2*|+2 Disable Device (competence)|
 |            | Handy Haversack           |      5 |
 |            | Ioun Torch                |      - |
 | **Total**  |                           |     25 |
