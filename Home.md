@@ -37,8 +37,8 @@
 * 捉贼首却引内讧，历千险塔顶封喉 : [[追杀Xenasha|log15]] [[Kaijitsu Letter]] [[Xanesha Sister Letter]]
 * 线索散前途难断，同冒险终有聚散 : [[番外 与Sarah和Ameiko分别|ext01]]
 
-### 第三章
-* Log 15
+### 第三章,孤山与巨魔
+* 连夜雨孤港探情，战巨魔营救黑箭[[Log 15]]
   - [[Turtleback收集的情报|Sunk Ship of Paradise]]
 
 # Heroes of Sandpoint
