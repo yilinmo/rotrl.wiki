@@ -11,43 +11,34 @@
 
 # 人物卡
 #### 基本信息  
-**Level 7** Unchained Rogue, Human, Male, Neutral  
-**Str 10** **Dex 22** = 20+2(Belt) **Con 14** **Int 12** **Wis 12** **Cha 7**  
+**Level 7** Cleric, Human, Male, Neutral Good 
+**Str 10** **Dex 14** **Con 16** = 14+2(Belt) **Int 10** **Wis 21** = 19+2(Headband) **Cha 8**  
 
-**HP 50** = 8+4+5+4+5+4+5+7x2(Con)+1(FC)  
-**Speed Land 30**  
+**HP 64** = 8+4+5+4+5+4+5+7x3(Con)+7(FC)+1(Roll)  
+**Speed Land 20** (Medium load) 
 **BAB +5**  
-**Initiative +14** = +6(Dex)+4(Feat)+4(Familiar)
+**Initiative +6** = +2(Dex)+4(Feat)
 
 #### Attack  
-| Type | Attack | Threat | Damage | 
-| ----- | ------ | ------ | ------ |
-|**Melee** | **+13** = +5(BAB)+6(Dex)+1(Weapon)+1(Weapon Training) | 19-20/x2 | 1d6+6(Finesse Training)+1(Weapon)+4d6(Sneak Attack) |
-|**DW main** | **+11** = +5(BAB)+6(Dex)+1(Weapon)+1(Weapon Training)-2(TWF) | 19-20/x2 | 1d6+6(Finesse Training)+1(Weapon)+4d6(Sneak |Attack) |
-|**DW offhand** | **+11** = +5(BAB)+6(Dex)+1(Weapon)+1(Weapon Training)-2(TWF) | 19-20/x2 | 1d6+3(Finesse Training)+1(Weapon)+4d6(Sneak Attack) |   
-|**Ranged** | **+11** = +5(BAB)+6(Dex) | 20/x3 | 1d6+4d6(Sneak Attack) |
-
-*Comment: Normally use shortsword and shortbow*
+*Jozan: Please edit it by yourself, according to the columns of Aias or Halys.*
+*The attacks listed in roll20 apparently use some weapons that you don't own in your inventory.*
 
 #### Defense  
-**AC 23** = 10+5(Armor)+6(Dex)+1(Natural)+1(Deflection)  
-**Touch 17** = 10+6(Dex)+1(Deflection)  
-**Flat-Footed 17** = 10+5(Armor)+1(Natural)+1(Deflection)  
-
-*Comment: +2 against attacks made by traps (Dodge, Danger Sense)*
+**AC 25** = 10+10(Armor)+3(Shield)+2(Dex)  
+**Touch 12** = 10+2(Dex)  
+**Flat-Footed 23** = 10+10(Armor)+3(Shield)  
 
 #### Combat Maneuver  
-**CMB, w/ weapon 7** = 5(BAB)+0(Str)+1(Weapon)+1(Weapon Training)  
-**CMB, w/o weapon 5** = 5(BAB)+0(Str)  
-**CMD 22** = 10+5(BAB)+0(Str)+6(Dex)+1(Deflection)  
-**CMD, Flat-Footed 16** = 10+5(BAB)+0(Str)+1(Deflection)  
+**CMB 5** = 5(BAB)+0(Str)  
+**CMD 17** = 10+5(BAB)+0(Str)+2(Dex)
+**CMD, Flat-Footed 15** = 10+5(BAB)+0(Str)
 
 ####Save throws
 | Save | Value | Situational |
 | ---- | ------ | ------ |
-| **Fort** | **+7** = +2(Base)+2(Con)+3(Cloak) |
-| **Ref**  | **+14** = +5(Base)+6(Dex)+3(Cloak)| +2 avoid traps (Danger Sense) |
-| **Will** | **+6** = +2(Base)+1(Wis)+3(Cloak) |
+| **Fort** | **+11** = +5(Base)+3(Con)+3(Cloak) |
+| **Ref**  | **+7** = +2(Base)+2(Dex)+3(Cloak) |
+| **Will** | **+13** = +5(Base)+5(Wis)+3(Cloak) |
 
 ####Skills  
 | Skill | Value | Situational |
@@ -69,6 +60,9 @@
 | **Use Magic Device**        | **8** = 7(Rank)+3(Class)-2(Cha) |
 *Total skill ranks 70 = (7 Level) x (8 Rogue + 1 Human + 1 Int)*  
   
+### Spells
+  
+
 ### Abilities/Talents/Feats  
 [[Proficiency|http://www.d20pfsrd.com/classes/core-classes/cleric]]  
 *- Cleric*
