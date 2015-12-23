@@ -40,7 +40,8 @@
 ### 第三章,孤山与巨魔
 * 连夜雨孤港探情，战巨魔营救黑箭 : [[混战巨魔村|log16]] [[Turtleback收集的情报|Sunk Ship of Paradise]]
 * log17
-  - [[Fort Rannick情报]] [[黑箭三人众情报]]
+  - [[Fort Rannick情报]]  
+  - [[黑箭三人众情报]]  
 
 # Heroes of Sandpoint
 * [[Tod]]
