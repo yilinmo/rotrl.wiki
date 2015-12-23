@@ -56,7 +56,7 @@
 |            | Wand of Shield (50 Charges) |      |
 |            | Arrow*20                  |      3*|
 | Others     |                           |        |
-|            | Masterwork Thieves' Tools |      2*|
+|            | Masterwork Thieves' Tools |      2*|+2 Disable Device (competence)|
 |            | Handy Haversack           |      5 |
 |            | Ioun Torch                |      - |
 | **Total**  |                           |     25 |
