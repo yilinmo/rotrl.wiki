@@ -31,7 +31,7 @@
 
 #### Combat Maneuver  
 **CMB -1** = 5(BAB)+0(Str)-6(ACP)  
-**CMD 17** = 10+5(BAB)+0(Str)+2(Dex)
+**CMD 17** = 10+5(BAB)+0(Str)+2(Dex)  
 **CMD, Flat-Footed 15** = 10+5(BAB)+0(Str)
 
 ####Save throws
