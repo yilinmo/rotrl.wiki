@@ -21,7 +21,7 @@
 **Initiative +6** = +2(Dex)+4(Feat)
 
 #### Attack  
-*Jozan: Please edit it by yourself, according to the columns of Aias or Halys.*
+*To Jozan: Please edit it by yourself, according to the columns of Aias or Halys.*
 *The attacks listed in roll20 apparently use some weapons that you don't own in your inventory.*
 
 #### Defense  
@@ -30,7 +30,7 @@
 **Flat-Footed 23** = 10+10(Armor)+3(Shield)  
 
 #### Combat Maneuver  
-**CMB 5** = 5(BAB)+0(Str)  
+**CMB -1** = 5(BAB)+0(Str)-6(ACP)  
 **CMD 17** = 10+5(BAB)+0(Str)+2(Dex)
 **CMD, Flat-Footed 15** = 10+5(BAB)+0(Str)
 
@@ -44,32 +44,50 @@
 ####Skills  
 | Skill | Value | Situational |
 | ----- | ------ | ------ |
-| **Acrobatics**           | **21** = 7(Rank)+3(Class)+6(Dex)+5(Boots) |
-| **Climb**                | **4** = 1(Rank)+3(Class)+0(Str)  |
-| **Disable Device**       | **19** = 7(Rank)+3(Class)+6(Dex)+3(Trapfinding) |
-| **Escape Artist**        | **16** = 7(Rank)+3(Class)+6(Dex) |
-| **Knowledge(Arcana)**        | **8** = 7(Rank)+1(Int) |
-| **Knowledge(Dungeoneering)**        | **6** = 2(Rank)+3(Class)+1(Int) |
-| **Knowledge(Local)**        | **6** = 2(Rank)+3(Class)+1(Int) |
-| **Knowledge(Nature)**        | **8** = 7(Rank)+1(Int) |
-| **Perception**           | **18** = 7(Rank)+3(Class)+1(Wis)+2(Alertness)+5(Lens) | +3 locate trap (Trapfinding), +2 avoid being surprised by a foe (Danger Sense) |
-| **Sense Motive**         | **13** = 7(Rank)+3(Class)+1(Wis)+2(Alertness) |
-| **Sleight of Hand**              | **10** = 1(Rank)+3(Class)+6(Dex) |
-| **Stealth**              | **16** = 7(Rank)+3(Class)+6(Dex) |
-| **Swim**                 | **4** = 1(Rank)+3(Class)+0(Str)  |
-| **Survival**             | **1** = 0(Rank)+1(Wis)           | +5 when tracking (Lens) |
-| **Use Magic Device**        | **8** = 7(Rank)+3(Class)-2(Cha) |
-*Total skill ranks 70 = (7 Level) x (8 Rogue + 1 Human + 1 Int)*  
-  
+| **Heal**           | **17** = 7(Rank)+3(Class)+5(Wis)+2(Kit)   |
+| **Knowledge(Region)**     | **10** = 7(Rank)+3(Class)+0(Int)   |
+| **Perception**     | **10** = 7(Rank)+0(Class)+5(Wis)+5(Eyes)  |
+| **Sense Motive**   | **15** = 7(Rank)+3(Class)+5(Wis)          |
+| **Spellcraft**     | **15** = 7(Rank)+3(Class)+0(Int)+5(Gloves)|
+*Total skill ranks 21 = (7 Level) x (2 Rogue + 1 Human + 0 Int)*  
+*To Jozan: Skill Ranks Per Level of Cleric is 2 + Int modifier, is it?*  
+
+*+5(Competence, Gloves) concentration checks made to cast a spell defensively*
+
 ### Spells
-  
+Caster level = Lv7 = 7  
+
+Spells per day  
+| Lv1 | Lv2 | Lv3 | Lv4 |
+| --- | --- | --- | --- |
+| 4+2(Wis)+1(Domain) | 3+1+1 | 2+1+1 | 1+1+1 |
+
+Spell List
+Lv0  ???, ???  
+Lv1  ???, ??? (Domain)  
+Lv2  
+Lv3  
+Lv4  
+*To Jozan: Please list your spells and denote domain spells.*  
 
 ### Abilities/Talents/Feats  
 [[Proficiency|http://www.d20pfsrd.com/classes/core-classes/cleric]]  
 *- Cleric*
-  
-*- Feat*  
+[[Domains|http://www.d20pfsrd.com/classes/core-classes/cleric#TOC-Domains]]: *To Jozan: I didn't find it in Roll20, please specify here. I suppose one of them is [[Luck|http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo---domains/luck-domain]].*  
+[[Aura|http://www.d20pfsrd.com/classes/core-classes/cleric#TOC-Channel-Energy-Su-]]  
+[[Channel Energy|http://www.d20pfsrd.com/classes/core-classes/cleric#TOC-Channel-Energy-Su-]] 4d6  
+[[Spontaneous Casting|http://www.d20pfsrd.com/classes/core-classes/cleric#TOC-Spontaneous-Casting]]  
+[[Bit of Luck|http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo---domains/luck-domain]] Standard action to grant a willing creature re-roll all d20s (take more favorable) in next round, 8/day  
+[[Good Fortune|http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo---domains/luck-domain]] Immediate action to grant self one re-roll d20 (must take re-rolled) before the results of the roll are revealed, 1/day  
 
+*- Feat*  
+[[Combat casting|http://www.d20pfsrd.com/feats/general-feats/combat-casting---final]]  
+[[Improved initiative|http://www.d20pfsrd.com/feats/combat-feats/improved-initiative-combat---final]]  
+[[Summon good monster|http://www.d20pfsrd.com/feats/general-feats/summon-good-monster]]  
+[[Sacred summons|http://www.d20pfsrd.com/feats/general-feats/sacred-summons]]  
+[[Augument summoning|http://www.d20pfsrd.com/feats/general-feats/augment-summoning---final]]  
+[[Superior Summoning|http://www.d20pfsrd.com/feats/general-feats/superior-summoning]]  
+*To Jozan: There are 6 feats of yours. I think you only have 5 feat, 4 from leveling, 1 from Human trait. Do you?*  
   
 *- Item*  
 
