@@ -1,17 +1,25 @@
-- +1长矛 
-- +2巨力腰带 
-- 自动恢复-182GP 
-- 之前你们看到的三把屠刀虽然很恶心，但是质量上乘，是精制品handaxe 
-- 翡翠戒指，300gp 
-- 121cp, 110sp, 23gp
-- -70gp for heal 
-- 治疗-714gp
-- Loot: -273 gp for healing
-- Potion of CMW * 2 
-- Wands worth of 9825 GP 
-- mwk quarterstaff 
-- +1 hide armor 
-- +1 ogre hook 
-- amulet of natural armor +1 
-- 235 GP 
-- 189 GP (Jozan healing)
+# Loot list
+| item                            | value(gp) | weight(lbs) | Comment | Claimed by PC | Need/Greed |
+|--------------------------------:|----------:|------------:|---------|---------------|------------|
+| +1 Longspear                    |      2305 |           9 |         |               |            |
+| +2 Belt of Giant Strength       |      4000 |           1 |         |               |            |
+| mwk Handaxe *3                  |       918 |           9 |         |               |            |
+| Emerald ring                    |       300 |             |         |               |            |
+| 121cp, 110sp, 23gp              |        35 |             |         |               |            |
+| Potion of CMW * 2               |       600 |             |         |               |            |
+| Wands                           |      9825 |             |         |               |            |
+| Quarterstaff                    |       300 |           4 |         |               |            |
+| +1 Hide Armor                   |      1165 |          25 |         |               |            |
+| +1 Ogre Hook                    |      2324 |          10 |         |               |            |
+| +1 Amulet of Natural Armor      |      2000 |             |         |               |            |
+| 235 GP                          |       235 |             |         |               |            |
+|                                 |           |             |         |               |            |
+|                                 |           |             |         |               |            |
+|                                 |           |             |         |               |            |
+| Heal 1                          |      -182 |             |         |               |            |
+| Heal 2                          |       -70 |             |         |               |            |
+| Heal 3                          |      -714 |             |         |               |            |
+| Heal 4                          |      -273 |             |         |               |            |
+| Heal 4, Jozan                   |       189 |             |         |               |            |
+|**Total**|**22957**|
+
