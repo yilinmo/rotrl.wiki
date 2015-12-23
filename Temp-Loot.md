@@ -14,3 +14,4 @@
 - +1 ogre hook 
 - amulet of natural armor +1 
 - 235 GP 
+- 189 GP (Jozan healing)
