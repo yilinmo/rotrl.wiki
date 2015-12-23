@@ -1,5 +1,3 @@
-### [[Temp Loot]] should be organized and moved to other places.
-
 ###[[Current inventory|https://github.com/yilinmo/rotrl/wiki/Inventory-after-20151213]]
 
 ###Loot history
@@ -12,3 +10,5 @@
 * [[Inventory-pre|https://github.com/yilinmo/rotrl/wiki/Inventory-after-20151203]]
 * [[Loot|https://github.com/yilinmo/rotrl/wiki/Loot-20151213,-after-defeating-Xanesha]]
 * [[Inventory-post|https://github.com/yilinmo/rotrl/wiki/Inventory-after-20151213]]
+
+## [[Temp Loot]] 新增Loot整理，仅供管理员和GM编辑
