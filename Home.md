@@ -65,7 +65,7 @@
 * [[Shalelu Andosana]]
 * [Vinder家族](Vinder)
 * [[Sheriff Belor Hemlock]]
-* [[Black Arrow]]
+* [[Black Arrow]], [[Lamatar Bayden]]
 
 # Lore
 
