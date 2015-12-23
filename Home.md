@@ -78,7 +78,7 @@
 * [[Turtleback Ferry]]
 
 ## Monsters
-* [[Faceless Stalker]]
+* [[无面怪]]
 * [[Tendriculos]]
 * [[Ogre Spider]]
 
