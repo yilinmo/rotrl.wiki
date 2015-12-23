@@ -13,6 +13,6 @@
 6. 堡垒的正门。
 
 ### Black Arrow三人众相关信息
-沙点英雄们进入丛林搜索，见到半食人魔Rukus指挥猎狗围攻一只猎豹Kibb。救下猎豹以后，众人跟着Kibb追踪到了Rukus的老巢，经过几番激战救出了Kibb的主人以及另外两人：![独眼龙，还有黑旋风和小白脸](https://subidaipfblog.files.wordpress.com/2011/12/the-rangers.jpg)。
+沙点英雄们进入丛林搜索，见到半食人魔Rukus指挥猎狗围攻一只猎豹Kibb。救下猎豹以后，众人跟着Kibb追踪到了Rukus的老巢，经过几番激战救出了Kibb的主人以及另外两人：独眼龙，还有黑旋风和小白脸![三人众脸谱](https://subidaipfblog.files.wordpress.com/2011/12/the-rangers.jpg)。
 
 
