@@ -21,8 +21,11 @@
 **Initiative +6** = +2(Dex)+4(Feat)
 
 #### Attack  
-*To Jozan: Please edit it by yourself, according to the columns of Aias or Halys.*
-*The attacks listed in roll20 apparently use some weapons that you don't own in your inventory.*
+| Type | Attack | Threat | Damage | 
+| ----- | ------ | ------ | ------ |
+|**Melee** | **-1** = +5(BAB)-6(ACP) = -1 | 20/x2 | 1d4( );1d6(club) |
+|**Ranged** | **+1** = +5(BAB)+2(Dex)-6(ACP) | 20/x2 | net |
+
 
 #### Defense  
 **AC 25** = 10+10(Armor)+3(Shield)+2(Dex)  
