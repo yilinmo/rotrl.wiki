@@ -1,3 +1,5 @@
+### [[Temp Loot]] should be organized and moved to other places.
+
 ###[[Current inventory|https://github.com/yilinmo/rotrl/wiki/Inventory-after-20151213]]
 
 ###Loot history
