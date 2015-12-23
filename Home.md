@@ -78,7 +78,7 @@
 * [[Turtleback Ferry]]
 
 ## Monsters
-* [[无面怪]]
+* [[无面潜行者]]
 * [[Tendriculos]]
 * [[Ogre Spider]]
 
