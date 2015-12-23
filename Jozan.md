@@ -83,26 +83,26 @@ Lv4
 [[Good Fortune|http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo---domains/luck-domain]] Immediate action to grant self one re-roll d20 (must take re-rolled) before the results of the roll are revealed, 1/day  
 *- Cleric*  
   
-[[Combat casting|http://www.d20pfsrd.com/feats/general-feats/combat-casting---final]]  
-[[Improved initiative|http://www.d20pfsrd.com/feats/combat-feats/improved-initiative-combat---final]]  
-[[Summon good monster|http://www.d20pfsrd.com/feats/general-feats/summon-good-monster]]  
-[[Sacred summons|http://www.d20pfsrd.com/feats/general-feats/sacred-summons]]  
-[[Augument summoning|http://www.d20pfsrd.com/feats/general-feats/augment-summoning---final]]  
+[[Combat Casting|http://www.d20pfsrd.com/feats/general-feats/combat-casting---final]]  
+[[Improved Initiative|http://www.d20pfsrd.com/feats/combat-feats/improved-initiative-combat---final]]  
+[[Summon Good Monster|http://www.d20pfsrd.com/feats/general-feats/summon-good-monster]]  
+[[Sacred Summons|http://www.d20pfsrd.com/feats/general-feats/sacred-summons]]  
+[[Augument Summoning|http://www.d20pfsrd.com/feats/general-feats/augment-summoning---final]]  
 [[Superior Summoning|http://www.d20pfsrd.com/feats/general-feats/superior-summoning]]  
-*To Jozan: There are 6 feats of yours. I think you only have 5 feat, 4 from leveling, 1 from Human trait. Do you?*  
+ 
 *- Feat*  
   
 None    
 *- Item*  
 
 ### Leveling choice  
-Lv 1,  
+Lv 1,  Improved Initiative, Sacred Summons
 Lv 2,  
-Lv 3,  
-Lv 4,  
-Lv 5,  
+Lv 3,  Combat Casting
+Lv 4,  Augument Summoning from Herald Caller
+Lv 5,  Summon Good Monster
 Lv 6,  
-Lv 7,    
+Lv 7,  Superior Summoning  
 *To Jozan: Please list your leveling CHOICES (Feats, Class Abilities with several alternatives, Ability Scores).*  
   
 ###[[Inventory|https://github.com/yilinmo/rotrl/wiki/Inventory-after-20151213]]
