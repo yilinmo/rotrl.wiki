@@ -62,8 +62,8 @@ Spells per day
 | Lv1 | Lv2 | Lv3 | Lv4 |
 | --- | --- | --- | --- |
 | 4+2(Wis)+1(Domain) | 3+1+1 | 2+1+1 | 1+1+1 |
-
-Spell List
+  
+Spell List  
 Lv0  ???, ???  
 Lv1  ???, ??? (Domain)  
 Lv2  
