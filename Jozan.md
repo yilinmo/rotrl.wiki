@@ -23,7 +23,7 @@
 #### Attack  
 | Type | Attack | Threat | Damage | 
 | ----- | ------ | ------ | ------ |
-|**Melee** | **-1** = +5(BAB)-6(ACP) = -1 | 20/x2 | 1d4( );1d6(club) |
+|**Melee** | **-1** = +5(BAB)-6(ACP) = -1 | 20/x2 | 1d4(Spiked Gauntlet);1d6(club) |
 |**Ranged** | **+1** = +5(BAB)+2(Dex)-6(ACP) | 20/x2 | net |
 
 
@@ -119,7 +119,7 @@ Lv 7,
 | Hands      | Gloves of Elvenkind    |      - |
 | Weapon     |                        |        |
 |            | Club                   |      3 |
-|            | Dagger                 |      1 |
+|            | Spiked Gauntlet        |      1 |
 |            | Healer Kit             |      1 |
 | Consumable |                        |        |
 |            | clw wand               |        |
