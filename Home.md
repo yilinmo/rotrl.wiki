@@ -82,6 +82,7 @@
 * [[Lamashtu, Mother of Monsters]]
 * [[Norborger, the Reaper of Reputation]]
 * [[Shelyn, the Eternal Rose]]
+* [[Desna, The Song of the Spheres]]
 
 ## Thassilon
 * [[Sihedron Star]]
