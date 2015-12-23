@@ -38,7 +38,7 @@
 * 线索散前途难断，同冒险终有聚散 : [[番外 与Sarah和Ameiko分别|ext01]]
 
 ### 第三章,孤山与巨魔
-* 连夜雨孤港探情，战巨魔营救黑箭 : [[Log 15]] [[Turtleback收集的情报|Sunk Ship of Paradise]]
+* 连夜雨孤港探情，战巨魔营救黑箭 : [[混战巨魔村|log16]] [[Turtleback收集的情报|Sunk Ship of Paradise]]
 
 # Heroes of Sandpoint
 * [[Tod]]
