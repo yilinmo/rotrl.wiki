@@ -1,6 +1,7 @@
 ![](https://s3.amazonaws.com/files.d20.io/images/6898788/t6TyqyZOfMcS-g6Gk5rRTw/med.jpg?1419867738)
 
 人类[[Nethys|Nethys, The All-Seeing Eye]]的牧师，后转信[[Shelyn|Shelyn, the Eternal Rose]]。
+Archetype: Herald Caller
 
 # 背景
 
@@ -49,12 +50,10 @@
 | ----- | ------ | ------ |
 | **Heal**           | **17** = 7(Rank)+3(Class)+5(Wis)+2(Kit)   |
 | **Knowledge(Region)**     | **10** = 7(Rank)+3(Class)+0(Int)   |
-| **Perception**     | **10** = 7(Rank)+0(Class)+5(Wis)+5(Eyes)  |
+| **Perception**     | **17** = 7(Rank)+0(Class)+5(Wis)+5(Eyes)  |
 | **Sense Motive**   | **15** = 7(Rank)+3(Class)+5(Wis)          |
 | **Spellcraft**     | **15** = 7(Rank)+3(Class)+0(Int)+5(Gloves)|
-*Total skill ranks 21 = (7 Level) x (2 Cleric + 1 Human + 0 Int)*  
-*To Jozan: Skill Ranks Per Level of Cleric is 2 + Int modifier, is it?*  
-
+*Total skill ranks 21 = (7 Level) x (4 Herald Caller + 1 Human + 0 Int)*  
 *+5(Competence, Gloves) concentration checks made to cast a spell defensively*
 
 ### Spells
