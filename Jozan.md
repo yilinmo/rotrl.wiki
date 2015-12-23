@@ -11,7 +11,7 @@
 
 # 人物卡
 #### 基本信息  
-**Level 7** Cleric, Human, Male, Neutral Good 
+**Level 7** Cleric, Human, Male, Neutral Good  
 **Str 10** **Dex 14** **Con 16** = 14+2(Belt)  
 **Int 10** **Wis 21** = 19+2(Headband) **Cha 8**  
 
