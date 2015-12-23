@@ -68,9 +68,9 @@ Spells per day
 Spell List (Important)
 Lv0  ???, ???  
 Lv1  ???, ??? (Domain)  
-Lv2  
-Lv3  
-Lv4  
+Lv2  Aid
+Lv3  Magic Circle Against (Alignment), Prayer, Protection from Energy, Speak with Dead, Stone Shape  
+Lv4  Air Walk, Freedom of Movement, Greater Magic Weapon, Summon Monster 4,Debilitating Portent  
 
 ### Abilities/Talents/Feats  
 [[Proficiency|http://www.d20pfsrd.com/classes/core-classes/cleric]]  
