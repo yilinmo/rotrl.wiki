@@ -61,7 +61,7 @@
 |sap *2|2|Need|
 |Handy Haversack|2000|Need|
 |Ioun Torch|75|Need|
-|Cloak of Resistance from +1 to +3|5000|Need|
+|Cloak of Resistance from +1 to +3|8000|Need|
 |Elixir of Hiding *2|500|Need|
 |Boots of Elvenkind|2500|Need|
 |Lens of Detection|3500|Need|
@@ -74,7 +74,6 @@
 |Wooden Stake|0|Need|
 |2 * Potion of CMW|600|Need|
 |Wand of Shield (50 Charges)|750|Need|
-|Mithral Chain Shirt from +1 to +2|3000|Need|
 |**Total (Need/Greed)**|**20995/0**|
 
 |loot|cost|Need/Greed|
