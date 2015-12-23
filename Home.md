@@ -77,8 +77,12 @@
 * [[Magnimar, City of Monuments]]
 * [[Turtleback Ferry]]
 
-## Divine Beings
+## Monsters
+* [[Faceless Stalker]]
+* [[Tendriculos]]
+* [[Ogre Spider]]
 
+## Divine Beings
 * [[Iomedae, the Inheritor]]
 * [[Lamashtu, Mother of Monsters]]
 * [[Norborger, the Reaper of Reputation]]
