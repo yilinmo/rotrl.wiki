@@ -81,6 +81,7 @@ Lv4
 [[Bit of Luck|http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo---domains/luck-domain]] Standard action to grant a willing creature re-roll all d20s (take more favorable) in next round, 8/day  
 [[Good Fortune|http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo---domains/luck-domain]] Immediate action to grant self one re-roll d20 (must take re-rolled) before the results of the roll are revealed, 1/day  
 
+*- Feat* 
   
 [[Combat Casting|http://www.d20pfsrd.com/feats/general-feats/combat-casting---final]]  
 [[Improved Initiative|http://www.d20pfsrd.com/feats/combat-feats/improved-initiative-combat---final]]  
