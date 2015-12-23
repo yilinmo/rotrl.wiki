@@ -16,7 +16,7 @@
 **Int 10** **Wis 21** = 19+2(Headband) **Cha 8**  
 
 **HP 64** = 8+4+5+4+5+4+5+7x3(Con)+7(FC)+1(Roll)  
-**Speed Land 20** (Medium load) 
+**Speed Land 20** (Medium load)  
 **BAB +5**  
 **Initiative +6** = +2(Dex)+4(Feat)
 
