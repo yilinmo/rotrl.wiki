@@ -79,8 +79,8 @@
 
 ## Monsters
 * [[无面潜行者]]
-* [[Tendriculos]]
-* [[Ogre Spider]]
+* [[触手魔藤]]
+* [[食人魔蛛]]
 
 ## Divine Beings
 * [[Iomedae, the Inheritor]]
