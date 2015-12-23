@@ -58,6 +58,7 @@
 Caster level = Lv7 = 7  
 
 Spells per day  
+
 | Lv1 | Lv2 | Lv3 | Lv4 |
 | --- | --- | --- | --- |
 | 4+2(Wis)+1(Domain) | 3+1+1 | 2+1+1 | 1+1+1 |
