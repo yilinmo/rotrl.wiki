@@ -1,4 +1,4 @@
-背登（Lamatar Bayden）是Fort Rannick的头目。此人的行为有众多疑点。
+背登（Lamatar Bayden）是Fort Rannick的头目。此人的行为有一些疑点。从冥想看也是德鲁伊之类的职业。
 
 线索一：[[天堂号沉船事件调查|https://github.com/yilinmo/rotrl/wiki/Sunk-Ship-of-Paradise]]中，Turtleback村民的描述  
 > 村民八：没有人相信我，但是我认为黑箭（Black Arrow）的头儿-备登（Bayden）-在湖对岸干一些坏事。我曾经看到多次进出白柳树（Whitewillow）沼泽，我有朋友也看到了。 我觉得他肯定没进去干好事。沼泽里面不可能有什么友好的生物！  
