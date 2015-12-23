@@ -31,9 +31,9 @@
 *Comment: Normally use shortsword and shortbow*
 
 #### Defense  
-**AC 24** = 10+6(Armor)+6(Dex)+1(Natural)+1(Deflection)  
+**AC 23** = 10+5(Armor)+6(Dex)+1(Natural)+1(Deflection)  
 **Touch 17** = 10+6(Dex)+1(Deflection)  
-**Flat-Footed 18** = 10+6(Armor)+1(Natural)+1(Deflection)  
+**Flat-Footed 17** = 10+5(Armor)+1(Natural)+1(Deflection)  
 
 *Comment: +2 against attacks made by traps (Dodge, Danger Sense)*
 
@@ -113,7 +113,7 @@ Lv 7, Shift
 
 | Slot       | Item                      | Weight | Comment|
 |------------|---------------------------|--------|--------|
-| Armor      | +2 Mithral Shirt          |     10 |+4 Armor Bonus, +6 Max Dex Bonus, no ACP, light|
+| Armor      | +1 Mithral Shirt          |     10 |+4 Armor Bonus, +6 Max Dex Bonus, no ACP, light|
 | Weapon     |                           |        |
 |            | +1 war razor (short sword)|      2 |
 |            | +1 short sword            |      2 |
