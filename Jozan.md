@@ -96,14 +96,13 @@ None
 *- Item*  
 
 ### Leveling choice  
-Lv 1,  Improved Initiative, Sacred Summons
+Lv 1,  Improved Initiative, Sacred Summons 
 Lv 2,  
-Lv 3,  Combat Casting
-Lv 4,  Augument Summoning from Herald Caller; +1 Wis
-Lv 5,  Summon Good Monster
-Lv 6,  
-Lv 7,  Superior Summoning  
-*To Jozan: Please list your leveling CHOICES (Feats, Class Abilities with several alternatives, Ability Scores).*  
+Lv 3,  Combat Casting 
+Lv 4,  Augument Summoning from Herald Caller; +1 Wis 
+Lv 5,  Summon Good Monster 
+Lv 6,   
+Lv 7,  Superior Summoning   
   
 ###[[Inventory|https://github.com/yilinmo/rotrl/wiki/Inventory-after-20151213]]
 
