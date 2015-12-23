@@ -28,7 +28,7 @@
 ##Halys
 | Slot       | Item                      | Weight | Comment|
 |------------|---------------------------|--------|--------|
-| Armor      | +2 Mithral Shirt          |     10 |+4 Armor Bonus, +6 Max Dex Bonus, no ACP, light|
+| Armor      | +1 Mithral Shirt          |     10 |+4 Armor Bonus, +6 Max Dex Bonus, no ACP, light|
 | Weapon     |                           |        |
 |            | +1 war razor (short sword)|      2 |
 |            | +1 short sword            |      2 |
