@@ -88,6 +88,7 @@
 * [[Norborger, the Reaper of Reputation]]
 * [[Shelyn, the Eternal Rose]]
 * [[Desna, The Song of the Spheres]]
+* [[Nethys, The All-Seeing Eye]]
 
 ## Thassilon
 * [[Sihedron Star]]
