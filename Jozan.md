@@ -9,7 +9,6 @@
 * Bond: I seek to preserve a sacred text that my enemies consider heretical and seek to destroy.
 * Flaw: I judge others harshly, and myself even more severely.
 
-
 # 人物卡
 #### 基本信息  
 **Level 7** Unchained Rogue, Human, Male, Neutral  
@@ -71,78 +70,61 @@
 *Total skill ranks 70 = (7 Level) x (8 Rogue + 1 Human + 1 Int)*  
   
 ### Abilities/Talents/Feats  
-[[Proficiency|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained]]  
-[[Finesse Training|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Finesse-Training-Ex-]] (Short Sword)  
-[[Sneak Attack|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Sneak-Attack]] 4d6  
-[[Debilitating Injury|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Debilitating-Injury-Ex-]] -2/-4  
-[[Evasion|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Evasion-Ex-]]  
-[[Uncanny Dodge|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Uncanny-Dodge-Ex-]]  
-[[Trapfinding|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Trapfinding]] +3  
-[[Danger Sense|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Danger-Sense-Ex-]] +2  
-[[Rogue's Edge|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Rogue-s-Edge-Ex-]] ([[Escape Artist|http://www.d20pfsrd.com/skills/escape-artist]]) at –10 penalty: escaping grapple/pin as move action, net/animate rope/command plants/control plants spell as standard action  
-*- Unchained Rogue*
+[[Proficiency|http://www.d20pfsrd.com/classes/core-classes/cleric]]  
+*- Cleric*
+  
+*- Feat*  
 
-[[Weapon Training|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained/rogue-talents/paizo---rogue-talents/weapon-training]] (Shortsword)  
-[[Trap Spotter|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained/rogue-talents/paizo---rogue-talents/trap-spotter]] get an immediate Perception check within 10 feet of a trap, made by GM  
-[[Resiliency|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained/rogue-talents/paizo---rogue-talents/resiliency]] 2xlv temporal HP  
-[[Offensive Defense|http://www.d20pfsrd.com/classes/core-classes/rogue/rogue-talents/paizo---rogue-talents/offensive-defense-ex]] dodge bonus on AC against target, #SA dies, 1 round, **SA ability**   
-*- Unchained Rogue Talent*
-
-[[Two-Weapon Fighting|http://www.d20pfsrd.com/feats/combat-feats/two-weapon-fighting-combat---final]]  
-[[Improved Initiative|http://www.d20pfsrd.com/feats/combat-feats/improved-initiative-combat---final]]  
-[[Combat Reflexes|http://www.d20pfsrd.com/feats/combat-feats/combat-reflexes-combat]]  
-*- Feat*
-
-[[Familar|http://www.d20pfsrd.com/classes/core-classes/wizard/familiar]] ([[Greensting Scorpion|http://www.d20pfsrd.com/bestiary/monster-listings/vermin/scorpion/scorpion-greensting]]) initiative +4, master gains the [[Alertness|http://www.d20pfsrd.com/feats/general-feats/alertness---final]] feat if familiar is within arm's reach  
-[[Shift|http://www.d20pfsrd.com/classes/core-classes/wizard/arcane-schools/paizo---arcane-schools/classic-arcane-schools/conjuration/teleportation]] teleport as move action up to 15 feet (as [[Dimensional door|http://www.d20pfsrd.com/magic/all-spells/d/dimension-door]]), 4/day  
-*- Variant Multilassing: [[Wizard|http://www.d20pfsrd.com/classes/character-advancement]] ([[Teleportation|http://www.d20pfsrd.com/classes/core-classes/wizard/arcane-schools/paizo---arcane-schools/classic-arcane-schools/conjuration/teleportation]])*  
-
-[[Quick Runner's Shirt|http://www.d20pfsrd.com/magic-items/wondrous-items/wondrous-items/r-z/shirt-quick-runners]] Once per day as a swift action, the wearer can take an additional move action to move on his turn  
+  
 *- Item*  
 
 ### Leveling choice  
-Lv 1, Two-Weapon Fighting, Improved Initiative  
-Lv 2, Trap Spotter  
-Lv 3, Familar (Greensting Scorpion), Finesse Training (Short Sword)  
-Lv 4, Resiliency, +1 Dex  
-Lv 5, Combat Reflexes, Rogue's Edge (Escape Artist)  
-Lv 6, Offensive Defense*, Weapon Training (Shortsword)  
-Lv 7, Shift   
+Lv 1, 
+Lv 2, 
+Lv 3, 
+Lv 4, 
+Lv 5, 
+Lv 6, 
+Lv 7,    
 
 ###[[Inventory|https://github.com/yilinmo/rotrl/wiki/Inventory-after-20151213]]
 
-| Slot       | Item                      | Weight | Comment|
-|------------|---------------------------|--------|--------|
-| Armor      | +1 Mithral Shirt          |     10 |+4 Armor Bonus, +6 Max Dex Bonus, no ACP, light|
-| Weapon     |                           |        |
-|            | +1 war razor (short sword)|      2 |
-|            | +1 short sword            |      2 |
-|            | Spiked Gauntlet           |      1 |
-|            | Spiked Gauntlet           |      1 |
-|            | Sap                       |      2*|
-|            | Sap                       |      2*|
-|            | Alchemical Silver Light Mace |   4*|
-|            | Alchemical Silver Light Mace |   4*|
-|            | Cold Iron Dagger          |      1*|
-|            | Cold Iron Dagger          |      1*|
-|            | Wooden Stake              |      0 |
-|            | Wooden Stake              |      0 |
-|            | Shortbow                  |      2*|
-| Eyes       | Lens of Detection         |      1 |+5 Perception (competence), +5 Survival when tracking (competence)|
-| Shoulders  | Cloak of Resistance +3    |      1 |
-| Neck       | Amulet of Natural Armor +1|      - |
-| Chest      | Quick Runner's Shirt      |      - |Once per day as a swift action, the wearer can take an additional move action to move on his turn|
-| Belt       | Belt of Incredible Dexterity +2 |1 |
-| Boots      | Boots of Elvenkind        |      1 |+5 Acrobatics (competence)|
-| Ring       | Ring of protection +1     |      - |
-| Consumable |                           |        |
-|            | Potion of CMW * 3         |        |
-|            | Elixir of Hiding *2       |        |+10 Stealth (competence), 1h|
-|            | Wand of Shield (50 Charges) |      |
-|            | Arrow*20                  |      3*|
-| Others     |                           |        |
-|            | Masterwork Thieves' Tools |      2*|
-|            | Handy Haversack           |      5 |
-|            | Ioun Torch                |      - |
-| **Total**  |                           |     25 |
-*: Put in Handy Haversack. Drawing requires a movement action, but doesn't provoke AoO.
+| Slot       | Item                   | Weight |
+|------------|------------------------|--------|
+| Armor      | +1 Full Plate          |     50 |
+| Shield     | +1 Darkwood Shield     |      5 |
+| Shoulders  | Resistance Cloak +3    |      1 |
+| Eye        | Eyes of the Eagle      |      - |
+| Headband   | Wis +2                 |      1 |
+| Belt       | Con +2                 |      1 |
+| Hands      | Gloves of Elvenkind    |      - |
+| Weapon     |                        |        |
+|            | Club                   |      3 |
+|            | Dagger                 |      1 |
+|            | Healer Kit             |      1 |
+| Consumable |                        |        |
+|            | clw wand               |        |
+|            | lesser restoration wand 剩5发 |        |
+|            | 抄写移除诅咒卷轴        |        |
+|            | Elixir of swimming     |        |
+|            | Scroll of CLW          |        |
+|            | CLW Wand (2 Charge)    |        |
+|            | Bless*2                |        |
+|            | Comprehend Languages*2 |        |
+|            | Detect Undead*2        |        |
+|            | Hide From Undead*2     |        |
+|            | CL4 Hide From Undead   |        |
+|            | Magic Weapon*10        |        |
+|            | Obscuring Mist*4       |        |
+|            | PFE*10                 |        |
+|            | PFL*2                  |        |
+|            | remove fear*4          |        |
+|            | remove fear CL4 *2     |        |
+|            | Sanctuary CL4 *4       |        |
+|            | calm Emotion*2         |        |
+|            | desecrate              |        |
+|            | remove paralysis *2    |        |
+|            | resist energy*2        |        |
+|            | lesser restoration     |        |
+|            | silence *2             |        |
+| **Total**    |                        |     63 |
