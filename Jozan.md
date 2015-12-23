@@ -71,7 +71,6 @@ Lv1  ???, ??? (Domain)
 Lv2  
 Lv3  
 Lv4  
-*To Jozan: Since Cleric may prepare and cast any spell from the class spell list, please try and list your important spells (that you think might use frequently or situational yet critical) and denote domain spells.*  
 
 ### Abilities/Talents/Feats  
 [[Proficiency|http://www.d20pfsrd.com/classes/core-classes/cleric]]  
