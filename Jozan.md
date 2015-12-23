@@ -59,9 +59,9 @@ Caster level = Lv7 = 7
 
 Spells per day  
 
-| Lv1 | Lv2 | Lv3 | Lv4 |
-| --- | --- | --- | --- |
-| 4+2(Wis)+1(Domain) | 3+1+1 | 2+1+1 | 1+1+1 |
+| Lv0 | Lv1 | Lv2 | Lv3 | Lv4 |
+| --- | --- | --- | --- | --- |
+| 4   | 4+2(Wis)+1(Domain) | 3+1+1 | 2+1+1 | 1+1+1 |
   
 Spell List  
 Lv0  ???, ???  
@@ -94,14 +94,15 @@ None
 *- Item*  
 
 ### Leveling choice  
-Lv 1, 
-Lv 2, 
-Lv 3, 
-Lv 4, 
-Lv 5, 
-Lv 6, 
+Lv 1,  
+Lv 2,  
+Lv 3,  
+Lv 4,  
+Lv 5,  
+Lv 6,  
 Lv 7,    
-
+*To Jozan: Please list the CHOICE(Feats, Class Abilities with several alternatives, Ability Scores) during leveling.*  
+  
 ###[[Inventory|https://github.com/yilinmo/rotrl/wiki/Inventory-after-20151213]]
 
 | Slot       | Item                   | Weight |
