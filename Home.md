@@ -64,6 +64,7 @@
 * [Vinder家族](Vinder)
 * [[Sheriff Belor Hemlock]]
 
+* [[Black Arrow]]
 # Lore
 
 ## Map
