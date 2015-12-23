@@ -83,10 +83,10 @@
 * [[食人魔蛛]]
 
 ## Divine Beings
-* [[Iomedae, the Inheritor]]
+* [[Iomedae, The Inheritor]]
 * [[Lamashtu, Mother of Monsters]]
-* [[Norborger, the Reaper of Reputation]]
-* [[Shelyn, the Eternal Rose]]
+* [[Norborger, The Reaper of Reputation]]
+* [[Shelyn, The Eternal Rose]]
 * [[Desna, The Song of the Spheres]]
 * [[Nethys, The All-Seeing Eye]]
 
