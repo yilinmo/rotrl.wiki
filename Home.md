@@ -81,6 +81,7 @@
 * [[Iomedae, the Inheritor]]
 * [[Lamashtu, Mother of Monsters]]
 * [[Norborger, the Reaper of Reputation]]
+* [[Shelyn, the Eternal Rose]]
 
 ## Thassilon
 * [[Sihedron Star]]
