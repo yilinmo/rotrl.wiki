@@ -65,7 +65,7 @@ Spells per day
 | --- | --- | --- | --- | --- |
 | 4   | 4+2(Wis)+1(Domain) | 3+1+1 | 2+1+1 | 1+1+1 |
   
-Spell List (Important)
+Spell List (Important)  
 Lv0  Create Water, Detect Magic, Light, Read Magic  
 Lv1  Bless, Command, Deathwatch, Hide from Undead, Obscuring Mist, Protection from (Alignment), Remove Fear, Sanctuary, True Strike(Domain)  
 Lv2  Aid, Calm Emotions, Consecrate, Delay Poison, Hold Person, Remove Paralysis, Lesser Restoration, Silence, Sound  Burst, Aid(Domain)    
