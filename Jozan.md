@@ -53,7 +53,7 @@ Archetype: Herald Caller
 | **Perception**     | **17** = 7(Rank)+0(Class)+5(Wis)+5(Eyes)  |
 | **Sense Motive**   | **15** = 7(Rank)+3(Class)+5(Wis)          |
 | **Spellcraft**     | **15** = 7(Rank)+3(Class)+0(Int)+5(Gloves)|
-*Total skill ranks 21 = (7 Level) x (4 Herald Caller + 1 Human + 0 Int)*  
+*Total skill ranks 35 = (7 Level) x (4 Herald Caller + 1 Human + 0 Int)*  
 *+5(Competence, Gloves) concentration checks made to cast a spell defensively*
 
 ### Spells
