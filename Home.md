@@ -77,10 +77,6 @@
 * [[Magnimar, City of Monuments]]
 * [[Turtleback Ferry]]
 
-## Monsters
-* [[无面潜行者]]
-* [[触手魔藤]]
-* [[食人魔蛛]]
 
 ## Divine Beings
 * [[Iomedae, The Inheritor]]
