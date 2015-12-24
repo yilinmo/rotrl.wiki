@@ -77,9 +77,9 @@ Spells per day
 | --- | --- | --- |
 | 1+2 | 0+1 | - |
 
-Standard Prepared Spell 
-Lv0 Divine Favor x2, Restoration, Lesser x1
-Lv1 Shield Other x1
+Standard Prepared Spell   
+Lv1 Divine Favor x2, Restoration, Lesser x1   
+Lv2 Shield Other x1   
 
 ##Items
 
