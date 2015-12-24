@@ -17,3 +17,9 @@ GM同时结算所有PC的行动（注：如果PC一天没有行动，则视为�
 - 战斗后不得使用魔法物品治疗（例如CLW杖)
 - 战斗后HP自动恢复满，Loot减去(损失HP×人物等级)金币
 - 玩家可要求用自身能力（法术，引导正能量）恢复HP，扣除能力，不扣除金钱。
+
+### Movement (rule as written)
+- Poor Visibility: Anytime characters cannot see at least 60 feet due to reduced visibility conditions, they might become lost
+- Blind creatures must make a DC 10 Acrobatics skill check to move faster than half speed.
+- Hampered Movement: Difficult terrain, obstacles, and poor visibility can hamper movement
+- You can only take a 5-foot-step if your movement isn't hampered by difficult terrain or darkness. Any creature with a speed of 5 feet or less can't take a 5-foot step.
