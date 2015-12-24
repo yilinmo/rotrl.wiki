@@ -37,9 +37,9 @@ _max dex bonus: 1_
 
 #### Combat Maneuver  
 **CMB -1** = 5(BAB)+0(Str)-6(ACP)  
-**CMD 17** = 10+5(BAB)+0(Str)+2(Dex)  
+**CMD 16** = 10+5(BAB)+0(Str)+1(Dex)  
 **CMD, Flat-Footed 15** = 10+5(BAB)+0(Str)
-
+_max dex bonus: 1_
 ####Save throws
 | Save | Value | Situational |
 | ---- | ------ | ------ |
