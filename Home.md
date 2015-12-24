@@ -37,7 +37,7 @@
 * 捉贼首却引内讧，历千险塔顶封喉 : [[追杀Xenasha|log15]] [[Kaijitsu Letter]] [[Xanesha Sister Letter]]
 * 线索散前途难断，同冒险终有聚散 : [[番外 与Sarah和Ameiko分别|ext01]]
 
-### 第三章,孤山与巨魔
+### 第三章,孤山与渡港
 * 连夜雨孤港探情，探山村营救黑箭 : [[混战食人魔村|log16]] [[Turtleback收集的情报|Sunk Ship of Paradise]]
 * log17
   - [[黑箭三人众情报]]  
