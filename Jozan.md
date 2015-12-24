@@ -80,13 +80,15 @@ Lv4  Air Walk, Freedom of Movement, Greater Magic Weapon, Summon Monster 4,Debil
 [[Spontaneous Casting|http://www.d20pfsrd.com/classes/core-classes/cleric#TOC-Spontaneous-Casting]]  
 [[Bit of Luck|http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo---domains/luck-domain]] Standard action to grant a willing creature re-roll all d20s (take more favorable) in next round, 8/day  
 [[Good Fortune|http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo---domains/luck-domain]] Immediate action to grant self one re-roll d20 (must take re-rolled) before the results of the roll are revealed, 1/day  
-*- cleric* 
+*- Cleric* 
   
+[[Augument Summoning|http://www.d20pfsrd.com/feats/general-feats/augment-summoning---final]]  
+*- Herald Caller*  
+
 [[Combat Casting|http://www.d20pfsrd.com/feats/general-feats/combat-casting---final]]  
 [[Improved Initiative|http://www.d20pfsrd.com/feats/combat-feats/improved-initiative-combat---final]]  
 [[Summon Good Monster|http://www.d20pfsrd.com/feats/general-feats/summon-good-monster]]  
 [[Sacred Summons|http://www.d20pfsrd.com/feats/general-feats/sacred-summons]]  
-[[Augument Summoning|http://www.d20pfsrd.com/feats/general-feats/augment-summoning---final]]  
 [[Superior Summoning|http://www.d20pfsrd.com/feats/general-feats/superior-summoning]]  
 *- Feat*  
   
