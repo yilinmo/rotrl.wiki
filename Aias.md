@@ -64,6 +64,9 @@ Base 3 times per day. Can convert 2 lay on hands to one smite.
 LOH removes debuff  
 At 3rd level, - Sickened: The target is no longer sickened.  
 At 6th level, Diseased: The paladin's lay on hands ability also acts as remove disease, using the paladin's level as the caster level.  
+* Divine Bond   
+Allows the paladin to enhance her weapon as a standard action by calling upon the aid of a celestial spirit for 1 minute per paladin level.   
+A paladin can use this ability once per day at 5th level, and one additional time per day for every four levels beyond 5th, to a total of four times per day at 17th level.
 
 ##Spells
 Caster level = Lv7 - 3 = 4
@@ -88,4 +91,3 @@ Lv1 Shield Other x1
 |Wrists | Bracers of Falcon’s Aim | 1 | +3 competence Perception, a +1 competence ranged attacks, critical becomes 19–20/×3. |
 |Headband | Headband of alluring charisma +2 | -  | Charisma +2 |
 | Shoulder | Cloak of Resistance +2 | 1 | Save+2 |
-
