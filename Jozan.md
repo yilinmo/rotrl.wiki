@@ -29,9 +29,11 @@ Archetype: [[Herald Caller|http://www.d20pfsrd.com/classes/core-classes/cleric/a
 
 
 #### Defense  
-**AC 25** = 10+10(Armor)+3(Shield)+2(Dex)  
-**Touch 12** = 10+2(Dex)  
+**AC 24** = 10+10(Armor)+3(Shield)+1(Dex)  
+**Touch 11** = 10+1(Dex)  
 **Flat-Footed 23** = 10+10(Armor)+3(Shield)  
+_max dex bonus: 1_
+
 
 #### Combat Maneuver  
 **CMB -1** = 5(BAB)+0(Str)-6(ACP)  
