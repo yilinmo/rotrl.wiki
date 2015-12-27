@@ -22,7 +22,7 @@ BAB +8/+3
 **Long bow, composite +14/+9**   = +7/+2(BAB) + 5(Dex) + 2(Weapon)   
 **Damage 1d8 + 3** = +1(Str) +2(Weapon)  
 **Critical 19-20/x3 Piercing**   
-Common Buff State: Point-Blank Shot +1 Attack, +1 Damage; Rapid Shot -2 Attack for all; Deadly Aim -2 Attack +4 Damage (or half); Smite evil +6 Attack, +8 Damage (double first hit for undead, outsider)
+Common Buff State: Point-Blank Shot +1 Attack, +1 Damage; Rapid Shot -2 Attack for all; Deadly Aim -3 Attack +6 Damage; Smite evil +6 Attack, +8 Damage (double first hit for undead, outsider)
 
 * **Melee**  
 **Long-sword +9/+3** = +7/+2(BAB) + 1(Str) +1(Weapon)
@@ -31,7 +31,7 @@ Common Buff State: Point-Blank Shot +1 Attack, +1 Damage; Rapid Shot -2 Attack f
 
 ###Defense 
 * **AC**   
-AC 20 = 10 + 5(+1Chain Shirt) + 5(Dex)  
+AC 20 = 10 + 5(+1Chain Shirt) + 4(Dex-max chain shirt)  
 Touch 15 = 10 + 5(Dex)  
 Flat-Footed 15 = 10 + 5(+1Chain Shirt)  
 
@@ -59,17 +59,17 @@ Total skills 24 = (8 Level Pal)*(2Pal +1Human)
 * Smite Evil  
 Base 3 times per day. Can convert 2 lay on hands to one smite.
 * Lay on hands  
-8 = Lv7/2 + 5 times per day. Heal 3d6.
+10 = Lv8/2 + 6 times per day. Heal 4d6.
 * Mercy
 LOH removes debuff  
 At 3rd level, - Sickened: The target is no longer sickened.  
 At 6th level, Diseased: The paladin's lay on hands ability also acts as remove disease, using the paladin's level as the caster level.  
 * Divine Bond   
-Allows the paladin to enhance her weapon as a standard action by calling upon the aid of a celestial spirit for 1 minute per paladin level.   
+Allows the paladin to enhance her weapon as a standard action by calling upon the aid of a celestial spirit for 1 minute per paladin level.   Weapon +2
 A paladin can use this ability once per day at 5th level, and one additional time per day for every four levels beyond 5th, to a total of four times per day at 17th level.
 
 ##Spells
-Caster level = Lv7 - 3 = 4
+Caster level = Lv8 - 3 = 5
 
 Spells per day
 
