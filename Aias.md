@@ -11,11 +11,11 @@
 
 # 人物卡重要信息
 ## 基本信息
-###Level 7 Paladin
+###Level 8 Paladin
 * **Basic**   
-Str 11+1(CP), Dex 16+2(Belt), Con 12, Int 10, Wis 8, Char 18+2(Headband)   
-HP 57 = 10+5+6+5+6+5+6+7(Con)+7(FC)  
-BAB +7/+2  
+Str 11+1(CP), Dex 16+2(Belt)+1(CP)+1(Lv4), Con 12, Int 10, Wis 8, Char 18+2(Headband)+1(CP)+1(Lv8)  
+HP 64 = 10+5+6+5+6+5+6+5+8(Con)+8(FC)  
+BAB +8/+3  
 
 ###Attack 
 * **Range**  
@@ -31,26 +31,26 @@ Common Buff State: Point-Blank Shot +1 Attack, +1 Damage; Rapid Shot -2 Attack f
 
 ###Defense 
 * **AC**   
-AC 19 = 10 + 5(+1Chain Shirt) + 4(Dex)  
-Touch 14 = 10 + 4(Dex)  
+AC 20 = 10 + 5(+1Chain Shirt) + 5(Dex)  
+Touch 15 = 10 + 5(Dex)  
 Flat-Footed 15 = 10 + 5(+1Chain Shirt)  
 
 * **Saving**   
-Fort +13 = +5(Base)+1(Con)+5(Char)+2(Cloak)    
-Ref +13 = +2(Base)+4(Dex)+5(Char)+2(Cloak)    
-Will +11 = +5(Base)-1(Wis)+5(Char)+2(Cloak)   
+Fort +15 = +6(Base)+1(Con)+6(Char)+2(Cloak)    
+Ref +14 = +2(Base)+4(Dex)+6(Char)+2(Cloak)    
+Will +13 = +6(Base)-1(Wis)+6(Char)+2(Cloak)   
 
 ###Skills   
-Total skills 21 = (7 Level Pal)*(2Pal +1Human) 
+Total skills 24 = (8 Level Pal)*(2Pal +1Human) 
 
 
 | Skill | Value | 
 | ----- | ------ |
-| Diplomacy            | 15 = 7(Rank)+3(Class)+5(Char)    |
-| Handel Animal        | 9 = 1(Rank)+3(Class)+5(Char)  |
+| Diplomacy            | 17 = 8(Rank)+3(Class)+6(Char)    |
+| Handel Animal        | 11 = 2(Rank)+3(Class)+6(Char)  |
 | Heal                 | 3 = 1(Rank)+3(Class)-1(Wis)  |
 | Knowledge(Nobility)  | 4 = 1(Rank)+3(Class)+0(Int)  |
-| Knowledge(Religion)  | 10 = 7(Rank)+3(Class)+0(Int)  |
+| Knowledge(Religion)  | 11 = 8(Rank)+3(Class)+0(Int)  |
 | Ride                 | 7 = 3(Rank)+3(Class)+3(Dex)-2(Armor)  |
 | Sense Motive         | 4 = 1(Rank）+3(Class)-1(Wis) |
 | Perception           | 2 = 0(Rank)-1(Wis)+3competence |
