@@ -138,7 +138,7 @@ Lv 7, Shift
 | Consumable |                           |        |
 |            | Potion of CMW * 3         |        |
 |            | Elixir of Hiding *2       |        |+10 Stealth (competence), 1h|
-|            | Wand of Shield (50 Charges) |      |
+|            | Wand of Shield (50 Charges, Wizard) |      |
 |            | Arrow*20                  |      3*|
 | Others     |                           |        |
 |            | Masterwork Thieves' Tools |      2*|+2 Disable Device (competence)|
