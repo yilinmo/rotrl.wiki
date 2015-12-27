@@ -13,7 +13,7 @@
 ## 基本信息
 ###Level 7 Paladin
 * **Basic**   
-Str 11+1(CP), Dex 16+2(Belt), Con 12, Int 10, Wis 8, Char 19+2(Headband)   
+Str 11+1(CP), Dex 16+2(Belt), Con 12, Int 10, Wis 8, Char 18+2(Headband)   
 HP 57 = 10+5+6+5+6+5+6+7(Con)+7(FC)  
 BAB +7/+2  
 
