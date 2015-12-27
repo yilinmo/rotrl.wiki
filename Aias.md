@@ -19,10 +19,10 @@ BAB +8/+3
 
 ###Attack 
 * **Range**  
-**Long bow, composite +13/+8**   = +7/+2(BAB) + 4(Dex) + 2(Weapon)   
+**Long bow, composite +14/+9**   = +7/+2(BAB) + 5(Dex) + 2(Weapon)   
 **Damage 1d8 + 3** = +1(Str) +2(Weapon)  
 **Critical 19-20/x3 Piercing**   
-Common Buff State: Point-Blank Shot +1 Attack, +1 Damage; Rapid Shot -2 Attack for all; Deadly Aim -2 Attack +4 Damage (or half); Smite evil +5 Attack, +7 Damage (double first hit for undead, outsider)
+Common Buff State: Point-Blank Shot +1 Attack, +1 Damage; Rapid Shot -2 Attack for all; Deadly Aim -2 Attack +4 Damage (or half); Smite evil +6 Attack, +8 Damage (double first hit for undead, outsider)
 
 * **Melee**  
 **Long-sword +9/+3** = +7/+2(BAB) + 1(Str) +1(Weapon)
@@ -75,11 +75,11 @@ Spells per day
 
 | Lv1 | Lv2 | Lv3 |
 | --- | --- | --- |
-| 1+2 | 0+1 | - |
+| 1+2 | 1+1 | - |
 
 Standard Prepared Spell   
 Lv1 Divine Favor x2, Restoration, Lesser x1   
-Lv2 Shield Other x1   
+Lv2 Shield Other x2   
 
 ##Items
 
