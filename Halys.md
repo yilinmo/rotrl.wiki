@@ -55,13 +55,13 @@
 | ----- | ------ | ------ |
 | **Acrobatics**           | **23** = 8(Rank)+3(Class)+7(Dex)+5(Boots) |
 | **Climb**                | **4** = 1(Rank)+3(Class)+0(Str)  |
-| **Disable Device**       | **23** = 8(Rank)+3(Class)+7(Dex)+3(Trapfinding)+2(Tool) |
+| **Disable Device**       | **24** = 8(Rank)+3(Class)+7(Dex)+4(Trapfinding)+2(Tool) |
 | **Escape Artist**        | **18** = 8(Rank)+3(Class)+7(Dex) |
 | **Knowledge(Arcana)**        | **8** = 7(Rank)+1(Int) |
 | **Knowledge(Dungeoneering)**        | **6** = 2(Rank)+3(Class)+1(Int) |
 | **Knowledge(Local)**        | **6** = 2(Rank)+3(Class)+1(Int) |
 | **Knowledge(Nature)**        | **8** = 7(Rank)+1(Int) |
-| **Perception**           | **19** = 8(Rank)+3(Class)+1(Wis)+2(Alertness)+5(Lens) | +3 locate trap (Trapfinding), +2 avoid being surprised by a foe (Danger Sense) |
+| **Perception**           | **19** = 8(Rank)+3(Class)+1(Wis)+2(Alertness)+5(Lens) | +4 locate trap (Trapfinding), +2 avoid being surprised by a foe (Danger Sense) |
 | **Sense Motive**         | **14** = 8(Rank)+3(Class)+1(Wis)+2(Alertness) |
 | **Sleight of Hand**              | **11** = 1(Rank)+3(Class)+7(Dex) |
 | **Stealth**              | **18** = 8(Rank)+3(Class)+7(Dex) |
@@ -78,7 +78,7 @@
 [[Evasion|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Evasion-Ex-]]  
 [[Uncanny Dodge|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Uncanny-Dodge-Ex-]] 
 [[Improved Uncanny Dodge|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Improved-Uncanny-Dodge-Ex-]] 
-[[Trapfinding|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Trapfinding]] +3  
+[[Trapfinding|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Trapfinding]] +4  
 [[Danger Sense|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Danger-Sense-Ex-]] +2  
 [[Rogue's Edge|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Rogue-s-Edge-Ex-]] ([[Escape Artist|http://www.d20pfsrd.com/skills/escape-artist]]) at –10 penalty: escaping grapple/pin as move action, net/animate rope/command plants/control plants spell as standard action  
 *- Unchained Rogue*
@@ -96,7 +96,7 @@
 *- Feat*
 
 [[Familar|http://www.d20pfsrd.com/classes/core-classes/wizard/familiar]] ([[Greensting Scorpion|http://www.d20pfsrd.com/bestiary/monster-listings/vermin/scorpion/scorpion-greensting]]) initiative +4, master gains the [[Alertness|http://www.d20pfsrd.com/feats/general-feats/alertness---final]] feat if familiar is within arm's reach  
-[[Shift|http://www.d20pfsrd.com/classes/core-classes/wizard/arcane-schools/paizo---arcane-schools/classic-arcane-schools/conjuration/teleportation]] teleport as move action up to 15 feet (as [[Dimensional door|http://www.d20pfsrd.com/magic/all-spells/d/dimension-door]]), 4/day  
+[[Shift|http://www.d20pfsrd.com/classes/core-classes/wizard/arcane-schools/paizo---arcane-schools/classic-arcane-schools/conjuration/teleportation]] teleport as move action up to 20 feet (as [[Dimensional door|http://www.d20pfsrd.com/magic/all-spells/d/dimension-door]]), 4/day  
 *- Variant Multilassing: [[Wizard|http://www.d20pfsrd.com/classes/character-advancement]] ([[Teleportation|http://www.d20pfsrd.com/classes/core-classes/wizard/arcane-schools/paizo---arcane-schools/classic-arcane-schools/conjuration/teleportation]])*  
 
 [[Quick Runner's Shirt|http://www.d20pfsrd.com/magic-items/wondrous-items/wondrous-items/r-z/shirt-quick-runners]] Once per day as a swift action, the wearer can take an additional move action to move on his turn  
