@@ -18,6 +18,10 @@ GM同时结算所有PC的行动（注：如果PC一天没有行动，则视为�
 - 战斗后HP自动恢复满，Loot减去(损失HP×人物等级)金币
 - 玩家可要求用自身能力（法术，引导正能量）恢复HP，扣除能力。PC需要自己计算治疗节约的金钱。
 
+### Damage Reduction
+
+特殊材料或者阵营的DR不能用增强加值解决。例如+3非寒铁武器不能穿透5/寒铁的DR。
+
 ### Movement (rule as written)
 - Poor Visibility: Anytime characters cannot see at least 60 feet due to reduced visibility conditions, they might become lost
 - Blind creatures must make a DC 10 Acrobatics skill check to move faster than half speed.
