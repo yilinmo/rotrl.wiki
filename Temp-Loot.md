@@ -13,6 +13,7 @@
 | +1 Ogre Hook                    |      2324 |          10 |         |               |            |
 | +1 Amulet of Natural Armor      |      2000 |             |         |               |            |
 | 235 GP                          |       235 |             |         |               |            |
+| Book, Manual of Bodily Health +2|     27500 |             |         |               |            |
 |                                 |           |             |         |               |            |
 |                                 |           |             |         |               |            |
 |                                 |           |             |         |               |            |
@@ -21,5 +22,8 @@
 | Heal 3                          |      -714 |             |         |               |            |
 | Heal 4                          |      -273 |             |         |               |            |
 | Heal 4, Jozan                   |       189 |             |         |               |            |
-|**Total**|**22957**|
+| Heal 5                          |      -413 |             |         |               |            |
+| Heal 6                          |     -2044 |             |         |               |            |
+| Heal 6, Aias                    |       364 |             |         |               |            |
+|**Total**|**48364**|
 
