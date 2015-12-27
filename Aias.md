@@ -13,7 +13,7 @@
 ## 基本信息
 ###Level 8 Paladin
 * **Basic**   
-Str 11+1(CP), Dex 16+2(Belt)+1(CP)+1(Lv4), Con 12, Int 10, Wis 8, Char 18+2(Headband)+1(CP)+1(Lv8)  
+Str 11+1(CP), Dex 16+2(Belt)+1(CP)+1(Lv8), Con 12, Int 10, Wis 8, Char 18+2(Headband)+1(CP)+1(Lv4)  
 HP 64 = 10+5+6+5+6+5+6+5+8(Con)+8(FC)  
 BAB +8/+3  
 
