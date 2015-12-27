@@ -57,10 +57,10 @@
 | **Climb**                | **4** = 1(Rank)+3(Class)+0(Str)  |
 | **Disable Device**       | **24** = 8(Rank)+3(Class)+7(Dex)+4(Trapfinding)+2(Tool) |
 | **Escape Artist**        | **18** = 8(Rank)+3(Class)+7(Dex) |
-| **Knowledge(Arcana)**        | **8** = 7(Rank)+1(Int) |
+| **Knowledge(Arcana)**        | **9** = 8(Rank)+1(Int) |
 | **Knowledge(Dungeoneering)**        | **6** = 2(Rank)+3(Class)+1(Int) |
-| **Knowledge(Local)**        | **6** = 2(Rank)+3(Class)+1(Int) |
-| **Knowledge(Nature)**        | **8** = 7(Rank)+1(Int) |
+| **Knowledge(Local)**        | **7** = 3(Rank)+3(Class)+1(Int) |
+| **Knowledge(Nature)**        | **9** = 8(Rank)+1(Int) |
 | **Perception**           | **19** = 8(Rank)+3(Class)+1(Wis)+2(Alertness)+5(Lens) | +4 locate trap (Trapfinding), +2 avoid being surprised by a foe (Danger Sense) |
 | **Sense Motive**         | **14** = 8(Rank)+3(Class)+1(Wis)+2(Alertness) |
 | **Sleight of Hand**              | **11** = 1(Rank)+3(Class)+7(Dex) |
@@ -68,7 +68,7 @@
 | **Swim**                 | **4** = 1(Rank)+3(Class)+0(Str)  |
 | **Survival**             | **1** = 0(Rank)+1(Wis)           | +5 when tracking (Lens) |
 | **Use Magic Device**        | **9** = 8(Rank)+3(Class)-2(Cha) |
-*Total skill ranks 77/80 = (8 Level) x (8 Rogue + 1 Human + 1 Int)*  
+*Total skill ranks 80/80 = (8 Level) x (8 Rogue + 1 Human + 1 Int)*  
   
 ### Abilities/Talents/Feats  
 [[Proficiency|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained]]  
