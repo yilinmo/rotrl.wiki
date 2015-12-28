@@ -5,6 +5,8 @@
 
 Black Magga, the mother of oblivion是Lamatsu的使者。Lamatsu的信徒认为Black Magga所说的话就是女神的旨意，甚至有些Lamatsu的信徒相信在Lamatsu升神前，Black Magga和Lamatsu是姐妹。 
 
+###各种NB能力待整理
+
 ###Black Magga语录
 
 “You resist... You cling to your life as if it actually matters... You will learn...    
