@@ -75,6 +75,9 @@
 * [[Magnimar, City of Monuments]]
 * [[Turtleback Ferry]]
 
+## Boss
+###大黑怪
+ [[Black Magga]]
 
 ## Divine Beings
 * [[Iomedae, The Inheritor]]
