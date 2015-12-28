@@ -13,26 +13,26 @@
 ## 基本信息
 ###Level 8 Paladin
 * **Basic**   
-Str 11+1(CP), Dex 16+2(Belt)+1(CP)+1(Lv8), Con 12, Int 10, Wis 8, Char 18+2(Headband)+1(CP)+1(Lv4)  
+Str 11+1(CP), Dex 15+2(Belt)+1(Lv4)+1(CP), Con 12, Int 10, Wis 8, Char 18+2(Headband)+1(CP)+1(Lv8)  
 HP 64 = 10+5+6+5+6+5+6+5+8(Con)+8(FC)  
 BAB +8/+3  
 
 ###Attack 
 * **Range**  
-**Long bow, composite +14/+9**   = +7/+2(BAB) + 5(Dex) + 2(Weapon)   
+**Long bow, composite +14/+9**   = +8/+3(BAB) + 4(Dex) + 2(Weapon)   
 **Damage 1d8 + 3** = +1(Str) +2(Weapon)  
 **Critical 19-20/x3 Piercing**   
 Common Buff State: Point-Blank Shot +1 Attack, +1 Damage; Rapid Shot -2 Attack for all; Deadly Aim -3 Attack +6 Damage; Smite evil +6 Attack, +8 Damage (double first hit for undead, outsider)
 
 * **Melee**  
-**Long-sword +9/+3** = +7/+2(BAB) + 1(Str) +1(Weapon)
+**Long-sword +10/+5** = +8/+3(BAB) + 1(Str) +1(Weapon)
 **Damage 1d8 + 2** = +1(Str) +1(Weapon)
 **Critical 19-20/x2 Slashing**  
 
 ###Defense 
 * **AC**   
-AC 20 = 10 + 5(+1Chain Shirt) + 4(Dex-max chain shirt)  
-Touch 15 = 10 + 5(Dex)  
+AC 19 = 10 + 5(+1Chain Shirt) + 4(Dex)  
+Touch 14 = 10 + 4(Dex)  
 Flat-Footed 15 = 10 + 5(+1Chain Shirt)  
 
 * **Saving**   
@@ -51,7 +51,7 @@ Total skills 24 = (8 Level Pal)*(2Pal +1Human)
 | Heal                 | 3 = 1(Rank)+3(Class)-1(Wis)  |
 | Knowledge(Nobility)  | 4 = 1(Rank)+3(Class)+0(Int)  |
 | Knowledge(Religion)  | 11 = 8(Rank)+3(Class)+0(Int)  |
-| Ride                 | 7 = 3(Rank)+3(Class)+3(Dex)-2(Armor)  |
+| Ride                 | 8 = 3(Rank)+3(Class)+4(Dex)-2(Armor)  |
 | Sense Motive         | 4 = 1(Rank）+3(Class)-1(Wis) |
 | Perception           | 2 = 0(Rank)-1(Wis)+3competence |
 
