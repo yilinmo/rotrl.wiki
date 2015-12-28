@@ -10,3 +10,20 @@ Black Magga, the mother of oblivion是Lamatsu的使者。Lamatsu的信徒认为B
 “You resist... You cling to your life as if it actually matters... You will learn...    
 There is no escape... not in this life... not in the next...    
 Y'knath k'th'rygg k'yi mrr'ungha gr'mula...”   
+
+
+“Trust is your weakness...    
+Hope is an illusion...    
+All that you know will fade...    
+You will be alone in the end...”   
+
+
+“All places, all things have souls... All souls can be devoured...”   
+
+
+"You face...Oblivion!"   
+
+
+“汝破绽百出，死期已到   
+ (咦？手滑了？嗷~)   
+Uulwi ifis halahs gag erh'ongg w'ssh.”    
