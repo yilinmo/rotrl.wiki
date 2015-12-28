@@ -6,13 +6,15 @@
 Black Magga, the mother of oblivion是Lamatsu的使者。Lamatsu的信徒认为Black Magga所说的话就是女神的旨意，甚至有些Lamatsu的信徒相信在Lamatsu升神前，Black Magga和Lamatsu是姐妹。 
 
 ###各种NB能力
-**死亡喷吐**: Black Magga张开巨口，喷出一股带有恶臭的黑烟(60ft cone)，烟雾很快散去，但是你们感觉周围的世界变得扭曲、混乱。也许是世界本身被Black Magga的强大的能力改变了，也许是你们疯掉了。所有人过一个DC=27的意志鉴定。未通过则同时受到Touch of Chaos和Vision of Madness的影响(chaos和madness的领域能力)。具体效果为攻击检定-7，豁免检定-7，技能检定+7，所有d20需要扔两次取低。持续3轮。
+**死亡喷吐**： Black Magga张开巨口，喷出一股带有恶臭的黑烟(60ft cone)，烟雾很快散去，但是你们感觉周围的世界变得扭曲、混乱。也许是世界本身被Black Magga的强大的能力改变了，也许是你们疯掉了。所有人过一个DC=27的意志鉴定。未通过则同时受到Touch of Chaos和Vision of Madness的影响(chaos和madness的领域能力)。具体效果为攻击检定-7，豁免检定-7，技能检定+7，所有d20需要扔两次取低。持续3轮。
 
 **控制凝视**：黑马格凝视了对方，在对方耳边有响起疯狂的低语, 被凝视对象被 Dominate
 
-**吃人吸血**: 据称黑马格每次成功啮咬可以给自己增加10点临时生命
+**吃人吸血**： 据称黑马格每次成功啮咬可以给自己增加10点临时生命
 
 **Hero Point**：据另外消息称，Black Magga至少有4个HP点数
+
+**运气不佳**：在第一轮，第一箭被重击击中、在最后一轮，最关键时刻，擒抱失败。不可一世的超级大黑怪因为两次骰子的偏好而遗恨终生。
 
 ###Black Magga语录
 
