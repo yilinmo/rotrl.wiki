@@ -12,6 +12,8 @@ Black Magga, the mother of oblivion是Lamatsu的使者。Lamatsu的信徒认为B
 
 **吃人吸血**： 据称黑马格每次成功啮咬可以给自己增加10点临时生命
 
+**Smite Resistance**：圣武士的Smite Evil能力无效，并且尝试Smite的Pal被daze一轮。.....并没有，黑马格最后悔没有习得的技能
+ 
 **Hero Point**：据另外消息称，Black Magga至少有4个HP点数
 
 **运气不佳**：在第一轮，第一箭被重击击中、在最后一轮，最关键时刻，擒抱失败。不可一世的超级大黑怪因为两次骰子的偏好而遗恨终生。
