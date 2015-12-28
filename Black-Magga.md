@@ -1,5 +1,5 @@
 #Black Magga
-非常厉害的大黑怪，于Neth 22清晨与牧师离场的队伍死战。将队伍完全打到团扑边缘，最终因为触手滑脱，千钧一发之际被消灭。
+非常厉害的大黑怪，于Neth 22, 4707AR清晨与牧师离场的队伍死战。将队伍完全打到团扑边缘，最终因为触手滑脱，千钧一发之际被消灭。
 
 ![](http://karzoug.info/srd/campaigns/RiseoftheRunelords/Images/BlackMagga.jpg)
 
