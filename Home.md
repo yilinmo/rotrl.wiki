@@ -77,7 +77,9 @@
 
 ## Boss
 ###大黑怪
- [[Black Magga]]
+[[触手魔藤]][[食人魔蛛]]
+[[Black Magga]]
+
 
 ## Divine Beings
 * [[Iomedae, The Inheritor]]
