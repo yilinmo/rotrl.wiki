@@ -76,7 +76,6 @@
 * [[Turtleback Ferry]]
 
 ## Boss
-###大黑怪
 [[Black Magga]]
 
 
