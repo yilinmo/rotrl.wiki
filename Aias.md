@@ -14,7 +14,7 @@
 ###Level 8 Paladin
 * **Basic**   
 
-|name|total|init|enhance|cp|level up|
+|name|total|init|enhancement|cp|level up|
 | --- | --- | --- | --- | --- | --- |
 |STR|12|11| | 1| |
 |DEX|19|15|2|1|1|
