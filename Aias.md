@@ -15,7 +15,7 @@
 * **Basic**   
 
 |name|total|init|enhance|cp|level up|
-|--|--|--|--|--|--|
+| --- | --- | --- | --- | --- | --- |
 |str|12|11| | 1| |
 
 Str 11+1(CP), Dex 15+2(Belt)+1(Lv4)+1(CP), Con 12, Int 10, Wis 8, Char 18+2(Headband)+1(CP)+1(Lv8)  
