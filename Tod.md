@@ -32,7 +32,7 @@
 
 #### Defense  
 **AC 25** = 10+10(Armor)+2(Shield)+2(Dex)+1(Natural)  
-**Touch 12** = 10+2(Dex) 
+**Touch 12** = 10+2(Dex)
 **Flat-Footed 23** = 10+10(Armor)+2(Shield)+1(Natural)  
 
 *Comment: +4 dodge against gaint*
