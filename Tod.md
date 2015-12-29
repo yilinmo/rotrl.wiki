@@ -32,6 +32,7 @@
 |**TWF Scimitar+2** | **+16/+11** = +8/+3(BAB)+6(Str)+2(W)+1(WT)+1(WF)-2(TWF) | 15-20/x2 (Improved Critical) | 1d6+6(Str)+2(W)+2(WS)+1(WT) |
 |**TWF Shield Spike+1** | **+13** = +8(BAB)+6(Str)+1(W)-2(TWF) | 20/x2 | 1d6+6(Str)+1(W) |   
 |**Ranged MW Composite Longbow+6** | **+15/+10** = +8/+3(BAB)+6(Str)+1(MW) | 20/x3 | 1d8+6(Str) |
+*Composite Longbow最多+5，另外Pathfinder里Ranged Attack的AB一律使用敏捷加值（例外包括Pal的smite和Monk的Zen Archer）。*
 
 #### Defense  
 
