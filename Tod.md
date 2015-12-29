@@ -10,7 +10,8 @@
 # 人物卡（更新中）
 #### 基本信息  
 **Level 8** Fighter, Dwarf, Male, True Neutral  
-| Ability | Detail |
+
+| **Ability** | **Detail** |
 | ------ | ------ |
 | **Str 22** | 17+2(Lv)+1(CP)+2(Belt) |
 | **Dex 15** | 14+1(CP) |
@@ -33,17 +34,22 @@
 |**Ranged MW Composite Longbow+6** | **+15/+10** = +8/+3(BAB)+6(Str)+1(MW) | 20/x3 | 1d8+6(Str) |
 
 #### Defense  
-**AC 25** = 10+10(Armor)+2(Shield)+2(Dex)+1(Natural)  
-**Touch 12** = 10+2(Dex)
-**Flat-Footed 23** = 10+10(Armor)+2(Shield)+1(Natural)  
 
-*Comment: +4 dodge against gaint*
+| **AC** | **Detail** |
+| ------ | ------ |
+| **AC 25** | 10+10(Armor)+2(Shield)+2(Dex)+1(Natural) |
+| **Touch 12** | 10+2(Dex) |
+| **Flat-Footed 23** | 10+10(Armor)+2(Shield)+1(Natural) |
+***Comment: +4 dodge against gaint***
 
-#### Combat Maneuver  
-**CMB, w/ weapon 17** = 8(BAB)+6(Str)+2(Weapon)+1(Weapon Training)  
-**CMB, w/o weapon 14** = 8(BAB)+6(Str)  
-**CMD 26** = 10+8(BAB)+6(Str)+2(Dex)  
-**CMD, Flat-Footed 24** = 10+8(BAB)+6(Str)
+#### Combat Maneuver
+
+| **CMB** | **Detail** |
+| ------ | ------ |
+| **CMB, w/ weapon 17** | 8(BAB)+6(Str)+2(Weapon)+1(Weapon Training) |
+| **CMB, w/o weapon 14** | 8(BAB)+6(Str) |
+| **CMD 26** | 10+8(BAB)+6(Str)+2(Dex) |
+| **CMD, Flat-Footed 24** | 10+8(BAB)+6(Str) |
 
 *Comment: +4 against bull rush and trip
 
