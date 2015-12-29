@@ -38,17 +38,22 @@
 *Comment: +4 dodge against gaint*
 
 #### Combat Maneuver  
-**CMB, w/ weapon 7** = 5(BAB)+0(Str)+1(Weapon)+1(Weapon Training)  
-**CMB, w/o weapon 5** = 5(BAB)+0(Str)  
-**CMD 23** = 10+5(BAB)+0(Str)+7(Dex)+1(Deflection)  
-**CMD, Flat-Footed 16** = 10+5(BAB)+0(Str)+1(Deflection)  
+**CMB, w/ weapon 17** = 8(BAB)+6(Str)+2(Weapon)+1(Weapon Training)  
+**CMB, w/o weapon 14** = 8(BAB)+6(Str)  
+**CMD 26** = 10+8(BAB)+6(Str)+2(Dex)  
+**CMD, Flat-Footed 24** = 10+8(BAB)+6(Str)
+
+*Comment: +4 against bull rush and trip
 
 ####Save throws
 | Save | Value | Situational |
 | ---- | ------ | ------ |
-| **Fort** | **+7** = +2(Base)+2(Con)+3(Cloak) |
-| **Ref**  | **+16** = +6(Base)+7(Dex)+3(Cloak)| +2 avoid traps (Danger Sense) |
-| **Will** | **+6** = +2(Base)+1(Wis)+3(Cloak) |
+| **Fort** | **+10** = +6(Base)+3(Con)+1(Cloak) |
+| **Ref**  | **+5** = +2(Base)+2(Dex)+1(Cloak)| +2 avoid traps (Danger Sense) |
+| **Will** | **+4** = +2(Base)+1(Wis)+1(Cloak) |
+
+*Comment: +2 against poison, spell and sp ability
+*Comment: +2 against fear (bravery)
 
 ####Skills  
 | Skill | Value | Situational |
