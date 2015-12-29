@@ -59,10 +59,10 @@
 | **Fort** | **+10** = +6(Base)+3(Con)+1(Cloak) | |
 | **Ref**  | **+5** = +2(Base)+2(Dex)+1(Cloak)| |
 | **Will** | **+4** = +2(Base)+1(Wis)+1(Cloak) | |
+***Comment 1: +2 against poison, spell and sp ability (Dwarf)***
+***Comment 2: +2 against fear***
 
-*Comment: +2 against poison, spell and sp ability (Dwarf)
-*Comment: +2 against fear (bravery)
-*Comment: Bravery (Ex): Starting at 2nd level, a fighter gains a +1 bonus on Will saves against fear. This bonus increases by +1 for every four levels beyond 2nd.
+**Bravery (Ex)** Starting at 2nd level, a fighter gains a +1 bonus on Will saves against fear. This bonus increases by +1 for every four levels beyond 2nd.
 
 ####Skills  
 | Skill | Value | Situational |
