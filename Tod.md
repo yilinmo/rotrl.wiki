@@ -10,12 +10,14 @@
 # 人物卡（更新中）
 #### 基本信息  
 **Level 8** Fighter, Dwarf, Male, True Neutral  
-**Str 22** = 17+2(Lv)+1(CP)+2(Belt)
-**Dex 15** = 14+1(CP)
-**Con 16** = 14+2(Race)
-**Int 10** = 9+1(CP)
-**Wis 12** = 10+2(Race)
-**Cha 6** = 7-2(Race)+1(CP)
+| Ability | Detail |
+| ------ | ------ |
+| **Str 22** | 17+2(Lv)+1(CP)+2(Belt) |
+| **Dex 15** | 14+1(CP) |
+| **Con 16** | 14+2(Race) |
+| **Int 10** | 9+1(CP) |
+| **Wis 12** | 10+2(Race) |
+| **Cha 6** | 7-2(Race)+1(CP) |
 
 **HP 84** = 10+42(roll)+8x3(Con)+8(FC)  
 **Speed Land 20**  
@@ -65,39 +67,40 @@
 | **Ride**                 | **2** = 1(Rank)+3(Class)+2(Dex)-4(ACP) |
 | **Survival**             | **8** = 4(Rank)+3(Class)+1(Wis) |
 | **Swim***                | **6** = 1(Rank)+3(Class)+6(Str)-4(ACP) |
-*Total skill ranks 16/16 = (8 Level) x 2
-
-*Comment: 
+***Total skill ranks 16/16 = (8 Level) x 2***
+ 
 **Greed**: Dwarves receive a +2 racial bonus on Appraise skill checks made to determine the price of nonmagical goods that contain precious metals or gemstones.
 
 **Stonecunning**: Dwarves receive a +2 bonus on Perception checks to potentially notice unusual stonework, such as traps and hidden doors located in stone walls or floors. They receive a check to notice such features whenever they pass within 10 feet of them, whether or not they are actively looking.
 
 ### Abilities/Talents/Feats  
 
-**Class**--
-**Weapon and Armor Proficiency**
-**Armor Training (Ex)** +2 (lv 3, 7, 11, 15)
-**Weapon Training (Ex)** +1 (lv 5, 9, 13, 17). Blades, Heavy: bastard sword, elven curve blade, falchion, greatsword, longsword, scimitar, scythe, and two-bladed sword.
-**Armor Mastery (Ex)** At 19th level, a fighter gains DR 5/— whenever he is wearing armor or using a shield.
-**Weapon Mastery (Ex)** At 20th level, a fighter chooses one weapon, such as the longsword, greataxe, or longbow. Any attacks made with that weapon automatically confirm all critical threats and have their damage multiplier increased by 1 (×2 becomes ×3, for example). In addition, he cannot be disarmed while wielding a weapon of this type.
+|**Class**|**Detail**|
+| ------ | ------ |
+| **Weapon and Armor Proficiency** | |
+| **Armor Training (Ex)** | +2 (lv 3, 7, 11, 15) |
+| **Weapon Training (Ex)** | +1 (lv 5, 9, 13, 17). Blades, Heavy |
+| **Armor Mastery (Ex)** | lv19, DR 5/— whenever with armor or shield |
+| **Weapon Mastery (Ex)** | lv20, one weapon auto-confirm criticals, dam x +1. Cannot be disarmed |
 
-**Feats**--
-**Two-Weapon Fighting** AB-2/-2
-**Weapon Focus (Scimitar)** AB+1
-**Power Attack** AB-3, DAM+6 (BAB +1/+4/+8/+12/+16)
-**Combat Reflexes** +2 AOs (Dex)
-**Weapon Specialization (Scimitar)** DAM+2
-**Improve Shield Bash** Does not lose shield AC bonus when using shield bash
-**Double Slice** Off-hand use full strength
-**Lunge** Reach +5 ft, -2AC
-**Improved Critical (Scimitar)** Critical range doubles
+| **Feats** | **Detail** |
+| ------ | ------ |
+| **Two-Weapon Fighting** | AB-2/-2 |
+| **Weapon Focus (Scimitar)** | AB+1 |
+| **Power Attack** | AB-3, DAM+6 (BAB +1/+4/+8/+12/+16) |
+| **Combat Reflexes** | +2 AOs (Dex) |
+| **Weapon Specialization (Scimitar)** | DAM+2 |
+| **Improve Shield Bash** | Does not lose shield AC bonus when using shield bash |
+| **Double Slice** | Off-hand use full strength |
+| **Lunge** | Reach +5 ft, -2AC |
+| **Improved Critical (Scimitar)** | Critical range doubles |
 
 ###Inventory
 
 | Slot         | Item                | Weight |
 |--------------|---------------------|--------|
 | Armor        | +1 Full Plate       |     50 |
-| Shield       | +1 Light Wooden with +1 Shield Spike | 10 |
+| Shield       | +1 Light Wooden w +1 Spike | 10 |
 | Shoulders    | Resistance Cloak +1 |      1 |
 | Neck         | Natural Armor +1    |      - |
 | Chest        | Bane Baldric        |      1 |
