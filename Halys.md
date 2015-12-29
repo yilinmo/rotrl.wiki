@@ -141,7 +141,7 @@ Lv 8, Combat Trick(Improved Two-Weapon Fighting), +1 Dex (Lv), +1 Dex (10 CP)
 | Consumable |                           |        |
 |            | Potion of CMW * 3         |        |
 |            | Elixir of Hiding *1       |        |+10 Stealth (competence), 1h|
-|            | Wand of Shield (50 Charges, Wizard) | |+4 AC (shield)      |
+|            | Wand of Shield (48 Charges, Wizard) | |+4 AC (shield)      |
 |            | Arrow*20                  |      3*|
 | Others     |                           |        |
 |            | Masterwork Thieves' Tools |      2*|+2 Disable Device (competence)|
