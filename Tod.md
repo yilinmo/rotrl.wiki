@@ -17,7 +17,7 @@
 **Wis 12** = 10+2(Race)
 **Cha 6** = 7-2(Race)+1(CP)
 
-**HP 83** = 10+42(roll)+8x3(Con)+7(FC)  
+**HP 84** = 10+42(roll)+8x3(Con)+8(FC)  
 **Speed Land 20**  
 **BAB +8/+3**  
 **Initiative +2** = +2(Dex)
@@ -48,109 +48,68 @@
 ####Save throws
 | Save | Value | Situational |
 | ---- | ------ | ------ |
-| **Fort** | **+10** = +6(Base)+3(Con)+1(Cloak) |
-| **Ref**  | **+5** = +2(Base)+2(Dex)+1(Cloak)| +2 avoid traps (Danger Sense) |
-| **Will** | **+4** = +2(Base)+1(Wis)+1(Cloak) |
+| **Fort** | **+10** = +6(Base)+3(Con)+1(Cloak) | |
+| **Ref**  | **+5** = +2(Base)+2(Dex)+1(Cloak)| |
+| **Will** | **+4** = +2(Base)+1(Wis)+1(Cloak) | |
 
-*Comment: +2 against poison, spell and sp ability
+*Comment: +2 against poison, spell and sp ability (Dwarf)
 *Comment: +2 against fear (bravery)
+*Comment: Bravery (Ex): Starting at 2nd level, a fighter gains a +1 bonus on Will saves against fear. This bonus increases by +1 for every four levels beyond 2nd.
 
 ####Skills  
 | Skill | Value | Situational |
 | ----- | ------ | ------ |
-| **Acrobatics**           | **23** = 8(Rank)+3(Class)+7(Dex)+5(Boots) |
-| **Climb**                | **4** = 1(Rank)+3(Class)+0(Str)  |
-| **Disable Device**       | **24** = 8(Rank)+3(Class)+7(Dex)+4(Trapfinding)+2(Tool) |
-| **Escape Artist**        | **18** = 8(Rank)+3(Class)+7(Dex) |
-| **Knowledge(Arcana)**        | **9** = 8(Rank)+1(Int) |
-| **Knowledge(Dungeoneering)**        | **6** = 2(Rank)+3(Class)+1(Int) |
-| **Knowledge(Local)**        | **7** = 3(Rank)+3(Class)+1(Int) |
-| **Knowledge(Nature)**        | **9** = 8(Rank)+1(Int) |
-| **Perception**           | **19** = 8(Rank)+3(Class)+1(Wis)+2(Alertness)+5(Lens) | +4 locate trap (Trapfinding), +2 avoid being surprised by a foe (Danger Sense) |
-| **Sense Motive**         | **14** = 8(Rank)+3(Class)+1(Wis)+2(Alertness) |
-| **Sleight of Hand**              | **11** = 1(Rank)+3(Class)+7(Dex) |
-| **Stealth**              | **18** = 8(Rank)+3(Class)+7(Dex) |
-| **Swim**                 | **4** = 1(Rank)+3(Class)+0(Str)  |
-| **Survival**             | **1** = 0(Rank)+1(Wis)           | +5 when tracking (Lens) |
-| **Use Magic Device**        | **9** = 8(Rank)+3(Class)-2(Cha) |
-*Total skill ranks 80/80 = (8 Level) x (8 Rogue + 1 Human + 1 Int)*  
-  
+| **Climb**                | **13** = 8(Rank)+3(Class)+6(Str)-4(ACP)  |
+| **Handle Animal**        | **2** = 1(Rank)+3(Class)-2(Cha) |
+| **Intimidate**           | **2** = 1(Rank)+3(Class)-2(Cha) |
+| **Ride**                 | **2** = 1(Rank)+3(Class)+2(Dex)-4(ACP) |
+| **Survival**             | **8** = 4(Rank)+3(Class)+1(Wis) |
+| **Swim***                | **6** = 1(Rank)+3(Class)+6(Str)-4(ACP) |
+*Total skill ranks 16/16 = (8 Level) x 2
+
+*Comment: 
+**Greed**: Dwarves receive a +2 racial bonus on Appraise skill checks made to determine the price of nonmagical goods that contain precious metals or gemstones.
+
+**Stonecunning**: Dwarves receive a +2 bonus on Perception checks to potentially notice unusual stonework, such as traps and hidden doors located in stone walls or floors. They receive a check to notice such features whenever they pass within 10 feet of them, whether or not they are actively looking.
+
 ### Abilities/Talents/Feats  
-[[Proficiency|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained]]  
-[[Finesse Training|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Finesse-Training-Ex-]] (Short Sword)  
-[[Sneak Attack|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Sneak-Attack]] 4d6  
-[[Debilitating Injury|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Debilitating-Injury-Ex-]] -2/-4  
-[[Evasion|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Evasion-Ex-]]  
-[[Uncanny Dodge|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Uncanny-Dodge-Ex-]] 
-[[Improved Uncanny Dodge|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Improved-Uncanny-Dodge-Ex-]] 
-[[Trapfinding|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Trapfinding]] +4  
-[[Danger Sense|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Danger-Sense-Ex-]] +2  
-[[Rogue's Edge|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Rogue-s-Edge-Ex-]] ([[Escape Artist|http://www.d20pfsrd.com/skills/escape-artist]]) at –10 penalty: escaping grapple/pin as move action, net/animate rope/command plants/control plants spell as standard action  
-*- Unchained Rogue*
 
-[[Weapon Training|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained/rogue-talents/paizo---rogue-talents/weapon-training]] (Shortsword)  
-[[Trap Spotter|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained/rogue-talents/paizo---rogue-talents/trap-spotter]] get an immediate Perception check within 10 feet of a trap, made by GM  
-[[Resiliency|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained/rogue-talents/paizo---rogue-talents/resiliency]] 2xlv temporal HP  
-[[Offensive Defense|http://www.d20pfsrd.com/classes/core-classes/rogue/rogue-talents/paizo---rogue-talents/offensive-defense-ex]] +4 dodge bonus on AC against target, 1 round, **SA ability**  
-[[Combat Trick|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained/rogue-talents/paizo---rogue-talents/combat-trick]] -> [[Improved Two-Weapon Fighting|http://www.d20pfsrd.com/feats/combat-feats/improved-two-weapon-fighting-combat---final]]  
-*- Unchained Rogue Talent*
+**Class**--
+**Weapon and Armor Proficiency**
+**Armor Training (Ex)** +2 (lv 3, 7, 11, 15)
+**Weapon Training (Ex)** +1 (lv 5, 9, 13, 17). Blades, Heavy: bastard sword, elven curve blade, falchion, greatsword, longsword, scimitar, scythe, and two-bladed sword.
+**Armor Mastery (Ex)** At 19th level, a fighter gains DR 5/— whenever he is wearing armor or using a shield.
+**Weapon Mastery (Ex)** At 20th level, a fighter chooses one weapon, such as the longsword, greataxe, or longbow. Any attacks made with that weapon automatically confirm all critical threats and have their damage multiplier increased by 1 (×2 becomes ×3, for example). In addition, he cannot be disarmed while wielding a weapon of this type.
 
-[[Two-Weapon Fighting|http://www.d20pfsrd.com/feats/combat-feats/two-weapon-fighting-combat---final]]  
-[[Improved Initiative|http://www.d20pfsrd.com/feats/combat-feats/improved-initiative-combat---final]]  
-[[Combat Reflexes|http://www.d20pfsrd.com/feats/combat-feats/combat-reflexes-combat]]  
-*- Feat*
+**Feats**--
+**Two-Weapon Fighting** AB-2/-2
+**Weapon Focus (Scimitar)** AB+1
+**Power Attack** AB-3, DAM+6 (BAB +1/+4/+8/+12/+16)
+**Combat Reflexes** +2 AOs (Dex)
+**Weapon Specialization (Scimitar)** DAM+2
+**Improve Shield Bash** Does not lose shield AC bonus when using shield bash
+**Double Slice** Off-hand use full strength
+**Lunge** Reach +5 ft, -2AC
+**Improved Critical (Scimitar)** Critical range doubles
 
-[[Familar|http://www.d20pfsrd.com/classes/core-classes/wizard/familiar]] ([[Greensting Scorpion|http://www.d20pfsrd.com/bestiary/monster-listings/vermin/scorpion/scorpion-greensting]]) initiative +4, master gains the [[Alertness|http://www.d20pfsrd.com/feats/general-feats/alertness---final]] feat if familiar is within arm's reach  
-[[Shift|http://www.d20pfsrd.com/classes/core-classes/wizard/arcane-schools/paizo---arcane-schools/classic-arcane-schools/conjuration/teleportation]] teleport as move action up to 20 feet (as [[Dimensional door|http://www.d20pfsrd.com/magic/all-spells/d/dimension-door]]), 4/day  
-*- Variant Multilassing: [[Wizard|http://www.d20pfsrd.com/classes/character-advancement]] ([[Teleportation|http://www.d20pfsrd.com/classes/core-classes/wizard/arcane-schools/paizo---arcane-schools/classic-arcane-schools/conjuration/teleportation]])*  
+###Inventory
 
-[[Quick Runner's Shirt|http://www.d20pfsrd.com/magic-items/wondrous-items/wondrous-items/r-z/shirt-quick-runners]] Once per day as a swift action, the wearer can take an additional move action to move on his turn  
-*- Item*  
-
-### Leveling choice  
-Lv 1, Two-Weapon Fighting, Improved Initiative  
-Lv 2, Trap Spotter  
-Lv 3, Familar (Greensting Scorpion), Finesse Training (Short Sword)  
-Lv 4, Resiliency, +1 Dex (Lv)  
-Lv 5, Combat Reflexes, Rogue's Edge (Escape Artist)  
-Lv 6, Offensive Defense*, Weapon Training (Shortsword)  
-Lv 7, Shift   
-Lv 8, Combat Trick(Improved Two-Weapon Fighting), +1 Dex (Lv), +1 Dex (10 CP)  
-
-###[[Inventory|https://github.com/yilinmo/rotrl/wiki/Inventory-after-20151213]]
-
-| Slot       | Item                      | Weight | Comment|
-|------------|---------------------------|--------|--------|
-| Armor      | +1 Mithral Shirt          |     10 |+4 Armor Bonus, +6 Max Dex Bonus, no ACP, light|
-| Weapon     |                           |        |
-|            | +1 war razor (short sword)|      2 |
-|            | +1 short sword            |      2 |
-|            | Spiked Gauntlet           |      1 |
-|            | Spiked Gauntlet           |      1 |
-|            | Sap                       |      2*|
-|            | Sap                       |      2*|
-|            | Alchemical Silver Light Mace |   4*|
-|            | Alchemical Silver Light Mace |   4*|
-|            | Cold Iron Dagger          |      1*|
-|            | Cold Iron Dagger          |      1*|
-|            | Wooden Stake              |      0 |
-|            | Wooden Stake              |      0 |
-|            | Shortbow                  |      2*|
-| Eyes       | Lens of Detection         |      1 |+5 Perception (competence), +5 Survival when tracking (competence)|
-| Shoulders  | Cloak of Resistance +3    |      1 |
-| Neck       | Amulet of Natural Armor +1|      - |
-| Chest      | Quick Runner's Shirt      |      - |Once per day as a swift action, the wearer can take an additional move action to move on his turn|
-| Belt       | Belt of Incredible Dexterity +2 |1 |
-| Boots      | Boots of Elvenkind        |      1 |+5 Acrobatics (competence)|
-| Ring       | Ring of protection +1     |      - |
-| Consumable |                           |        |
-|            | Potion of CMW * 3         |        |
-|            | Elixir of Hiding *1       |        |+10 Stealth (competence), 1h|
-|            | Wand of Shield (50 Charges, Wizard) | |+4 AC (shield)      |
-|            | Arrow*20                  |      3*|
-| Others     |                           |        |
-|            | Masterwork Thieves' Tools |      2*|+2 Disable Device (competence)|
-|            | Handy Haversack           |      5 |
-|            | Ioun Torch                |      - |
-| **Total**  |                           |     25 |
-*: Put in Handy Haversack. Drawing requires a movement action, but doesn't provoke AoO.
+| Slot         | Item                | Weight |
+|--------------|---------------------|--------|
+| Armor        | +1 Full Plate       |     50 |
+| Shield       | +1 Light Wooden with +1 Shield Spike | 10 |
+| Shoulders    | Resistance Cloak +1 |      1 |
+| Neck         | Natural Armor +1    |      - |
+| Chest        | Bane Baldric        |      1 |
+| Belt         | Giant Strength +2   |      1 |
+| Ring         | Platinum ring       |      - |
+| Weapon       |                     |        |
+|              | +2 Scimitar         |      4 |
+|              | Mwk Scimitar        |      4 |
+|              | Scimitar, Cold Iron |      4 |
+|              | Longbow             |      3 |
+| Consumeables |                     |        |
+|              | Potion of CLW       |        |
+|              | Potion of CMW       |        |
+|              | Arrow*20            |      3 |
+| **Total**    |                     |     81 |
