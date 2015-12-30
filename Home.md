@@ -14,7 +14,7 @@
 
 # 新团召集
 
-[[Doodle|http://doodle.com/poll/nw2f3kykph3p9tpa]]
+[[Doodle|http://doodle.com/poll/nw2f3kykph3p9tpa]] 1月团投票
 
 # 冒险日志
 ### 第一章,祭典与献祭
