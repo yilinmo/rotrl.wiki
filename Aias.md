@@ -38,6 +38,8 @@ Common Buff State: Point-Blank Shot +1 Attack, +1 Damage; Rapid Shot -2 Attack f
 **Damage 1d8 + 2** = +1(Str) +1(Weapon)
 **Critical 19-20/x2 Slashing**  
 
+**CMB = 8(BAB) + 1(Str)
+
 ###Defense 
 * **AC**   
 AC 19 = 10 + 5(+1Chain Shirt) + 4(Dex)  
