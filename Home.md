@@ -1,4 +1,4 @@
-[[PbP new Thread|http://www.myth-weavers.com/game.php?g=25228]] *注：要先在[[首页|http://www.myth-weavers.com]]注册，并将用户名告知gm获得邀请*
+[[PbP new Thread|http://www.myth-weavers.com/showthread.php?t=340149]] *注：要先在[[首页|http://www.myth-weavers.com]]注册，并将用户名告知gm获得邀请*
 
 [[待编辑信息]]
 
