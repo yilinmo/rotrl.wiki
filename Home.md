@@ -1,4 +1,4 @@
-[[PbP new Thread, please register|http://www.myth-weavers.com/]]
+[[PbP new Thread|http://www.myth-weavers.com/forumdisplay.php?f=36061]] 要先在[[首页|http://www.myth-weavers.com]]注册
 
 [[待编辑信息]]
 
