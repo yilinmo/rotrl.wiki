@@ -1,10 +1,14 @@
+[[PbP new Thread, please register|http://www.myth-weavers.com/]]
+
 [[待编辑信息]]
 
 [[House Rules]]
 
 [[Loot and Inventory|https://github.com/yilinmo/rotrl/wiki/Loot&Inventory]]
 
-[[Play-by-Post Thread|http://paizo.com/campaigns/v5748p75holba/gameplay&page=last]], [[PbP发文须知]], [[PbP当前状态|PbPStatus]]
+[[PbP发文须知]], [[PbP当前状态|PbPStatus]]
+
+[[PbP Old Thread|http://paizo.com/campaigns/v5748p75holba/gameplay&page=last]]
 
 [[CP, HP信息]], [[相关规定|https://github.com/yilinmo/rotrl/wiki/Rules-about-CP-HP]]
 
