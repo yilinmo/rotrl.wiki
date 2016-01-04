@@ -102,3 +102,4 @@ Lv2 Shield Other x2
 |Wrists | Bracers of Falcon’s Aim | 1 | +3 competence Perception, a +1 competence ranged attacks, critical becomes 19–20/×3. |
 |Headband | Headband of alluring charisma +2 | -  | Charisma +2 |
 | Shoulder | Cloak of Resistance +2 | 1 | Save+2 |
+|            | Potion of CMW * 1         |        |
