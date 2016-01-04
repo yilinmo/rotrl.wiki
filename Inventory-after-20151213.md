@@ -22,7 +22,7 @@
 | Headband   | Headband of alluring charisma +2 |   1 |
 | Consumable |                               |        |
 |            | Arrow*20                      |      3 |
-|            | Potion of CMW * 2             |        |
+|            | Potion of CMW * 1             |        |
 | **Total**  |                               |     34 |
 
 
