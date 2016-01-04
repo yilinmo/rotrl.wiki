@@ -22,6 +22,7 @@
 | Headband   | Headband of alluring charisma +2 |   1 |
 | Consumable |                               |        |
 |            | Arrow*20                      |      3 |
+|            | Potion of CMW * 2             |        |
 | **Total**  |                               |     34 |
 
 
@@ -51,7 +52,7 @@
 | Boots      | Boots of Elvenkind        |      1 |+5 Acrobatics (competence)|
 | Ring       | Ring of protection +1     |      - |
 | Consumable |                           |        |
-|            | Potion of CMW * 3         |        |
+|            | Potion of CMW * 1         |        |
 |            | Elixir of Hiding *1       |        |+10 Stealth (competence), 1h|
 |            | Wand of Shield (48/50 Charges, Wizard) | |+4 AC (shield)      |
 |            | Arrow*20                  |      3*|
