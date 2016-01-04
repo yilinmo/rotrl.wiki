@@ -1,3 +1,8 @@
+# Basic Rules for Rolling
+
+1. 如果需要修改Roll点的string,例如本来是1d8+1,要改成1d8+2,需要征得gm同意。(最好在旁边写个ooc，说明这个点roll错了就可以)
+2. roll的顺序不重要。例如需要Ａ检定，之后Ｂ检定，但是先写了做Ｂ。这种情况在Ｂ检定之后写Ａ检定的roll。
+
 # Formatting is Important
 
 1. 不要以自己的身份发文。在自己的Account里面可以注册Character，然后在发文的时候可以Post as 角色名。
