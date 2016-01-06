@@ -120,6 +120,5 @@
 |              | Longbow             |      3 |
 | Consumeables |                     |        |
 |              | Potion of CLW       |        |
-|              | Potion of CMW       |        |
 |              | Arrow*20            |      3 |
 | **Total**    |                     |     81 |
