@@ -6,7 +6,7 @@
 | mwk Handaxe *3                  |       918 |           9 |         |               |            |
 | Emerald ring                    |       300 |             |         |               |            |
 | 121cp, 110sp, 23gp              |        35 |             |         |               |            |
-| Potion of CMW * 2               |       600 |             |         |               |            |
+| Potion of CMW                |       600 |             |         |               |            |
 | Wands                           |      9825 |             |         |               |            |
 | Quarterstaff                    |       300 |           4 |         |               |            |
 | +1 Hide Armor                   |      1165 |          25 |         |               |            |
