@@ -36,25 +36,25 @@ _max dex bonus: 1_
 
 
 #### Combat Maneuver  
-**CMB -1** = 5(BAB)+0(Str)-6(ACP)  
-**CMD 16** = 10+5(BAB)+0(Str)+1(Dex)  
-**CMD, Flat-Footed 15** = 10+5(BAB)+0(Str)
+**CMB 0** = +6(BAB)+0(Str)-6(ACP)  
+**CMD 17** = 10+6(BAB)+0(Str)+1(Dex)  
+**CMD, Flat-Footed 16** = 10+6(BAB)+0(Str)
 _max dex bonus: 1_
 ####Save throws
 | Save | Value | Situational |
 | ---- | ------ | ------ |
-| **Fort** | **+11** = +5(Base)+3(Con)+3(Cloak) |
+| **Fort** | **+12** = +6(Base)+3(Con)+3(Cloak) |
 | **Ref**  | **+7** = +2(Base)+2(Dex)+3(Cloak) |
-| **Will** | **+13** = +5(Base)+5(Wis)+3(Cloak) |
+| **Will** | **+14** = +6(Base)+5(Wis)+3(Cloak) |
 
 ####Skills  
 | Skill | Value | Situational |
 | ----- | ------ | ------ |
-| **Heal**           | **17** = 7(Rank)+3(Class)+5(Wis)+2(Kit)   |
-| **Knowledge(Region)**     | **10** = 7(Rank)+3(Class)+0(Int)   |
-| **Perception**     | **17** = 7(Rank)+0(Class)+5(Wis)+5(Eyes)  |
-| **Sense Motive**   | **15** = 7(Rank)+3(Class)+5(Wis)          |
-| **Spellcraft**     | **15** = 7(Rank)+3(Class)+0(Int)+5(Gloves)|
+| **Heal**           | **18** = 8(Rank)+3(Class)+5(Wis)+2(Kit)   |
+| **Knowledge(Plane)**     | **11** = 8(Rank)+3(Class)+0(Int)   |
+| **Perception**     | **20** = 8(Rank)+0(Class)+5(Wis)+5(Eyes)+2(Alertness)  |
+| **Sense Motive**   | **18** = 8(Rank)+3(Class)+5(Wis)+2(Alertness)  |
+| **Spellcraft**     | **16** = 8(Rank)+3(Class)+0(Int)+5(Gloves)  |
 *Total skill ranks 35 = (7 Level) x (4 Herald Caller + 1 Human + 0 Int)*  
 *+5(Competence, Gloves) concentration checks made to cast a spell defensively*
 
