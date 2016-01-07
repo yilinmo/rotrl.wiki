@@ -16,17 +16,17 @@ _我将最终死亡。_
 
 Apsu是所有善良和金属龙的神祗，也是最古老的神明和存在之一。和五彩龙神Tiamat一起被认为是多元宇宙的两个原始创造者。
 
-**历史** 
+**历史**  
 It is said that Apsu and Tiamat created the original gods. One of the first was Dahak, the destroyer. Apsu entered the Material Plane to battle Dahak, but was betrayed by Tiamat. This created a rift between metallic dragons and chromatic dragons. The battle between Apsu and Dahak still rages upon Golarion today. Apsu is also numbered among the divine creatures which fought in the battle to defend all of creation against Rovagug.
 
 Apsu and his metallic children have lived on countless planet in the time since he fell to the Material Plane. Having long
 fled from Dahak in his search for a world where his children might know peace, Apsu keeps no fixed domain upon the Outer Planes. Rather, his cathedral-like lair, the Immortal Ambulatory, is a traveling demiplane capable of manifesting a ohysical gate upon Golarion. Here he holds court over his mortal children and makes plans to destroy Dahak once and for all. Wise and cautious, Apsu hates to see other creatures suffer, even as he himself endlessly feels the stings of his son's betrayal and his mate's rejection. Sinuous and long-winged, with scales that sparkle like mother-of-pearl, Apsu appears lean and ancient. As Dahak's unhealing wounds attest, however, he is anything but weak.
 
-Apsu的教堂  
-Brass dragons, gregarious in the extreme, generally fill the role as Apsu's servants and diplomats, although few of them could be considered particularly devout. Nevertheless, they always come when they are needed.
+**Apsu的教众**    
+极为擅长社交的黄铜龙通常充当了Apsu的仆从和代言人的角色，虽然他们中只有极少数算得上特别虔诚。然而，他们在总在必要的时候及时出现。  
 
-**Domains**
+**Domains**  
 Creation, Good, Earth, Law, Travel
 
-**Favored Weapon**
+**Favored Weapon**  
 Breath weapon or quarterstaff
