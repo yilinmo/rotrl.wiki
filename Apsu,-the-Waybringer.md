@@ -1,3 +1,5 @@
+![Apsu, the Waybringer](http://vignette2.wikia.nocookie.net/pathfinder/images/5/5c/Apsu_holy_symbol.jpg/revision/latest?cb=20090308072221)
+
 Apsu is the patron deity of all good and metallic dragons, and one of the oldest gods of the Great Beyond. Along with Tiamat, he is (at least according to draconic lore) believed to be one of the two original creator beings of the multiverse.
 
 Origins
