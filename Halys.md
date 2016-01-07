@@ -12,7 +12,7 @@
 
 # 人物卡
 #### 基本信息  
-**Level 8** Unchained Rogue, Human, Male, Neutral  
+**Level 8** Unchained Rogue, Human, Male, True Neutral  
 **Str 10** **Dex 24** = 19+2(Lv)+1(CP)+2(Belt) **Con 14** **Int 12** **Wis 12** **Cha 7**  
 
 **HP 60** = 8+4+5+4+5+4+5+7(roll)+8x2(Con)+2(FC)  
