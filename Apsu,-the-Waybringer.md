@@ -7,3 +7,5 @@ It is said that Apsu and Tiamat created the original gods. One of the first was 
 
 Church of Apsu
 Brass dragons, gregarious in the extreme, generally fill the role as Apsu's servants and diplomats, although few of them could be considered particularly devout. Nevertheless, they always come when they are needed.
+
+Creation, Good, Earth, Law, Travel
