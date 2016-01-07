@@ -76,7 +76,7 @@ Lv4  Air Walk, Freedom of Movement, Greater Magic Weapon, Summon Monster 4, Free
 
 ### Abilities/Talents/Feats  
 [[Proficiency|http://www.d20pfsrd.com/classes/core-classes/cleric]]  
-[[Domains|http://www.d20pfsrd.com/classes/core-classes/cleric#TOC-Domains]]: [[Luck|http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo---domains/luck-domain]]  
+[[Domains|http://www.d20pfsrd.com/classes/core-classes/cleric#TOC-Domains]]: [[Travel|http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo---domains/travel-domain]]  
 [[Aura|http://www.d20pfsrd.com/classes/core-classes/cleric#TOC-Channel-Energy-Su-]]  
 [[Channel Energy|http://www.d20pfsrd.com/classes/core-classes/cleric#TOC-Channel-Energy-Su-]] 4d6  
 [[Spontaneous Casting|http://www.d20pfsrd.com/classes/core-classes/cleric#TOC-Spontaneous-Casting]]  
