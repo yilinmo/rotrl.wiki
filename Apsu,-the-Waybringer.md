@@ -2,15 +2,15 @@
 
 金龙先知Gunnarrex在第四代四千行史诗中记载了龙神Apsu是真龙一族的创始者，其中最有名的前九行，这九行经常出现于各种龙族文学作品以及最具传奇色彩的龙语环境中。
 
-_吾乃APSU，_
-_我是万物之首。_
-_我是原始的，_
-_无论在天堂_
-_还是在主位面_
-_在万物有名之前，_
-_因为我从混沌中创造了他们。_
-_然后我将远去_
-_我将最终死亡。_
+_吾乃APSU，_  
+_我是万物之首。_  
+_我是原始的，_  
+_无论在天堂_  
+_还是在主位面_  
+_在万物有名之前，_  
+_因为我从混沌中创造了他们。_  
+_然后我将远去_  
+_我将最终死亡。_  
 
 The first two lines are by far the most widely-found excerpt from this passage, carved into the very faces of the Obelisks of Fate and the Obelisks of Destiny.  The final line, "and I shall end death," appears throughout Dragonfall and is frequently used as a battle cry by metallic dragons when they enter combat with their chromatic kin.
 
