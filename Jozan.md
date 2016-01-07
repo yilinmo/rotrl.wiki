@@ -69,10 +69,10 @@ Spells per day
   
 Spell List (Important)  
 Lv0  Create Water, Detect Magic, Light, Read Magic  
-Lv1  Bless, Command, Deathwatch, Hide from Undead, Obscuring Mist, Protection from (Alignment), Remove Fear, Sanctuary, True Strike(Domain)  
-Lv2  Aid, Calm Emotions, Consecrate, Delay Poison, Hold Person, Remove Paralysis, Lesser Restoration, Silence, Sound  Burst, Aid(Domain)    
-Lv3  Magic Circle Against (Alignment), Prayer, Protection from Energy, Speak with Dead, Stone Shape, Protection from Energy(Domain)  
-Lv4  Air Walk, Freedom of Movement, Greater Magic Weapon, Summon Monster 4, Freedom of Movement(Domain)    
+Lv1  Bless, Command, Deathwatch, Hide from Undead, Obscuring Mist, Protection from (Alignment), Remove Fear, Sanctuary, Longstrider(Domain)  
+Lv2  Aid, Calm Emotions, Consecrate, Delay Poison, Hold Person, Remove Paralysis, Lesser Restoration, Silence, Sound  Burst, locate object(Domain)    
+Lv3  Magic Circle Against (Alignment), Prayer, Protection from Energy, Speak with Dead, Stone Shape, Fly(Domain)  
+Lv4  Air Walk, Freedom of Movement, Greater Magic Weapon, Summon Monster 4, Dimension Door(Domain)    
 
 ### Abilities/Talents/Feats  
 [[Proficiency|http://www.d20pfsrd.com/classes/core-classes/cleric]]  
