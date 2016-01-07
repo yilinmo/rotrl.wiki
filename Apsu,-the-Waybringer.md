@@ -17,10 +17,9 @@ _我将最终死亡。_
 Apsu是所有善良和金属龙的神祗，也是最古老的神明和存在之一。和五彩龙神Tiamat一起被认为是多元宇宙的两个原始创造者。
 
 **历史**  
-It is said that Apsu and Tiamat created the original gods. One of the first was Dahak, the destroyer. Apsu entered the Material Plane to battle Dahak, but was betrayed by Tiamat. This created a rift between metallic dragons and chromatic dragons. The battle between Apsu and Dahak still rages upon Golarion today. Apsu is also numbered among the divine creatures which fought in the battle to defend all of creation against Rovagug.
+据说Apsu和Tiamat创造了最初的神明。其中之一就是毁灭者Dahak。Apsu曾进入主物质位面与Dahak战斗，却被Dahak背叛。这次背叛使金属龙和五彩龙之间有了嫌隙。直到今天，Apsu和Dahak之间的战斗怒火仍然在Golarion燃烧。另外Apsu也是少数为了捍卫创造与Rovagug战斗的神圣生物之一。
 
-Apsu and his metallic children have lived on countless planet in the time since he fell to the Material Plane. Having long
-fled from Dahak in his search for a world where his children might know peace, Apsu keeps no fixed domain upon the Outer Planes. Rather, his cathedral-like lair, the Immortal Ambulatory, is a traveling demiplane capable of manifesting a ohysical gate upon Golarion. Here he holds court over his mortal children and makes plans to destroy Dahak once and for all. Wise and cautious, Apsu hates to see other creatures suffer, even as he himself endlessly feels the stings of his son's betrayal and his mate's rejection. Sinuous and long-winged, with scales that sparkle like mother-of-pearl, Apsu appears lean and ancient. As Dahak's unhealing wounds attest, however, he is anything but weak.
+Apsu和他的金属龙后裔一直生活在无尽星际，自从Apsu倒在了主物质位面。为了避免让Dahak察觉金属龙后裔找到了一片和平所在，Apsu在外界位面并未保留任何领域。然而，他那像大教堂一样的巢穴，不朽的动态，却是一个能够通往Golarion的半位面。在这里，他统治他的孩子们和计划一劳永逸地摧毁Dahak。作为智慧和谨慎的存在，Apsu憎恨看到其他生物受苦，尽管他自己就因为儿子的背叛和配偶的隔阂处在无休止的痛苦中。拥有蜿蜒的身姿，修长的翅膀以及像珍珠一样闪耀的甲壳，Apsu显得精干和古老。再Dahak永远无法愈合的伤害下，他更是无比强大。
 
 **Apsu的教众**    
 极为擅长社交的黄铜龙通常充当了Apsu的仆从和代言人的角色，虽然他们中只有极少数算得上特别虔诚。然而，他们在总在必要的时候及时出现。  
