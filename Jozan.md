@@ -59,20 +59,20 @@ _max dex bonus: 1_
 *+5(Competence, Gloves) concentration checks made to cast a spell defensively*
 
 ### Spells
-Caster level = Lv7 = 7  
+Caster level = Lv8 = 8  
 
 Spells per day  
 
 | Lv0 | Lv1 | Lv2 | Lv3 | Lv4 |
 | --- | --- | --- | --- | --- |
-| 4   | 4+2(Wis)+1(Domain) | 3+1+1 | 2+1+1 | 1+1+1 |
+| 4   | 4+2(Wis)+1(Domain) | 3+2+1 | 3+1+1 | 2+1+1 |
   
 Spell List (Important)  
 Lv0  Create Water, Detect Magic, Light, Read Magic  
 Lv1  Bless, Command, Deathwatch, Hide from Undead, Obscuring Mist, Protection from (Alignment), Remove Fear, Sanctuary, True Strike(Domain)  
 Lv2  Aid, Calm Emotions, Consecrate, Delay Poison, Hold Person, Remove Paralysis, Lesser Restoration, Silence, Sound  Burst, Aid(Domain)    
 Lv3  Magic Circle Against (Alignment), Prayer, Protection from Energy, Speak with Dead, Stone Shape, Protection from Energy(Domain)  
-Lv4  Air Walk, Freedom of Movement, Greater Magic Weapon, Summon Monster 4,Debilitating Portent, Freedom of Movement(Domain)    
+Lv4  Air Walk, Freedom of Movement, Greater Magic Weapon, Summon Monster 4, Freedom of Movement(Domain)    
 
 ### Abilities/Talents/Feats  
 [[Proficiency|http://www.d20pfsrd.com/classes/core-classes/cleric]]  
