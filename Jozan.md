@@ -55,7 +55,7 @@ _max dex bonus: 1_
 | **Perception**     | **20** = 8(Rank)+0(Class)+5(Wis)+5(Eyes)+2(Alertness)  |
 | **Sense Motive**   | **18** = 8(Rank)+3(Class)+5(Wis)+2(Alertness)  |
 | **Spellcraft**     | **16** = 8(Rank)+3(Class)+0(Int)+5(Gloves)  |
-*Total skill ranks 35 = (7 Level) x (4 Herald Caller + 1 Human + 0 Int)*  
+*Total skill ranks 40 = (8 Level) x (4 Herald Caller + 1 Human + 0 Int)*  
 *+5(Competence, Gloves) concentration checks made to cast a spell defensively*
 
 ### Spells
