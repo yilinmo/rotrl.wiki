@@ -87,15 +87,13 @@ Lv4  Air Walk, Freedom of Movement, Greater Magic Weapon, Summon Monster 4, Free
 [[Augument Summoning|http://www.d20pfsrd.com/feats/general-feats/augment-summoning---final]]  
 *- Herald Caller*  
 
-[[Combat Casting|http://www.d20pfsrd.com/feats/general-feats/combat-casting---final]]  
 [[Improved Initiative|http://www.d20pfsrd.com/feats/combat-feats/improved-initiative-combat---final]]  
 [[Summon Good Monster|http://www.d20pfsrd.com/feats/general-feats/summon-good-monster]]  
 [[Sacred Summons|http://www.d20pfsrd.com/feats/general-feats/sacred-summons]]  
-[[Superior Summoning|http://www.d20pfsrd.com/feats/general-feats/superior-summoning]]  
 *- Feat*  
 
 [[Familar|http://www.d20pfsrd.com/classes/core-classes/wizard/familiar]] ([[Greensting Scorpion|http://www.d20pfsrd.com/bestiary/monster-listings/vermin/scorpion/scorpion-greensting]]) initiative +4, master gains the [[Alertness|http://www.d20pfsrd.com/feats/general-feats/alertness---final]] feat if familiar is within arm's reach  
-[[Deviner's Fortune|http://www.d20pfsrd.com/classes/core-classes/wizard/arcane-schools/paizo---arcane-schools/classic-arcane-schools/divination]] Touch any creature as a standard action to give ot an insight bonus on all of its attack rolls, skill checks, ability checks, and saving throws equal to 1/2 your wizard level for 1 round, 3/day  
+[[Diviner's Fortune|http://www.d20pfsrd.com/classes/core-classes/wizard/arcane-schools/paizo---arcane-schools/classic-arcane-schools/divination]] Touch any creature as a standard action to give ot an insight bonus on all of its attack rolls, skill checks, ability checks, and saving throws equal to 1/2 your wizard level for 1 round, 3/day  
 *- Variant Multilassing: [[Wizard|http://www.d20pfsrd.com/classes/character-advancement]]*  
   
 None    
