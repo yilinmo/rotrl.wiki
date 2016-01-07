@@ -1,6 +1,6 @@
 ![](https://s3.amazonaws.com/files.d20.io/images/6898788/t6TyqyZOfMcS-g6Gk5rRTw/med.jpg?1419867738)
 
-人类[[Nethys|Nethys, The All-Seeing Eye]]的牧师，后转信[[Shelyn|Shelyn, the Eternal Rose]]。
+人类[[Nethys|Nethys, The All-Seeing Eye]]的牧师，后转信[[Shelyn|Shelyn, the Eternal Rose]]，后又转信[[Apsu|Apsu, the Waybringer]]。
 Archetype: [[Herald Caller|http://www.d20pfsrd.com/classes/core-classes/cleric/archetypes/paizo---cleric-archetypes/herald-caller-cleric-archetype]]  
 
 # 背景
