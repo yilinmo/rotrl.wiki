@@ -105,7 +105,7 @@ Lv 2,
 Lv 3,  Familiar  
 Lv 4,  Augument Summoning from Herald Caller; +1 Wis  
 Lv 5,  Summon Good Monster  
-Lv 6, 
+Lv 6,  
 Lv 7,   
 Lv 8,  Superior Summoning from Herald Caller; +1 Wis   
   
