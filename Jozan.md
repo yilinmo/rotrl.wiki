@@ -80,8 +80,8 @@ Lv4  Air Walk, Freedom of Movement, Greater Magic Weapon, Summon Monster 4, Free
 [[Aura|http://www.d20pfsrd.com/classes/core-classes/cleric#TOC-Channel-Energy-Su-]]  
 [[Channel Energy|http://www.d20pfsrd.com/classes/core-classes/cleric#TOC-Channel-Energy-Su-]] 4d6  
 [[Spontaneous Casting|http://www.d20pfsrd.com/classes/core-classes/cleric#TOC-Spontaneous-Casting]]  
-[[Bit of Luck|http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo---domains/luck-domain]] Standard action to grant a willing creature re-roll all d20s (take more favorable) in next round, 8/day  
-[[Good Fortune|http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo---domains/luck-domain]] Immediate action to grant self one re-roll d20 (must take re-rolled) before the results of the roll are revealed, 1/day  
+[[Agile Feet|http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo---domains/travel-domain]] As a free action, you can gain increased mobility for 1 round. For the next round, you ignore all difficult terrain and do not take any penalties for moving through it. You can use this ability a number of times per day equal to 9  
+[[Dimensional Hop|http://www.d20pfsrd.com/classes/core-classes/cleric/domains/paizo---domains/travel-domain]] you can teleport up to 80 feet per day as a move action. This teleportation must be used in 5-foot increments and such movement does not provoke attacks of opportunity. You must have line of sight to your destination to use this ability. You can bring other willing creatures with you, but you must expend an equal amount of distance for each creature brought.  
 *- Cleric* 
   
 [[Augument Summoning|http://www.d20pfsrd.com/feats/general-feats/augment-summoning---final]]  
