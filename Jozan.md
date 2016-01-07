@@ -19,13 +19,13 @@ Archetype: [[Herald Caller|http://www.d20pfsrd.com/classes/core-classes/cleric/a
 **HP 64** = 8+4+5+4+5+4+5+7x3(Con)+7(FC)+1(Roll)  
 **Speed Land 20** (Medium load)  
 **BAB +6/+1**  
-**Initiative +6** = +2(Dex)+4(Feat)
+**Initiative +14** = +2(Dex)+4(Feat)+4(Familiar)+4(Variant Multiclass)
 
 #### Attack  
 | Type | Attack | Threat | Damage | 
 | ----- | ------ | ------ | ------ |
-|**Melee** | **-1** = +5(BAB)-6(ACP) = -1 | 20/x2 | 1d4(Spiked Gauntlet);1d6(club) |
-|**Ranged** | **+1** = +5(BAB)+2(Dex)-6(ACP) | 20/x2 | net |
+|**Melee** | **0/-5** = +6/+1(BAB)-6(ACP) | 20/x2 | 1d4(Spiked Gauntlet);1d6(club) |
+|**Ranged** | **+2/-4** = +6/+1(BAB)+2(Dex)-6(ACP) | 20/x2 | net |
 
 
 #### Defense  
