@@ -10,7 +10,7 @@ Archetype: [[Herald Caller|http://www.d20pfsrd.com/classes/core-classes/cleric/a
 * Bond: I seek to preserve a sacred text that my enemies consider heretical and seek to destroy.
 * Flaw: I judge others harshly, and myself even more severely.
 
-*Jozan接触Apsu信仰的背景
+* Jozan接触Apsu信仰的背景  
 那一年，Jozan只有10岁，邪龙肆虐，很多村落都惨遭恶龙的攻击，甚至据说有些矮人的地下世界都不能幸免。有一天一条红龙来到Jozan生活的小镇，眼看生灵涂炭，一个六人冒险者小队突然出现，冲在最前面的家伙明显比其他的队友更强壮一些，他身高7尺，浑身长满银色鳞片，挥起战斧，大喊：“我将终结你的毁灭”，向恶龙砍去。那恶龙岂肯罢休，一阵火焰喷吐灼烧了整个队伍，然而那龙人在受伤的情况下却越战越勇，最终依靠整个小队的力量，赶跑了恶龙。
 这支冒险小队在小镇上受到了英雄般的礼遇，他们的样子也被刻成了雕像，伫立在镇中心广场的喷泉周围，他们的名字将永远被铭记传颂：
 龙人圣武士Columbus
