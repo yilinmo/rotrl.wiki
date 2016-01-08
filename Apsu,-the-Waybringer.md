@@ -12,6 +12,17 @@ _因为我从混沌中创造了他们。_
 _然后我将远去_  
 _我将终结死亡。_  
 
+英文原文 
+_I shall then be Apsu,_  
+_for I am the first._  
+_I am the primeval,_  
+_who was of Heaven_  
+_and of Material_  
+_before they had names,_  
+_for I created them with Chaos._  
+_I then shall go_  
+_and I shall end Death._  
+
 前两行是迄今为止最广泛雕刻于命运方尖碑的表面的文字。而最后一行，“_我将终结死亡。_ ”，贯穿出现于龙之覆灭，并且是金属龙大战五彩龙的传统战吼。
 
 Apsu是所有善良和金属龙的神祗，也是最古老的神明和存在之一。和五彩龙神Tiamat一起被认为是多元宇宙的两个原始创造者。
