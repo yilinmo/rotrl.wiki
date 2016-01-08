@@ -12,7 +12,7 @@ Archetype: [[Herald Caller|http://www.d20pfsrd.com/classes/core-classes/cleric/a
 
 # 人物卡
 #### 基本信息  
-**Level 8** Cleric, Human, Male, Neutral Good  
+**Level 8** Cleric, Human, Male, Lawful Good  
 **Str 10** **Dex 14** **Con 16** = 14+2(Belt)  
 **Int 10** **Wis 22** = 20+2(Headband) **Cha 8**  
 
