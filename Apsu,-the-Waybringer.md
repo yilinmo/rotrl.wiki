@@ -12,7 +12,7 @@ _因为我从混沌中创造了他们。_
 _然后我将远去_  
 _我将终结死亡。_  
 
-英文原文 
+英文原文   
 _I shall then be Apsu,_  
 _for I am the first._  
 _I am the primeval,_  
