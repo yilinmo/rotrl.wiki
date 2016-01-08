@@ -1,3 +1,7 @@
+### Hit Point Tracking
+
+每轮战斗请PC在自己发帖的地方注明自己的HP。
+
 ### Saving Throw 规则
 
 所有需要敌人通过的豁免由PC进行，具体例子如下：
