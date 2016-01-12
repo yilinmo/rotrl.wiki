@@ -27,7 +27,7 @@ Jozan的亲人不幸在恶龙的入侵中遇难，万分悲恸却又被Columbus�
 **Int 10** **Wis 22** = 20+2(Headband) **Cha 8**  
 
 **HP 74** = 8+4+5+4+5+4+5+4+8x3(Con)+8(FC)+3(Roll)  
-**Speed Land 20** (Medium load)  
+**Speed Land 30** (Medium load)  
 **BAB +6/+1**  
 **Initiative +14** = +2(Dex)+4(Feat)+4(Familiar)+4(Variant Multiclass)
 
