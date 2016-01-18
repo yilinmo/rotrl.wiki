@@ -1,12 +1,12 @@
 ## Shared
 | item                            | value(gp) | weight(lbs) | Comment |
 |---------------------------------|-----------|-------------|---------|
-| Gems                            |       213 |             |         |
+| Gems                            |       228 |             |         |
 | Everburning torch *2            |           |           2 |         |
-| Sihedron Medallion *2           |           |             |         |
+| Sihedron Medallion *2           |           |             | Covered with lead sheeting to prevent scrying|
 | Silver key ring                 |           |             |         |
 | Bronze key                      |           |             | With a roaring lion's head |
-| **Total**                       |       213 |           2 |         |
+| **Total**                       |       228 |           2 |         |
 
 ##Aias
 | Slot       | Item                          | Weight |
@@ -33,16 +33,11 @@
 | Weapon     |                           |        |
 |            | +1 war razor (short sword)|      2 |
 |            | +1 short sword            |      2 |
-|            | Spiked Gauntlet           |      1 |
-|            | Spiked Gauntlet           |      1 |
-|            | Sap                       |      2*|
 |            | Sap                       |      2*|
 |            | Alchemical Silver Light Mace |   4*|
 |            | Alchemical Silver Light Mace |   4*|
 |            | Cold Iron Dagger          |      1*|
-|            | Cold Iron Dagger          |      1*|
-|            | Wooden Stake              |      0 |
-|            | Wooden Stake              |      0 |
+|            | Wooden Stake              |      1*|
 |            | Shortbow                  |      2*|
 | Eyes       | Lens of Detection         |      1 |+5 Perception (competence), +5 Survival when tracking (competence)|
 | Shoulders  | Cloak of Resistance +3    |      1 |
@@ -60,7 +55,7 @@
 |            | Masterwork Thieves' Tools |      2*|+2 Disable Device (competence)|
 |            | Handy Haversack           |      5 |
 |            | Ioun Torch                |      - |
-| **Total**  |                           |     25 |
+| **Total**  |                           |     23 |
 *: Put in Handy Haversack. Drawing requires a movement action, but doesn't provoke AoO.
 
 ##Jozan
