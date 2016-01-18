@@ -1,12 +1,12 @@
 ## Shared
 | item                            | value(gp) | weight(lbs) | Comment |
 |---------------------------------|-----------|-------------|---------|
-| Gems                            |       228 |             |         |
+| Gems                            |       251 |             |         |
 | Everburning torch *2            |           |           2 |         |
 | Sihedron Medallion *2           |           |             | Covered with lead sheeting to prevent scrying|
 | Silver key ring                 |           |             |         |
 | Bronze key                      |           |             | With a roaring lion's head |
-| **Total**                       |       228 |           2 |         |
+| **Total**                       |       251 |           2 |         |
 
 ##Aias
 | Slot       | Item                          | Weight |
@@ -31,10 +31,9 @@
 |------------|---------------------------|--------|--------|
 | Armor      | +1 Mithral Shirt          |     10 |+4 Armor Bonus, +6 Max Dex Bonus, no ACP, light|
 | Weapon     |                           |        |
-|            | +1 war razor (short sword)|      2 |
+|            | +1 short sword            |      2 |
 |            | +1 short sword            |      2 |
 |            | Sap                       |      2*|
-|            | Alchemical Silver Light Mace |   4*|
 |            | Alchemical Silver Light Mace |   4*|
 |            | Cold Iron Dagger          |      1*|
 |            | Wooden Stake              |      1*|
