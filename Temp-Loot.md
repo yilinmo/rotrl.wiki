@@ -19,7 +19,7 @@
 | +1 Hide Armor *10               |     11650 |         250 |         |               |            |
 | +1 Ogre Hook *10                |     23240 |         100 |         |               |            |
 | Horseshoes of a Zephyr          |      6000 |           4 |         |               |            |
-| Loot Subtotal                   |    124337 |             |         |               |            |
+| **Loot Subtotal**               |    124337 |             |         |               |            |
 ||
 | Heal 1                          |      -182 |             |         |               |            |
 | Heal 2                          |       -70 |             |         |               |            |
@@ -34,7 +34,7 @@
 | Heal 9                          |     -1528 |             |         |               |            |
 | Heal 10                         |      -360 |             |         |               |            |
 | Heal 11                         |      -800 |             |         |               |            |
-| Heal Subtotal                   |     -8783 |             |         |               |            |
+| **Heal Subtotal**               |     -8783 |             |         |               |            |
 ||
 |**Total**|**115554**|
 
