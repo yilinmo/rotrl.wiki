@@ -6,7 +6,7 @@
 | mwk Handaxe *3                  |       918 |           9 |         |               |            |
 | Emerald ring                    |       300 |             |         |               |            |
 | 121cp, 110sp, 23gp              |        35 |             |         |               |            |
-| Potion of CMW                |       300 |             |         |               |            |
+| Potion of CMW                   |       300 |             |         |               |            |
 | Wands                           |      9825 |             |         |               |            |
 | Quarterstaff                    |       300 |           4 |         |               |            |
 | +1 Hide Armor                   |      1165 |          25 |         |               |            |
@@ -14,7 +14,11 @@
 | +1 Amulet of Natural Armor      |      2000 |             |         |               |            |
 | 235 GP                          |       235 |             |         |               |            |
 | Book, Manual of Bodily Health +2|     27500 |             |         |               |            |
-|                                 |           |             |         |               |            |
+| Impaler of Thorns               |      9000 |           9 |         |               |            |
+| +1 Ogre Hook *10                |     23240 |         100 |         |               |            |
+| +1 Hide Armor *10               |     11650 |         250 |         |               |            |
+| +1 Ogre Hook *10                |     23240 |         100 |         |               |            |
+| Horseshoes of a Zephyr          |      6000 |           4 |         |               |            |
 |                                 |           |             |         |               |            |
 |                                 |           |             |         |               |            |
 | Heal 1                          |      -182 |             |         |               |            |
@@ -25,5 +29,10 @@
 | Heal 5                          |      -413 |             |         |               |            |
 | Heal 6                          |     -2044 |             |         |               |            |
 | Heal 6, Aias                    |       364 |             |         |               |            |
-|**Total**|**48364**|
+| Heal 7                          |      -904 |             |         |               |            |
+| Heal 8                          |     -2048 |             |         |               |            |
+| Heal 9                          |     -1528 |             |         |               |            |
+| Heal 10                         |      -360 |             |         |               |            |
+| Heal 11                         |      -800 |             |         |               |            |
+|**Total**|**115554**|
 
