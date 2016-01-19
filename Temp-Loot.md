@@ -20,6 +20,7 @@
 | +1 Ogre Hook *10                |     23240 |         100 |         |               |            |
 | Horseshoes of a Zephyr          |      6000 |           4 |         |               |            |
 | Loot Subtotal                   |    124337 |             |         |               |            |
+||
 | Heal 1                          |      -182 |             |         |               |            |
 | Heal 2                          |       -70 |             |         |               |            |
 | Heal 3                          |      -714 |             |         |               |            |
@@ -34,5 +35,6 @@
 | Heal 10                         |      -360 |             |         |               |            |
 | Heal 11                         |      -800 |             |         |               |            |
 | Heal Subtotal                   |     -8783 |             |         |               |            |
+||
 |**Total**|**115554**|
 
