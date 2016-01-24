@@ -19,6 +19,7 @@
 # 新团召集
 
 [[Doodle|http://doodle.com/poll/vwfmqaatdtvtxuqd]] 2月团投票
+[[YYFantasy团Wiki|https://github.com/doyleconan/yyf/wiki]]
 
 # 冒险日志
 ### 第一章,祭典与献祭
