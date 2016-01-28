@@ -74,7 +74,7 @@
 [[Proficiency|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained]]  
 [[Finesse Training|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Finesse-Training-Ex-]] (Short Sword)  
 [[Sneak Attack|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Sneak-Attack]] 5d6  
-[[Debilitating Injury|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Debilitating-Injury-Ex-]] -2/-4  
+[[Debilitating Injury|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Debilitating-Injury-Ex-]] On SA dam: -2/-4 AC or -2/-4 AB or half speed and no 5-ft step  
 [[Evasion|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Evasion-Ex-]]  
 [[Uncanny Dodge|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Uncanny-Dodge-Ex-]] 
 [[Improved Uncanny Dodge|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Improved-Uncanny-Dodge-Ex-]] 
