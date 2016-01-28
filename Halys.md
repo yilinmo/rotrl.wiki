@@ -85,7 +85,7 @@
 
 [[Weapon Training|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained/rogue-talents/paizo---rogue-talents/weapon-training]] (Shortsword)  
 [[Trap Spotter|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained/rogue-talents/paizo---rogue-talents/trap-spotter]] get an immediate Perception check within 10 feet of a trap, made by GM  
-[[Resiliency|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained/rogue-talents/paizo---rogue-talents/resiliency]] 2xlv temporal HP  
+[[Resiliency|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained/rogue-talents/paizo---rogue-talents/resiliency]] Gain 2xlv temporal HP when HP<0, 1/day  
 [[Offensive Defense|http://www.d20pfsrd.com/classes/core-classes/rogue/rogue-talents/paizo---rogue-talents/offensive-defense-ex]] +5 dodge bonus on AC against target, 1 round, **SA ability**  
 [[Combat Trick|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained/rogue-talents/paizo---rogue-talents/combat-trick]] -> [[Improved Two-Weapon Fighting|http://www.d20pfsrd.com/feats/combat-feats/improved-two-weapon-fighting-combat---final]]  
 *- Unchained Rogue Talent*
