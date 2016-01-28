@@ -74,7 +74,7 @@
 [[Proficiency|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained]]  
 [[Finesse Training|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Finesse-Training-Ex-]] (Short Sword)  
 [[Sneak Attack|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Sneak-Attack]] 5d6  
-[[Debilitating Injury|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Debilitating-Injury-Ex-]] Debuff on SA damage: -2/-4 AC or -2/-4 AB or half speed and no 5-ft step  
+[[Debilitating Injury|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Debilitating-Injury-Ex-]] debuff on SA damage: -2/-4 AC or -2/-4 AB or half speed and no 5-ft step  
 [[Evasion|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Evasion-Ex-]]  
 [[Uncanny Dodge|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Uncanny-Dodge-Ex-]]  
 [[Improved Uncanny Dodge|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Improved-Uncanny-Dodge-Ex-]]  
@@ -85,7 +85,7 @@
 
 [[Weapon Training|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained/rogue-talents/paizo---rogue-talents/weapon-training]] (Shortsword)  
 [[Trap Spotter|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained/rogue-talents/paizo---rogue-talents/trap-spotter]] get an immediate Perception check within 10 feet of a trap, made by GM  
-[[Resiliency|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained/rogue-talents/paizo---rogue-talents/resiliency]] Gain 2xlv temporal HP on negative HP, 1/day  
+[[Resiliency|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained/rogue-talents/paizo---rogue-talents/resiliency]] gain 2xlv temporal HP on negative HP, 1/day  
 [[Offensive Defense|http://www.d20pfsrd.com/classes/core-classes/rogue/rogue-talents/paizo---rogue-talents/offensive-defense-ex]] +5 dodge bonus on AC against target, 1 round, **SA ability**  
 [[Combat Trick|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained/rogue-talents/paizo---rogue-talents/combat-trick]] -> [[Improved Two-Weapon Fighting|http://www.d20pfsrd.com/feats/combat-feats/improved-two-weapon-fighting-combat---final]]  
 *- Unchained Rogue Talent*
@@ -100,7 +100,7 @@
 [[Shift|http://www.d20pfsrd.com/classes/core-classes/wizard/arcane-schools/paizo---arcane-schools/classic-arcane-schools/conjuration/teleportation]] teleport as move action up to 20 feet (as [[Dimensional door|http://www.d20pfsrd.com/magic/all-spells/d/dimension-door]]), 4/day  
 *- Variant Multilassing: [[Wizard|http://www.d20pfsrd.com/classes/character-advancement]] ([[Teleportation|http://www.d20pfsrd.com/classes/core-classes/wizard/arcane-schools/paizo---arcane-schools/classic-arcane-schools/conjuration/teleportation]])*  
 
-[[Quick Runner's Shirt|http://www.d20pfsrd.com/magic-items/wondrous-items/wondrous-items/r-z/shirt-quick-runners]] As a swift action, the wearer can take an additional move action to move on his turn, 1/day  
+[[Quick Runner's Shirt|http://www.d20pfsrd.com/magic-items/wondrous-items/wondrous-items/r-z/shirt-quick-runners]] as a swift action, the wearer can take an additional move action to move on his turn, 1/day  
 *- Item*  
 
 ### Leveling choice  
