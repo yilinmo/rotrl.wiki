@@ -76,8 +76,8 @@
 [[Sneak Attack|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Sneak-Attack]] 5d6  
 [[Debilitating Injury|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Debilitating-Injury-Ex-]] Debuff on SA damage: -2/-4 AC or -2/-4 AB or half speed and no 5-ft step  
 [[Evasion|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Evasion-Ex-]]  
-[[Uncanny Dodge|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Uncanny-Dodge-Ex-]] 
-[[Improved Uncanny Dodge|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Improved-Uncanny-Dodge-Ex-]] 
+[[Uncanny Dodge|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Uncanny-Dodge-Ex-]]  
+[[Improved Uncanny Dodge|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Improved-Uncanny-Dodge-Ex-]]  
 [[Trapfinding|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Trapfinding]] +4  
 [[Danger Sense|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Danger-Sense-Ex-]] +3  
 [[Rogue's Edge|http://www.d20pfsrd.com/classes/unchained-classes/rogue-unchained#TOC-Rogue-s-Edge-Ex-]] ([[Escape Artist|http://www.d20pfsrd.com/skills/escape-artist]]) at –10 penalty: escaping grapple/pin as move action, net/animate rope/command plants/control plants spell as standard action  
