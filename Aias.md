@@ -48,7 +48,7 @@ Flat-Footed 15 = 10 + 5(+1Chain Shirt)
 
 * **Saving**   
 Fort +15 = +6(Base)+1(Con)+6(Char)+2(Cloak)    
-Ref +14 = +2(Base)+4(Dex)+6(Char)+2(Cloak)    
+Ref +15 = +3(Base)+4(Dex)+6(Char)+2(Cloak)    
 Will +13 = +6(Base)-1(Wis)+6(Char)+2(Cloak)   
 
 ###Feats
