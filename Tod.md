@@ -20,7 +20,7 @@
 | **Wis 12** | 10+2(Race) |
 | **Cha 6** | 7-2(Race)+1(CP) |
 
-**HP 88** = 10+42+1d10(roll)+9x3(Con)+9(FC)
+**HP 97** = 10+51(roll)+9x3(Con)+9(FC)
 **Speed Land 20**  
 **BAB +9/+4**  
 **Initiative +2** = +2(Dex)
