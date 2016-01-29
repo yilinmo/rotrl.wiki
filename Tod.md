@@ -9,7 +9,7 @@
 
 # 人物卡（更新中）
 #### 基本信息  
-**Level 8** Fighter, Dwarf, Male, True Neutral  
+**Level 9** Fighter, Dwarf, Male, True Neutral  
 
 | **Ability** | **Detail** |
 | ------ | ------ |
@@ -20,19 +20,18 @@
 | **Wis 12** | 10+2(Race) |
 | **Cha 6** | 7-2(Race)+1(CP) |
 
-**HP 84** = 10+42(roll)+8x3(Con)+8(FC)  
+**HP 88** = 10+42+1d10(roll)+9x3(Con)+9(FC)
 **Speed Land 20**  
-**BAB +8/+3**  
+**BAB +9/+4**  
 **Initiative +2** = +2(Dex)
 
 #### Attack  
 | Type | Attack | Threat | Damage | 
 | ----- | ------ | ------ | ------ |
-|**Melee Scimitar+2** | **+18/+13** = +8/+3(BAB)+6(Str)+2(W)+1(WT)+1(WF) | 15-20/x2 (Improved Critical) | 1d6+6(Str)+2(W)+2(WS)+1(WT) |
-|**TWF Scimitar+2** | **+16/+11** = +8/+3(BAB)+6(Str)+2(W)+1(WT)+1(WF)-2(TWF) | 15-20/x2 (Improved Critical) | 1d6+6(Str)+2(W)+2(WS)+1(WT) |
-|**TWF Shield Spike+1** | **+13** = +8(BAB)+6(Str)+1(W)-2(TWF) | 20/x2 | 1d6+6(Str)+1(W) |   
-|**Ranged MW Composite Longbow+6** | **+15/+10** = +8/+3(BAB)+6(Str)+1(MW) | 20/x3 | 1d8+6(Str) |
-*Composite Longbow常见的最多+5（dam），见[[链接|http://www.d20pfsrd.com/equipment---final/weapons]]，而且要加钱；另外Pathfinder里Ranged Attack的AB一律使用敏捷加值（例外包括Pal的smite和Monk的Zen Archer），所以其实不推荐买……*
+|**Melee Scimitar+2** | **+20/+15** = +9/+4(BAB)+6(Str)+2(W)+2(WT)+1(WF) | 15-20/x2 (Improved Critical) | 1d6+6(Str)+2(W)+2(WS)+2(WT) |
+|**TWF Scimitar+2** | **+18/+13** = +9/+4(BAB)+6(Str)+2(W)+2(WT)+1(WF)-2(TWF) | 15-20/x2 (Improved Critical) | 1d6+6(Str)+2(W)+2(WS)+2(WT) |
+|**TWF Shield Spike+1** | **+14** = +9(BAB)+6(Str)+1(W)-2(TWF) | 20/x2 | 1d6+6(Str)+1(W) |   
+|**Ranged MW Longbow** | **+12/+7** = +9/+4(BAB)+2(Dex)+1(MW) | 20/x3 | 1d8 |
 
 #### Defense  
 
@@ -47,19 +46,18 @@
 
 | **CMB** | **Detail** |
 | ------ | ------ |
-| **CMB, w/ weapon 17** | 8(BAB)+6(Str)+2(Weapon)+1(Weapon Training) |
-| **CMB, w/o weapon 14** | 8(BAB)+6(Str) |
-| **CMD 26** | 10+8(BAB)+6(Str)+2(Dex) |
-| **CMD, Flat-Footed 24** | 10+8(BAB)+6(Str) |
-
+| **CMB, w/ weapon 19** | 9(BAB)+6(Str)+2(Weapon)+2(Weapon Training) |
+| **CMB, w/o weapon 15** | 9(BAB)+6(Str) |
+| **CMD 27** | 10+9(BAB)+6(Str)+2(Dex) |
+| **CMD, Flat-Footed 25** | 10+9(BAB)+6(Str) |
 *Comment: +4 against bull rush and trip
 
 ####Save throws
 | Save | Value | Situational |
 | ---- | ------ | ------ |
 | **Fort** | **+10** = +6(Base)+3(Con)+1(Cloak) | |
-| **Ref**  | **+5** = +2(Base)+2(Dex)+1(Cloak)| |
-| **Will** | **+4** = +2(Base)+1(Wis)+1(Cloak) | |
+| **Ref**  | **+6** = +3(Base)+2(Dex)+1(Cloak)| |
+| **Will** | **+5** = +3(Base)+1(Wis)+1(Cloak) | |
 ***Comment 1: +2 against poison, spell and sp ability (Dwarf)***
 ***Comment 2: +2 against fear***
 
@@ -68,13 +66,13 @@
 ####Skills  
 | Skill | Value | Situational |
 | ----- | ------ | ------ |
-| **Climb**                | **13** = 8(Rank)+3(Class)+6(Str)-4(ACP)  |
+| **Climb**                | **14** = 9(Rank)+3(Class)+6(Str)-4(ACP)  |
 | **Handle Animal**        | **2** = 1(Rank)+3(Class)-2(Cha) |
 | **Intimidate**           | **2** = 1(Rank)+3(Class)-2(Cha) |
 | **Ride**                 | **2** = 1(Rank)+3(Class)+2(Dex)-4(ACP) |
-| **Survival**             | **8** = 4(Rank)+3(Class)+1(Wis) |
+| **Survival**             | **9** = 5(Rank)+3(Class)+1(Wis) |
 | **Swim***                | **6** = 1(Rank)+3(Class)+6(Str)-4(ACP) |
-***Total skill ranks 16/16 = (8 Level) x 2***
+***Total skill ranks 18/18 = (9 Level) x 2***
  
 **Greed**: Dwarves receive a +2 racial bonus on Appraise skill checks made to determine the price of nonmagical goods that contain precious metals or gemstones.
 
@@ -86,7 +84,7 @@
 | ------ | ------ |
 | **Weapon and Armor Proficiency** | |
 | **Armor Training (Ex)** | +2 (lv 3, 7, 11, 15) |
-| **Weapon Training (Ex)** | +1 (lv 5, 9, 13, 17). Blades, Heavy |
+| **Weapon Training (Ex)** | +2 (lv 5, 9, 13, 17). Blades, Heavy |
 | **Armor Mastery (Ex)** | lv19, DR 5/— whenever with armor or shield |
 | **Weapon Mastery (Ex)** | lv20, one weapon auto-confirm criticals, dam x +1. Cannot be disarmed |
 
@@ -119,7 +117,5 @@
 |              | Scimitar, Cold Iron |      4 |
 |              | Longbow             |      3 |
 | Consumeables |                     |        |
-|              | Potion of CLW       |        |
-|              | Potion of CSW       |        |
 |              | Arrow*20            |      3 |
 | **Total**    |                     |     81 |
