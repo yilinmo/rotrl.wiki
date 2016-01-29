@@ -93,11 +93,11 @@
 | **Two-Weapon Fighting** | AB-2/-2 |
 | **Weapon Focus (Scimitar)** | AB+1 |
 | **Power Attack** | AB-3, DAM+6 (BAB +1/+4/+8/+12/+16) |
-| **Weapon Specialization (Scimitar)** | DAM+2 |
+| **Weapon Specialization (Scimitar)** | DAM +2 |
 | **Improve Shield Bash** | Does not lose shield AC bonus when using shield bash |
-| **Shield Slam** | Any opponent hit by the shield bash are also hit with a free bull rush |
+| **Combat Reflexes** | +2 AOs (Dex) |
 | **Double Slice** | Off-hand use full strength |
-| **Lunge** | Reach +5 ft, -2AC |
+| **Lunge** | Reach +5 ft, -2 AC |
 | **Improved Critical (Scimitar)** | Critical range doubles |
 | **Critical Focus** | +4 circumstance bonus on attack rolls made to confirm critical |
 
