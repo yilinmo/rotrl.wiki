@@ -52,12 +52,12 @@ Ref +14 = +2(Base)+4(Dex)+6(Char)+2(Cloak)
 Will +13 = +6(Base)-1(Wis)+6(Char)+2(Cloak)   
 
 ###Feats
-Human: Point-Blank Shot
-Lv1: Precise Shot
-Lv3: Rapid Shot
-Lv5: Manyshot
-Lv7: Deadly Aim
-Lv9: Weapon Focus(Composite longbow)
+Human: Point-Blank Shot   
+Lv1: Precise Shot   
+Lv3: Rapid Shot   
+Lv5: Manyshot   
+Lv7: Deadly Aim   
+Lv9: Weapon Focus(Composite longbow)   
 
 ###Skills   
 Total skills 27 = (9 Level Pal)*(2Pal +1Human) 
