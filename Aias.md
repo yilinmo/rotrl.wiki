@@ -11,7 +11,7 @@
 
 # 人物卡重要信息
 ## 基本信息
-###Level 8 Paladin
+###Level 9 Paladin
 * **Basic**   
 
 |name|total|init|enhancement|cp|level up|
@@ -23,18 +23,18 @@
 |Wis|8 |8| | | |
 |Cha|22|18|2|1|1|
 
-HP 64 = 10+5+6+5+6+5+6+5+8(Con)+8(FC)  
+HP 72 = 10+5+6+5+6+5+6+5+6+9(Con)+9(FC)  
 BAB +8/+3  
 
 ###Attack 
 * **Range**  
-**Long bow, composite +14/+9**   = +8/+3(BAB) + 4(Dex) + 2(Weapon)   
+**Long bow, composite +16/+11**   = +9/+4(BAB) + 4(Dex) + 2(Weapon) + 1(Weapon focus) 
 **Damage 1d8 + 3** = +1(Str) +2(Weapon)  
 **Critical 19-20/x3 Piercing**   
-Common Buff State: Point-Blank Shot +1 Attack, +1 Damage; Rapid Shot -2 Attack for all; Deadly Aim -3 Attack +6 Damage; Smite evil +6 Attack, +8 Damage (double first hit for undead, outsider)
+Common Buff State: Point-Blank Shot +1 Attack, +1 Damage; Rapid Shot -2 Attack for all; Deadly Aim -3 Attack +6 Damage; Smite evil +6 Attack, +9 Damage (double first hit for undead, outsider)
 
 * **Melee**  
-**Long-sword +10/+5** = +8/+3(BAB) + 1(Str) +1(Weapon)
+**Long-sword +11/+6** = +9/+4(BAB) + 1(Str) +1(Weapon)
 **Damage 1d8 + 2** = +1(Str) +1(Weapon)
 **Critical 19-20/x2 Slashing**  
 
@@ -52,44 +52,48 @@ Ref +14 = +2(Base)+4(Dex)+6(Char)+2(Cloak)
 Will +13 = +6(Base)-1(Wis)+6(Char)+2(Cloak)   
 
 ###Skills   
-Total skills 24 = (8 Level Pal)*(2Pal +1Human) 
+Total skills 27 = (9 Level Pal)*(2Pal +1Human) 
 
 
 | Skill | Value | 
 | ----- | ------ |
-| Diplomacy            | 17 = 8(Rank)+3(Class)+6(Char)    |
+| Diplomacy            | 18 = 9(Rank)+3(Class)+6(Char)    |
 | Handel Animal        | 11 = 2(Rank)+3(Class)+6(Char)  |
 | Heal                 | 3 = 1(Rank)+3(Class)-1(Wis)  |
 | Knowledge(Nobility)  | 4 = 1(Rank)+3(Class)+0(Int)  |
-| Knowledge(Religion)  | 11 = 8(Rank)+3(Class)+0(Int)  |
+| Knowledge(Religion)  | 12 = 9(Rank)+3(Class)+0(Int)  |
 | Ride                 | 8 = 3(Rank)+3(Class)+4(Dex)-2(Armor)  |
 | Sense Motive         | 4 = 1(Rank）+3(Class)-1(Wis) |
 | Perception           | 2 = 0(Rank)-1(Wis)+3competence |
+| Acrobatics           | 5 = 1(Rank)+4(Dex) |
 
 ##Features
 * Smite Evil  
 Base 3 times per day. Can convert 2 lay on hands to one smite.
 * Lay on hands  
-10 = Lv8/2 + 6 times per day. Heal 4d6.
+10 = Lv9/2 + 6 times per day. Heal 4d6.
 * Mercy
 LOH removes debuff  
 At 3rd level, - Sickened: The target is no longer sickened.  
 At 6th level, Diseased: The paladin's lay on hands ability also acts as remove disease, using the paladin's level as the caster level.  
+At 9th level, - Nauseated: The target is no longer nauseated.
+
 * Divine Bond   
+Weapon +2, 2 times per-day.   
 Allows the paladin to enhance her weapon as a standard action by calling upon the aid of a celestial spirit for 1 minute per paladin level.   Weapon +2
 A paladin can use this ability once per day at 5th level, and one additional time per day for every four levels beyond 5th, to a total of four times per day at 17th level.
 
 ##Spells
-Caster level = Lv8 - 3 = 5
+Caster level = Lv9 - 3 = 6
 
 Spells per day
 
 | Lv1 | Lv2 | Lv3 |
 | --- | --- | --- |
-| 1+2 | 1+1 | - |
+| 2+2 | 1+1 | - |
 
 Standard Prepared Spell   
-Lv1 Divine Favor x2, Restoration, Lesser x1   
+Lv1 Divine Favor x2, Restoration, Lesser x2   
 Lv2 Shield Other x2   
 
 ##Items
