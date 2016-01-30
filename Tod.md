@@ -9,7 +9,7 @@
 
 # 人物卡（更新中）
 #### 基本信息  
-**Level 9** Fighter, Dwarf, Male, True Neutral  
+**Level 9** Fighter 8/Brawler 1, Dwarf, Male, True Neutral  
 
 | **Ability** | **Detail** |
 | ------ | ------ |
@@ -28,10 +28,11 @@
 #### Attack  
 | Type | Attack | Threat | Damage | 
 | ----- | ------ | ------ | ------ |
-|**Melee Scimitar+2** | **+20/+15** = +9/+4(BAB)+6(Str)+2(W)+2(WT)+1(WF) | 15-20/x2 (Improved Critical) | 1d6+6(Str)+2(W)+2(WS)+2(WT) |
-|**TWF Scimitar+2** | **+18/+13** = +9/+4(BAB)+6(Str)+2(W)+2(WT)+1(WF)-2(TWF) | 15-20/x2 (Improved Critical) | 1d6+6(Str)+2(W)+2(WS)+2(WT) |
+|**Melee Scimitar+2** | **+19/+14** = +9/+4(BAB)+6(Str)+2(W)+1(WT)+1(WF) | 15-20/x2 (Improved Critical) | 1d6+11 = 6(Str)+2(W)+2(WS)+1(WT) |
+|**TWF Scimitar+2** | **+17/+12** = +9/+4(BAB)+6(Str)+2(W)+1(WT)+1(WF)-2(TWF) | 15-20/x2 (Improved Critical) | 1d6+11 = 6(Str)+2(W)+2(WS)+1(WT) |
 |**TWF Shield Spike+1** | **+14** = +9(BAB)+6(Str)+1(W)-2(TWF) | 20/x2 | 1d6+6(Str)+1(W) |   
 |**Ranged MW Longbow** | **+12/+7** = +9/+4(BAB)+2(Dex)+1(MW) | 20/x3 | 1d8 |
+** +4 to confirm critical
 
 #### Defense  
 
@@ -46,7 +47,7 @@
 
 | **CMB** | **Detail** |
 | ------ | ------ |
-| **CMB, w/ weapon 19** | 9(BAB)+6(Str)+2(Weapon)+2(Weapon Training) |
+| **CMB, w/ weapon 19** | 9(BAB)+6(Str)+2(Weapon)+1(Weapon Training) |
 | **CMB, w/o weapon 15** | 9(BAB)+6(Str) |
 | **CMD 27** | 10+9(BAB)+6(Str)+2(Dex) |
 | **CMD, Flat-Footed 25** | 10+9(BAB)+6(Str) |
@@ -55,9 +56,9 @@
 ####Save throws
 | Save | Value | Situational |
 | ---- | ------ | ------ |
-| **Fort** | **+10** = +6(Base)+3(Con)+1(Cloak) | |
-| **Ref**  | **+6** = +3(Base)+2(Dex)+1(Cloak)| |
-| **Will** | **+5** = +3(Base)+1(Wis)+1(Cloak) | |
+| **Fort** | **+12** = +6+2(Base)+3(Con)+1(Cloak) | |
+| **Ref**  | **+7** = +2+2(Base)+2(Dex)+1(Cloak)| |
+| **Will** | **+4** = +2+0(Base)+1(Wis)+1(Cloak) | |
 ***Comment 1: +2 against poison, spell and sp ability (Dwarf)***
 ***Comment 2: +2 against fear***
 
@@ -70,9 +71,9 @@
 | **Handle Animal**        | **2** = 1(Rank)+3(Class)-2(Cha) |
 | **Intimidate**           | **2** = 1(Rank)+3(Class)-2(Cha) |
 | **Ride**                 | **2** = 1(Rank)+3(Class)+2(Dex)-4(ACP) |
-| **Survival**             | **9** = 5(Rank)+3(Class)+1(Wis) |
+| **Survival**             | **11** = 7(Rank)+3(Class)+1(Wis) |
 | **Swim***                | **6** = 1(Rank)+3(Class)+6(Str)-4(ACP) |
-***Total skill ranks 18/18 = (9 Level) x 2***
+***Total skill ranks 18/18 = (8 Level) x 2 + 1 x 4***
  
 **Greed**: Dwarves receive a +2 racial bonus on Appraise skill checks made to determine the price of nonmagical goods that contain precious metals or gemstones.
 
@@ -84,9 +85,13 @@
 | ------ | ------ |
 | **Weapon and Armor Proficiency** | |
 | **Armor Training (Ex)** | +2 (lv 3, 7, 11, 15) |
-| **Weapon Training (Ex)** | +2 (lv 5, 9, 13, 17). Blades, Heavy |
+| **Weapon Training (Ex)** | +1 (lv 5, 9, 13, 17). Blades, Heavy |
 | **Armor Mastery (Ex)** | lv19, DR 5/— whenever with armor or shield |
 | **Weapon Mastery (Ex)** | lv20, one weapon auto-confirm criticals, dam x +1. Cannot be disarmed |
+| **Brawler's Cunning (Ex)** | Consider isn't as 13 for all combat feats |
+| **Martial Flexibility (Ex)** | move to gain a combat feat, 4 per day for 1 min each |
+| **Martial Training (Ex)** | total brawler levels as both fighter levels |
+| **Unarmed Strike (Ex)** | Improved Unarmed Strike, can use fists, elbows, knees, and feet|
 
 | **Feats** | **Detail** |
 | ------ | ------ |
