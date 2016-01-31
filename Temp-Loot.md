@@ -38,3 +38,8 @@
 ||
 |**Total**|**115554**|
 
+Not included yet:  
+Heal 12, -1136 gp  
+Restoration (Halys 1/1), -1000 gp  
+Restoration (Maria 1/2), -1000 gp  
+Heal 13, -135 gp  
