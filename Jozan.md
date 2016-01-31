@@ -135,28 +135,23 @@ Lv 8,  Superior Summoning from Herald Caller; +1 Wis
 |            | Spiked Gauntlet        |      1 |
 |            | Healer Kit             |      1 |
 | Consumable |                        |        |
-|            | clw wand               |        |
 |            | lesser restoration wand 剩5发 |        |
 |            | 抄写移除诅咒卷轴        |        |
 |            | Elixir of swimming     |        |
-|            | Scroll of CLW          |        |
-|            | CLW Wand (2 Charge)    |        |
 |            | Bless*2                |        |
 |            | Comprehend Languages*2 |        |
 |            | Detect Undead*2        |        |
 |            | Hide From Undead*2     |        |
-|            | CL4 Hide From Undead   |        |
 |            | Magic Weapon*10        |        |
 |            | Obscuring Mist*4       |        |
 |            | PFE*10                 |        |
-|            | PFL*2                  |        |
 |            | remove fear*4          |        |
 |            | remove fear CL4 *2     |        |
 |            | Sanctuary CL4 *4       |        |
 |            | calm Emotion*2         |        |
 |            | desecrate              |        |
 |            | remove paralysis *2    |        |
-|            | resist energy*2        |        |
+|            | resist energy        |        |
 |            | lesser restoration     |        |
 |            | silence *2             |        |
 | **Total**    |                        |     63 |
